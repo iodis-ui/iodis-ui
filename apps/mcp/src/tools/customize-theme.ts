@@ -1,5 +1,6 @@
 import { z } from "zod"
-import { fetchTokenCategories } from "../lib/fetch.js"
+import { log } from "../lib/data.js"
+import { messageOf } from "../lib/result.js"
 import type { Tool } from "../lib/types.js"
 import { uniq } from "../lib/uniq.js"
 
@@ -184,8 +185,13 @@ export const customizeThemeTool: Tool<{
   name: "customize_theme",
   description:
     "Used to setup a custom theme for your IodisUI. You can define new tokens or modify existing ones.",
-  async ctx() {
-    const tokenCategories = await fetchTokenCategories()
+  async ctx(data) {
+    let tokenCategories: string[] = []
+    try {
+      tokenCategories = await data.tokenCategories()
+    } catch (error) {
+      log(`customize_theme: no token categories (${messageOf(error)})`)
+    }
     return {
       categories: uniq([
         ...tokenCategories,

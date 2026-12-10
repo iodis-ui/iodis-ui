@@ -1,12 +1,17 @@
-import { fetchTheme } from "../lib/fetch.js"
+import { errorResult } from "../lib/result.js"
 import type { Tool } from "../lib/types.js"
 
 export const getThemeTool: Tool = {
   name: "get_theme",
   description: `Retrieve the theme specification (colors, fonts, textStyles, etc.) to design any page, component or section`,
-  exec(server, { name, description }) {
+  exec(server, { name, description, data }) {
     server.tool(name, description, async () => {
-      const json = await fetchTheme()
+      let json: unknown
+      try {
+        json = await data.theme()
+      } catch (error) {
+        return errorResult("Failed to get the theme", error)
+      }
       return {
         content: [
           {

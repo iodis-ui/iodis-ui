@@ -1,71 +1,41 @@
 /**
- * Server configuration. The MCP server has no built-in data: everything comes
- * from the HTTP API of an IodisUI docs site, whose address is required and has
- * no default.
+ * Server configuration. The MCP server ships with the docs data built into the
+ * package (`data/`) and needs no configuration. `IODIS_DOCS_URL` is optional:
+ * when it is set, the server reads newer data from that IodisUI docs site and
+ * falls back to the built-in data when the site does not respond.
  */
 
 export const DOCS_URL_ENV = "IODIS_DOCS_URL"
 
-/** Thrown at startup when the configuration is missing or invalid. */
-export class ConfigError extends Error {
-  constructor(message: string) {
-    super(message)
-    this.name = "ConfigError"
-  }
+export interface DocsUrlConfig {
+  /** Base URL of the docs site, without a trailing slash. */
+  docsUrl?: string
+  /** Set when the variable has a value that cannot be used. */
+  warning?: string
 }
 
-const HOW_TO_FIX = [
-  "The IodisUI MCP server reads components, examples, theme and search results",
-  "from an IodisUI docs site. Start one and point the server at it:",
-  "",
-  "  1. In the IodisUI repository: pnpm www build && pnpm www start   (serves http://localhost:3000)",
-  "  2. Register the server with the address, e.g. in Claude Code:",
-  `     claude mcp add iodis-ui --env ${DOCS_URL_ENV}=http://localhost:3000 -- node <path>/apps/mcp/dist/stdio.js`,
-].join("\n")
+/**
+ * Reads `IODIS_DOCS_URL`. Never throws: a missing value means "built-in data
+ * only", an invalid one is ignored with a warning.
+ */
+export function readDocsUrl(
+  env: Record<string, string | undefined> = process.env,
+): DocsUrlConfig {
+  const raw = env[DOCS_URL_ENV]?.trim()
+  if (!raw) return {}
 
-function readDocsUrl(): string {
-  const raw = process.env[DOCS_URL_ENV]?.trim()
-
-  if (!raw) {
-    throw new ConfigError(`${DOCS_URL_ENV} is not set.\n\n${HOW_TO_FIX}`)
-  }
-
-  let url: URL
+  let url: URL | undefined
   try {
     url = new URL(raw)
   } catch {
-    throw new ConfigError(
-      `${DOCS_URL_ENV} is not a valid URL: "${raw}".\n\n${HOW_TO_FIX}`,
-    )
+    url = undefined
   }
 
-  if (url.protocol !== "http:" && url.protocol !== "https:") {
-    throw new ConfigError(
-      `${DOCS_URL_ENV} must be an http(s) URL, got "${raw}".\n\n${HOW_TO_FIX}`,
-    )
+  if (!url || (url.protocol !== "http:" && url.protocol !== "https:")) {
+    return {
+      warning: `${DOCS_URL_ENV} is not a valid http(s) URL ("${raw}"). Ignoring it and using the data built into the package.`,
+    }
   }
 
-  return raw.replace(/\/+$/, "")
-}
-
-let docsUrl: string | undefined
-
-/**
- * Base URL of the docs site, without a trailing slash. Throws a
- * `ConfigError` when `IODIS_DOCS_URL` is missing or invalid.
- */
-export function getDocsUrl(): string {
-  docsUrl ??= readDocsUrl()
-  return docsUrl
-}
-
-/**
- * If `error` is a `ConfigError`, prints it without a stack trace and exits.
- * Any other error is left to the caller.
- */
-export function exitOnConfigError(error: unknown): void {
-  if (error instanceof ConfigError) {
-    console.error(`[iodis-ui-mcp] ${error.message}`)
-    process.exit(1)
-  }
+  return { docsUrl: raw.replace(/\/+$/, "") }
 }

@@ -1,33 +1,32 @@
-import { z } from "zod"
-import { fetchComponentProps, getRegularComponentNames } from "../lib/fetch.js"
+import { log } from "../lib/data.js"
+import { componentNameSchema, errorResult, messageOf } from "../lib/result.js"
 import { type Tool } from "../lib/types.js"
 
 export const getComponentPropsTool: Tool<{ componentList: string[] }> = {
   name: "get_component_props",
   description:
     "Get detailed properties of a specific IodisUI component. This tool retrieves the properties, attributes, design related props for a component, like size, variant, etc. and configuration options available for a given IodisUI component.",
-  async ctx() {
+  async ctx(data) {
     try {
-      const componentList = await getRegularComponentNames()
-      return { componentList }
+      return { componentList: await data.regularComponentNames() }
     } catch (error) {
-      throw new Error(
-        `Failed to initialize component props tool: ${error instanceof Error ? error.message : "Unknown error"}`,
-      )
+      log(`get_component_props: no component list (${messageOf(error)})`)
+      return { componentList: [] }
     }
   },
-  exec(server, { ctx, name, description }) {
+  exec(server, { ctx, name, description, data }) {
     server.tool(
       name,
       description,
       {
-        component: z
-          .enum(ctx.componentList as [string, ...string[]])
-          .describe("The name of the IodisUI component to get properties for"),
+        component: componentNameSchema(
+          ctx.componentList,
+          "The name of the IodisUI component to get properties for",
+        ),
       },
       async ({ component }) => {
         try {
-          const json = await fetchComponentProps(component)
+          const json = await data.componentProps(component)
 
           return {
             content: [
@@ -38,14 +37,10 @@ export const getComponentPropsTool: Tool<{ componentList: string[] }> = {
             ],
           }
         } catch (error) {
-          return {
-            content: [
-              {
-                type: "text",
-                text: `Failed to get component props for ${component}: ${error instanceof Error ? error.message : "Unknown error"}`,
-              },
-            ],
-          }
+          return errorResult(
+            `Failed to get component props for ${component}`,
+            error,
+          )
         }
       },
     )

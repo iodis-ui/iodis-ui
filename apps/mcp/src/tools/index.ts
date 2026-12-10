@@ -1,4 +1,5 @@
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
+import type { DataSource } from "../lib/data.js"
 import type { Tool } from "../lib/types.js"
 import { customizeThemeTool } from "./customize-theme.js"
 import { getComponentExampleTool } from "./get-component-example.js"
@@ -18,20 +19,28 @@ const tools: Tool[] = [
   searchDocsTool,
 ]
 
-const registeredToolCache = new Map<string, Tool>()
+export const toolNames = tools.map((tool) => tool.name)
 
-export const initializeTools = async (server: McpServer) => {
+// Tools already registered, per server (the HTTP server initializes the same
+// server for every connection)
+const registered = new WeakMap<McpServer, Set<string>>()
+
+export const initializeTools = async (server: McpServer, data: DataSource) => {
+  let names = registered.get(server)
+  if (!names) registered.set(server, (names = new Set()))
+  const done = names
+
   await Promise.all(
     tools.map(async (tool) => {
-      const toolCtx = await tool.ctx?.()
-      if (registeredToolCache.has(tool.name)) {
-        return
-      }
-      registeredToolCache.set(tool.name, tool)
+      if (done.has(tool.name)) return
+      const toolCtx = await tool.ctx?.(data)
+      if (done.has(tool.name)) return
+      done.add(tool.name)
       tool.exec(server, {
         name: tool.name,
         description: tool.description,
         ctx: toolCtx,
+        data,
       })
     }),
   )

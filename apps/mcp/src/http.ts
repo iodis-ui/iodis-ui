@@ -3,17 +3,12 @@ import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/
 import { isInitializeRequest } from "@modelcontextprotocol/sdk/types.js"
 import express from "express"
 import { randomUUID } from "node:crypto"
-import { exitOnConfigError, getDocsUrl } from "./lib/config.js"
+import { createDataSource } from "./lib/data.js"
 import { server } from "./server.js"
 import { initializeTools } from "./tools/index.js"
 
-// Fail fast with a clear message before accepting connections
-try {
-  getDocsUrl()
-} catch (error) {
-  exitOnConfigError(error)
-  throw error
-}
+// Needs no configuration: built-in data by default, IODIS_DOCS_URL optional
+const data = createDataSource()
 
 const app = express()
 app.use(express.json())
@@ -50,7 +45,7 @@ app.post("/mcp", async (req, res) => {
       }
     }
 
-    await initializeTools(server)
+    await initializeTools(server, data)
 
     // Connect to the MCP server
     await server.connect(transport)
@@ -109,7 +104,7 @@ app.get("/sse", async (req, res) => {
     delete transports.sse[transport.sessionId]
   })
 
-  await initializeTools(server)
+  await initializeTools(server, data)
   await server.connect(transport)
 })
 

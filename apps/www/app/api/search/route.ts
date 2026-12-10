@@ -1,13 +1,7 @@
 import { BASE_URL } from "@/lib/constants"
 import { data } from "@/lib/search"
-import Fuse, { type IFuseOptions } from "fuse.js"
-
-interface InternalSearchItem {
-  label: string
-  value: string
-  description: string
-  category: string
-}
+import { type InternalSearchItem, searchFuseOptions } from "@/lib/search-data"
+import Fuse from "fuse.js"
 
 export interface SearchItem {
   label: string
@@ -15,21 +9,6 @@ export interface SearchItem {
   url: string
   description: string
   category: string
-}
-
-const fuseOptions: IFuseOptions<InternalSearchItem> = {
-  keys: [
-    { name: "label", weight: 0.5 },
-    { name: "description", weight: 0.3 },
-    { name: "category", weight: 0.2 },
-  ],
-  threshold: 0.3,
-  distance: 100,
-  minMatchCharLength: 2,
-  includeScore: true,
-  ignoreLocation: false,
-  findAllMatches: true,
-  useExtendedSearch: true,
 }
 
 function toSearchItem(item: InternalSearchItem): SearchItem {
@@ -44,7 +23,7 @@ function toSearchItem(item: InternalSearchItem): SearchItem {
 
 function searchItems(query: string): SearchItem[] {
   const allItems = Object.values(data).flat()
-  const fuse = new Fuse(allItems, fuseOptions)
+  const fuse = new Fuse(allItems, searchFuseOptions)
   const results = fuse.search(query)
 
   return results

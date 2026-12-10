@@ -1,21 +1,22 @@
 #!/usr/bin/env node
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
-import { exitOnConfigError, getDocsUrl } from "./lib/config.js"
+import { createDataSource, log } from "./lib/data.js"
+import { messageOf } from "./lib/result.js"
 import { server } from "./server.js"
 import { initializeTools } from "./tools/index.js"
 
 async function main() {
-  // Fail fast with a clear message before any tool fetches data
-  getDocsUrl()
+  // Needs no configuration: built-in data by default, IODIS_DOCS_URL optional
+  const data = createDataSource()
 
-  await initializeTools(server)
+  await initializeTools(server, data)
 
   const transport = new StdioServerTransport()
   await server.connect(transport)
 }
 
 main().catch((error) => {
-  exitOnConfigError(error)
-  console.error("Fatal error in main():", error)
+  // Only the stdio transport itself can fail here; report it without a stack
+  log(`Could not start the server: ${messageOf(error)}`)
   process.exit(1)
 })

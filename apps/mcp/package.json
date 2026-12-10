@@ -4,7 +4,8 @@
   "version": "2.1.1",
   "main": "dist/stdio.js",
   "files": [
-    "dist"
+    "dist",
+    "data"
   ],
   "sideEffects": false,
   "publishConfig": {
@@ -12,10 +13,13 @@
   },
   "author": "IodisUI",
   "scripts": {
+    "embed-data": "tsx scripts/embed-data.ts",
+    "prebuild": "pnpm embed-data",
     "build": "tsup && node -e \"require('node:fs').chmodSync('dist/stdio.js', 0o755)\"",
     "dev": "tsup --watch",
     "serve": "tsx --watch src/http.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs"
   },
   "bin": {
     "iodis-ui-mcp": "./dist/stdio.js"
@@ -32,6 +36,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.22.0",
     "express": "^5.1.0",
+    "fuse.js": "7.5.0",
     "zod": "^3.25.76"
   },
   "devDependencies": {

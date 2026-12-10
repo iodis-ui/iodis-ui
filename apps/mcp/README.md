@@ -3,9 +3,10 @@
 An MCP server that gives AI assistants access to IodisUI components, props,
 examples, theme tokens and documentation search.
 
-The server has no built-in component data. Every tool reads from the HTTP API of
-an IodisUI docs site (`/api/types`, `/r/examples`, `/api/theme`, `/api/search`),
-so a docs site must be running and its address set in `IODIS_DOCS_URL`.
+The server works offline and needs no configuration. The docs data (component
+props, examples, theme, search index) is built into the package (`data/`) when
+the server is built. A running docs site is optional: set `IODIS_DOCS_URL` to
+read newer data from it.
 
 ## Available Tools
 
@@ -17,39 +18,57 @@ so a docs site must be running and its address set in `IODIS_DOCS_URL`.
 - `installation` - Installation steps for supported frameworks
 - `search_docs` - Search the documentation
 
+## Where the data comes from
+
+| Tool                    | Built-in data (`data/`)            | With `IODIS_DOCS_URL`          |
+| ----------------------- | ---------------------------------- | ------------------------------ |
+| `list_components`       | `types/index.json`                 | `/api/types`                   |
+| `get_component_props`   | `types/<component>.json`           | `/api/types/<component>`       |
+| `get_component_example` | `examples/<component>.json`        | `/r/examples/<component>.json` |
+| `get_theme`             | `theme/index.json`                 | `/api/theme`                   |
+| `customize_theme`       | `theme/tokens.json` + text in code | `/api/theme/tokens`            |
+| `search_docs`           | `search.json` (Fuse.js index)      | `/api/search?query=`           |
+| `installation`          | text in code                       | (none)                         |
+
+`hstack` and `vstack` props come from `stack`, like on the docs site. Search
+results from the built-in index give the page path (`/docs/components/button`);
+with `IODIS_DOCS_URL` set they also give the full URL.
+
 ## Environment Variables
 
-| Variable         | Required | Purpose                                                          |
-| ---------------- | -------- | ---------------------------------------------------------------- |
-| `IODIS_DOCS_URL` | yes      | Base URL of the IodisUI docs site, e.g. `http://localhost:3000`. |
-| `PORT`           | no       | Port of the HTTP server (`src/http.ts`), default `3000`.         |
+| Variable         | Required | Purpose                                                                         |
+| ---------------- | -------- | ------------------------------------------------------------------------------- |
+| `IODIS_DOCS_URL` | no       | Base URL of an IodisUI docs site with newer data, e.g. `http://localhost:3000`. |
+| `PORT`           | no       | Port of the HTTP server (`src/http.ts`), default `3000`.                        |
 
-There is no default for `IODIS_DOCS_URL`. If it is missing or invalid, the
-server stops at startup with an error that says how to fix it.
+The server never stops at startup because of the configuration or the network:
+
+- Without `IODIS_DOCS_URL` it uses the built-in data.
+- With `IODIS_DOCS_URL` it asks the docs site first. When the site does not
+  respond, it prints one line on stderr (no stack trace), for example
+  `The docs site at http://localhost:3000 (IODIS_DOCS_URL) does not respond: fetch failed (ECONNREFUSED). Using the built-in data.`,
+  and asks the site again after a minute. When the site has no answer for an
+  item (HTTP 404), the item comes from the built-in data.
+- An invalid `IODIS_DOCS_URL` is ignored with a warning.
+- When a tool has no data, it returns a clear error (`isError`).
+
+At startup the server prints on stderr where its data comes from.
 
 ## Running locally
 
-1. Start the docs site from the repository root (serves
-   `http://localhost:3000`):
+1. Build the server (this embeds the docs data, see below):
 
    ```bash
-   pnpm www build
-   pnpm www start
+   pnpm mcp build
    ```
 
-2. Build the server:
-
-   ```bash
-   pnpm --filter @iodis-ui/react-mcp build
-   ```
-
-3. Register it with your assistant, using the absolute path to
+2. Register it with your assistant, using the absolute path to
    `apps/mcp/dist/stdio.js`.
 
    Claude Code:
 
    ```bash
-   claude mcp add iodis-ui --env IODIS_DOCS_URL=http://localhost:3000 -- node <path>/apps/mcp/dist/stdio.js
+   claude mcp add iodis-ui -- node <path>/apps/mcp/dist/stdio.js
    ```
 
    Claude Desktop, Cursor and other JSON configurations:
@@ -59,25 +78,62 @@ server stops at startup with an error that says how to fix it.
      "mcpServers": {
        "iodis-ui": {
          "command": "node",
-         "args": ["<path>/apps/mcp/dist/stdio.js"],
-         "env": {
-           "IODIS_DOCS_URL": "http://localhost:3000"
-         }
+         "args": ["<path>/apps/mcp/dist/stdio.js"]
        }
      }
    }
    ```
 
-The HTTP transport (`pnpm --filter @iodis-ui/react-mcp serve`) also listens on
-port `3000` by default. When the docs site runs on the same machine, set `PORT`
-to another value.
+   To read from a docs site, add `--env IODIS_DOCS_URL=http://localhost:3000`
+   (Claude Code) or `"env": { "IODIS_DOCS_URL": "http://localhost:3000" }`.
+
+The HTTP transport (`pnpm mcp serve`) also listens on port `3000` by default.
+When the docs site runs on the same machine, set `PORT` to another value.
+
+## Updating the built-in data
+
+`pnpm mcp build` runs `scripts/embed-data.ts` first (`prebuild`). It copies the
+data that the docs site generates in this repository into `data/`:
+
+| `data/`                           | Source in `apps/www` | Generated by                                  |
+| --------------------------------- | -------------------- | --------------------------------------------- |
+| `types/`                          | `public/r/types`     | `pnpm www generate:types`                     |
+| `examples/`                       | `public/r/examples`  | `pnpm www generate:examples` (in `www build`) |
+| `theme/index.json`, `tokens.json` | `public/r/theme`     | `pnpm www generate:theme` (in `www build`)    |
+| `search.json`                     | `.velite/docs.json`  | velite (in `pnpm www build`)                  |
+
+After a change to components, examples, theme or docs pages:
+
+```bash
+pnpm www generate:types   # when props changed
+pnpm www build            # examples, theme and the docs index
+pnpm mcp build            # embeds the data and builds the server
+```
+
+The step stops with a clear message when generated data is missing or invalid,
+or when it still mentions the name of the project IodisUI started from. The
+previous `data/` is kept in that case. `data/` is generated and not committed;
+it is part of the published package (`files`).
+
+## Tests
+
+```bash
+pnpm test --run apps/mcp   # unit tests: data layer, tools, embed step
+pnpm mcp smoke             # built server + MCP client: offline, unreachable site
+pnpm mcp smoke -- --site http://localhost:3000   # also: data from a running site
+```
+
+`pnpm mcp smoke` starts `dist/stdio.js` without `IODIS_DOCS_URL` and with the
+network blocked in the server process, then with an address where nothing
+listens. Every case checks that `tools/list` has the 7 tools and that every tool
+returns data.
 
 ## Development
 
 ```bash
 pnpm install
-pnpm build
-pnpm dev
+pnpm mcp build
+pnpm mcp dev     # tsup --watch (does not refresh data/)
 ```
 
 ## License

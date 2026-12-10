@@ -1,35 +1,32 @@
-import { z } from "zod"
-import { fetchComponentExample, getAllComponentNames } from "../lib/fetch.js"
+import { log } from "../lib/data.js"
+import { componentNameSchema, errorResult, messageOf } from "../lib/result.js"
 import type { Tool } from "../lib/types.js"
 
 export const getComponentExampleTool: Tool<{ componentList: string[] }> = {
   name: "get_component_example",
   description:
     "Retrieve comprehensive example code and usage patterns for a specific IodisUI component. This tool provides practical implementation examples including basic usage, advanced configurations, and common use cases with complete code snippets.",
-  async ctx() {
+  async ctx(data) {
     try {
-      const componentList = await getAllComponentNames()
-      return { componentList }
+      return { componentList: await data.allComponentNames() }
     } catch (error) {
-      throw new Error(
-        `Failed to initialize component example tool: ${error instanceof Error ? error.message : "Unknown error"}`,
-      )
+      log(`get_component_example: no component list (${messageOf(error)})`)
+      return { componentList: [] }
     }
   },
-  exec(server, { ctx, name, description }) {
+  exec(server, { ctx, name, description, data }) {
     server.tool(
       name,
       description,
       {
-        component: z
-          .enum(ctx.componentList as [string, ...string[]])
-          .describe(
-            "The name of the IodisUI component to get example code for",
-          ),
+        component: componentNameSchema(
+          ctx.componentList,
+          "The name of the IodisUI component to get example code for",
+        ),
       },
       async ({ component }) => {
         try {
-          const json = await fetchComponentExample(component)
+          const json = await data.componentExample(component)
 
           return {
             content: [
@@ -40,14 +37,10 @@ export const getComponentExampleTool: Tool<{ componentList: string[] }> = {
             ],
           }
         } catch (error) {
-          return {
-            content: [
-              {
-                type: "text",
-                text: `Failed to fetch example for component ${component}: ${error instanceof Error ? error.message : "Unknown error"}`,
-              },
-            ],
-          }
+          return errorResult(
+            `Failed to get examples for component ${component}`,
+            error,
+          )
         }
       },
     )
