@@ -151,8 +151,11 @@ versus the component directory `radio-group`) is linked in
 
 Then restart the MCP server in the assistant. The embed step stops with a clear
 message, and keeps the previous `apps/mcp/data`, when generated data is missing
-or invalid, or when it still mentions the name of the project IodisUI started
-from. To check the result:
+or invalid, when it still mentions the name of the project IodisUI started from,
+or when it contains carriage returns. The repository uses LF line endings
+(`.gitattributes`). On Windows, also run `git config core.autocrlf false` in a
+new clone (it is not part of the repository); scripts that write sources must
+write LF. To check the result:
 
 ```bash
 pnpm test --run apps/mcp

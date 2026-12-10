@@ -115,9 +115,10 @@ pnpm mcp build            # embeds the data and builds the server
 ```
 
 The step stops with a clear message when generated data is missing or invalid,
-or when it still mentions the name of the project IodisUI started from. The
-previous `data/` is kept in that case. `data/` is generated and not committed;
-it is part of the published package (`files`).
+when it still mentions the name of the project IodisUI started from, or when it
+contains carriage returns (CRLF sources in the working tree). The previous
+`data/` is kept in that case. `data/` is generated and not committed; it is part
+of the published package (`files`).
 
 ## Tests
 
@@ -129,8 +130,8 @@ pnpm mcp smoke -- --site http://localhost:3000   # also: data from a running sit
 
 `data-coverage.test.ts` reads the generated data of the docs site
 (`apps/www/public/r`) through the data layer and fails when a component of the
-index has no props or no examples, or when a props table of the docs finds no
-props.
+index has no props or no examples, when a props table of the docs finds no
+props, or when a generated JSON file contains a carriage return.
 
 `pnpm mcp smoke` starts `dist/stdio.js` without `IODIS_DOCS_URL` and with the
 network blocked in the server process, then with an address where nothing

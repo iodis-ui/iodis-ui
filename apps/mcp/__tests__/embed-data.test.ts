@@ -160,6 +160,34 @@ describe("fails with a clear message and keeps the previous data", () => {
     expect(read("examples/button.json").examples).toEqual([])
   })
 
+  test("when the data contains carriage returns (CRLF sources)", async () => {
+    writeJson(wwwDir, "public/r/examples/button.json", {
+      name: "button",
+      examples: [
+        { content: "export const Demo = () => {\r\n  return null\r\n}" },
+      ],
+    })
+
+    const error = await embedData({ wwwDir, outDir }).catch((e) => e)
+    expect(error).toBeInstanceOf(EmbedDataError)
+    expect(error.message).toContain(
+      "contains carriage returns (\\r, CRLF line endings):\n  - examples/button.json",
+    )
+    expect(read("examples/button.json").examples).toEqual([])
+  })
+
+  test("a backslash followed by r in code is not a carriage return", async () => {
+    writeJson(wwwDir, "public/r/examples/button.json", {
+      name: "button",
+      examples: [{ content: "const lines = text.split(/\\r?\\n/)" }],
+    })
+
+    await embedData({ wwwDir, outDir })
+    expect(read("examples/button.json").examples[0].content).toBe(
+      "const lines = text.split(/\\r?\\n/)",
+    )
+  })
+
   test("when a file is not valid JSON", async () => {
     writeFileSync(join(wwwDir, "public/r/types/button.json"), "{ broken")
 

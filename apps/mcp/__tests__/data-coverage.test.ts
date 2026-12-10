@@ -149,3 +149,46 @@ describe("generated docs data (apps/www/public/r)", () => {
     expect(missing, `Props tables without props. ${REGENERATE}`).toEqual([])
   })
 })
+
+describe("generated docs data has LF line endings", () => {
+  // CRLF sources in the working tree (Windows) end up in the generated data,
+  // as line endings of the files or as "\r" inside the code of examples and
+  // snippets. The embed step of the MCP server refuses such data as well.
+  const dirs = [
+    join(generatedDir, "types"),
+    join(generatedDir, "examples"),
+    join(generatedDir, "theme"),
+    join(wwwDir, "public", "compositions"),
+  ]
+
+  test("no generated JSON file contains a carriage return", () => {
+    const files = dirs.flatMap((dir) =>
+      readdirSync(dir, { recursive: true, encoding: "utf8" })
+        .filter((file) => file.endsWith(".json"))
+        .map((file) => join(dir, file)),
+    )
+    expect(files.length).toBeGreaterThan(300)
+
+    const withCarriageReturn = files.flatMap((file) => {
+      const text = readFileSync(file, "utf-8")
+      const problems: string[] = []
+      if (text.includes("\r")) problems.push("CRLF line endings")
+      let inStrings = false
+      JSON.stringify(JSON.parse(text), (_key, item: unknown) => {
+        if (typeof item === "string" && item.includes("\r")) inStrings = true
+        return item
+      })
+      if (inStrings) problems.push('"\\r" in its strings')
+      const name = file
+        .slice(wwwDir.length + 1)
+        .split("\\")
+        .join("/")
+      return problems.length ? [`${name}: ${problems.join(", ")}`] : []
+    })
+
+    expect(
+      withCarriageReturn,
+      "Generated data with carriage returns. Check the sources out with LF line endings (.gitattributes: eol=lf, core.autocrlf=false) and regenerate the data.",
+    ).toEqual([])
+  })
+})

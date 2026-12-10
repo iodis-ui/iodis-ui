@@ -215,12 +215,21 @@ export async function embedData(
     ...counts,
   })
 
-  // Serialize and check the brand before writing anything
+  // Serialize and check the brand and the line endings before writing
+  // anything
   const output = new Map<string, string>()
   const leaked: string[] = []
+  const withCarriageReturn: string[] = []
   for (const [path, value] of files) {
-    const text = JSON.stringify(value)
+    let carriageReturn = false
+    const text = JSON.stringify(value, (_key, item: unknown) => {
+      if (typeof item === "string" && item.includes("\r")) {
+        carriageReturn = true
+      }
+      return item
+    })
     if (OLD_BRAND_PATTERN.test(text)) leaked.push(path)
+    if (carriageReturn) withCarriageReturn.push(path)
     output.set(path, text)
   }
   if (leaked.length > 0) {
@@ -230,6 +239,18 @@ export async function embedData(
         ...leaked.map((path) => `  - ${path}`),
         "",
         "Fix the source in apps/www and regenerate the data.",
+      ].join("\n"),
+    )
+  }
+  if (withCarriageReturn.length > 0) {
+    throw new EmbedDataError(
+      [
+        "The generated docs data contains carriage returns (\\r, CRLF line endings):",
+        ...withCarriageReturn.map((path) => `  - ${path}`),
+        "",
+        "The sources in the working tree have CRLF line endings. Check them out",
+        "again with LF (.gitattributes: eol=lf, core.autocrlf=false) and",
+        "regenerate the data in apps/www.",
       ].join("\n"),
     )
   }
