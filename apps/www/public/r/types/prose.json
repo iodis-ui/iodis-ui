@@ -1,0 +1,22 @@
+{
+  "Prose": {
+    "props": {
+      "size": {
+        "type": "\"md\" | \"lg\"",
+        "isRequired": false,
+        "defaultValue": "md",
+        "description": "The size of the text: `md` uses the `sm` font size, `lg` the `md` font size."
+      },
+      "as": {
+        "type": "React.ElementType",
+        "isRequired": false,
+        "description": "The underlying element to render."
+      },
+      "asChild": {
+        "type": "boolean",
+        "isRequired": false,
+        "description": "Use the provided child element as the default rendered element, combining their props and behavior."
+      }
+    }
+  }
+}

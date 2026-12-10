@@ -30,9 +30,13 @@ read newer data from it.
 | `search_docs`           | `search.json` (Fuse.js index)      | `/api/search?query=`           |
 | `installation`          | text in code                       | (none)                         |
 
-`hstack` and `vstack` props come from `stack`, like on the docs site. Search
-results from the built-in index give the page path (`/docs/components/button`);
-with `IODIS_DOCS_URL` set they also give the full URL.
+Every component of the index has props and examples (charts: examples only).
+Names whose data lives under another name, such as `radio` (props of
+`radio-group`) or `toast` (examples of the "Toast" page, `toaster-*`), get a
+copy of that data from the generators of the docs site; the links are listed in
+`apps/www/utils/component-data-links.ts`. Search results from the built-in index
+give the page path (`/docs/components/button`); with `IODIS_DOCS_URL` set they
+also give the full URL.
 
 ## Environment Variables
 
@@ -118,10 +122,15 @@ it is part of the published package (`files`).
 ## Tests
 
 ```bash
-pnpm test --run apps/mcp   # unit tests: data layer, tools, embed step
+pnpm test --run apps/mcp   # unit tests: data layer, tools, embed step, data coverage
 pnpm mcp smoke             # built server + MCP client: offline, unreachable site
 pnpm mcp smoke -- --site http://localhost:3000   # also: data from a running site
 ```
+
+`data-coverage.test.ts` reads the generated data of the docs site
+(`apps/www/public/r`) through the data layer and fails when a component of the
+index has no props or no examples, or when a props table of the docs finds no
+props.
 
 `pnpm mcp smoke` starts `dist/stdio.js` without `IODIS_DOCS_URL` and with the
 network blocked in the server process, then with an address where nothing

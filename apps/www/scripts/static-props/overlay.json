@@ -1,0 +1,75 @@
+{
+  "Overlay": {
+    "props": {
+      "open": {
+        "type": "boolean",
+        "isRequired": false,
+        "description": "Whether the overlay is currently open. Injected into the overlay component by `createOverlay`."
+      },
+      "onOpenChange": {
+        "type": "(e: { open: boolean }) => void",
+        "isRequired": false,
+        "description": "Callback fired when the overlay's open state changes. Injected into the overlay component by `createOverlay`."
+      },
+      "onExitComplete": {
+        "type": "() => void",
+        "isRequired": false,
+        "description": "Callback fired when the overlay's exit animation completes. Injected into the overlay component by `createOverlay`."
+      }
+    }
+  },
+  "CreateOverlayReturn": {
+    "props": {
+      "Viewport": {
+        "type": "React.ElementType",
+        "isRequired": true,
+        "description": "The root component that renders all active overlays."
+      },
+      "open": {
+        "type": "(id: string, props: TProps) => Promise<TReturn | undefined>",
+        "isRequired": true,
+        "description": "Opens a new overlay with the given id and props. Resolves with the value the overlay returns when it closes."
+      },
+      "close": {
+        "type": "(id: string, value?: TReturn) => Promise<void>",
+        "isRequired": true,
+        "description": "Closes the overlay with the given id and returns the value."
+      },
+      "update": {
+        "type": "(id: string, props: TProps) => void",
+        "isRequired": true,
+        "description": "Updates the props of the overlay with the given id."
+      },
+      "remove": {
+        "type": "(id: string) => void",
+        "isRequired": true,
+        "description": "Removes the overlay with the given id."
+      },
+      "removeAll": {
+        "type": "() => void",
+        "isRequired": true,
+        "description": "Removes all overlays."
+      },
+      "get": {
+        "type": "(id: string) => TProps",
+        "isRequired": true,
+        "description": "Gets the props of the overlay with the given id."
+      },
+      "has": {
+        "type": "(id: string) => boolean",
+        "isRequired": true,
+        "description": "Checks if the overlay with the given id exists."
+      },
+      "getSnapshot": {
+        "type": "() => TProps[]",
+        "isRequired": true,
+        "description": "Gets the current snapshot of the overlays."
+      },
+      "waitForExit": {
+        "type": "(id: string) => Promise<void>",
+        "isRequired": true,
+        "description": "Waits for the exit animation of the overlay with the given id to complete."
+      }
+    }
+  }
+}

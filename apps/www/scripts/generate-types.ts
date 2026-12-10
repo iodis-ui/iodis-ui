@@ -1,6 +1,8 @@
 import { deepMerge } from "@/lib/deep-merge"
+import { propsLinks } from "@/utils/component-data-links"
 import { extractTypes } from "@/utils/extract-types"
 import {
+  fileComponentList,
   getComponentDir,
   getComponentList,
   staticComponentList,
@@ -12,10 +14,17 @@ import {
   filterEmpty,
   isEmptyObject,
   toComponentCase,
+  uniq,
 } from "@/utils/shared"
 import { defaultSystem } from "@iodis-ui/react/preset"
 import { ensureDirSync } from "fs-extra"
-import { existsSync, globSync, readFileSync, writeFileSync } from "node:fs"
+import {
+  copyFileSync,
+  existsSync,
+  globSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs"
 import { basename, join } from "node:path"
 import { camelCase, kebabCase } from "scule"
 import ts from "typescript"
@@ -61,7 +70,19 @@ async function getRecipeProps() {
 
 async function getComponentDirectories() {
   const componentList = await getComponentList()
-  return Array.from(new Set([...componentList, ...staticComponentList]))
+  return uniq([...componentList, ...staticComponentList, ...fileComponentList])
+}
+
+/** `index.ts(x)` of a component directory, or the file of a file component. */
+function getComponentEntry(componentDir: string, dir: string) {
+  const candidates = [
+    join(componentDir, dir, "index.ts"),
+    join(componentDir, dir, "index.tsx"),
+    join(componentDir, `${dir}.tsx`),
+  ]
+  const entry = candidates.find(existsSync)
+  if (!entry) throw new Error(`No entry file for the component "${dir}"`)
+  return entry
 }
 
 function extractDefaultPropsFromSource(
@@ -208,11 +229,29 @@ async function writeStaticProps(
   })
 }
 
+/**
+ * Index entries whose props live under another name (`radio` → `radio-group`,
+ * see `utils/component-data-links.ts`) get a copy of that props file.
+ */
+function writeLinkedProps(outDir: string) {
+  for (const [name, link] of Object.entries(propsLinks)) {
+    const source = join(outDir, `${link.from}.json`)
+    if (!existsSync(source)) {
+      throw new Error(
+        `Props link "${name}" → "${link.from}": ${source} does not exist`,
+      )
+    }
+    copyFileSync(source, join(outDir, `${name}.json`))
+  }
+}
+
 async function writeIndexFile(outDir: string) {
   const allDirs = await getComponentDirectories()
   const indexContent = JSON.stringify(
     {
-      components: allDirs.concat(...exampleOnlyComponents, "hstack", "vstack"),
+      components: uniq(
+        allDirs.concat(...exampleOnlyComponents, "hstack", "vstack"),
+      ),
       charts: chartComponents,
     },
     null,
@@ -321,10 +360,7 @@ async function extractComponents(components?: string[]) {
     const recipeKey = camelCase(dir)
     console.log(`Extracting ${dir}...`)
 
-    let inPath = join(componentDir, dir, "index.ts")
-    if (!existsSync(inPath)) {
-      inPath = join(componentDir, dir, "index.tsx")
-    }
+    const inPath = getComponentEntry(componentDir, dir)
 
     const content = readFileSync(inPath, "utf-8")
     const valueExports = getValueExports(content)
@@ -357,6 +393,7 @@ async function extractComponents(components?: string[]) {
       join(componentMainPath, `${dir}.ts`),
       join(componentMainPath, "index.tsx"),
       join(componentMainPath, "index.ts"),
+      inPath,
     ]
     const mainFile = mainFiles.find(existsSync)
 
@@ -483,7 +520,8 @@ async function run() {
     specificComponents.length > 0 ? specificComponents : undefined,
   )
 
-  // Always generate the index file
+  // Always generate the linked props and the index file
+  writeLinkedProps(outDir)
   await writeIndexFile(outDir)
 }
 

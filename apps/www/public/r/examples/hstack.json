@@ -1,0 +1,17 @@
+{
+  "name": "hstack",
+  "note": "HStack is documented on the \"Stack\" page; these are its examples that use HStack.",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "stack-with-hstack",
+      "content": "export const StackWithHstack = () => {\n  return (\n    <HStack>\n      <Box h=\"10\" />\n      <Box h=\"5\" />\n      <Box h=\"20\" />\n    </HStack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { HStack } from \"@iodis-ui/react\"",
+        "import { Box } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Stack } from \"@iodis-ui/react\""
+    }
+  ]
+}

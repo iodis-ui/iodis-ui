@@ -149,6 +149,7 @@ function extractTypeExports(code: string) {
   }
 
   const exported: ExportedType = {}
+  const declared = new Set<string>()
 
   const exportedTypeRegex = /export type\s*{([^}]+)}/g
   let match = exportedTypeRegex.exec(code)
@@ -162,9 +163,20 @@ function extractTypeExports(code: string) {
     match = exportedTypeRegex.exec(code)
   }
 
+  // Props declared in the entry file itself (`index.tsx` of a component like
+  // Square, or a file component like Theme) are not re-exported with
+  // `export type { ... }`: pick up their declarations too.
+  const declaredPropsRegex =
+    /export\s+(?:interface|type)\s+([A-Za-z0-9_]+Props)\b/g
+  match = declaredPropsRegex.exec(code)
+  while (match != null) {
+    if (!exported[match[1]]) declared.add(match[1])
+    match = declaredPropsRegex.exec(code)
+  }
+
   const exportedTypes = Object.keys(exported).filter(Boolean)
 
-  return exportedTypes
+  return { exportedTypes, declaredTypes: Array.from(declared) }
 }
 
 function shouldIgnoreProperty(property: ts.Symbol) {
@@ -181,11 +193,20 @@ export async function extractTypes(file: string) {
   const content = await readFile(file, "utf8")
   const searchType = createTypeSearch("tsconfig.json", { shouldIgnoreProperty })
 
-  const promises = await Promise.all(
-    extractTypeExports(content)?.map(searchType),
+  const { exportedTypes, declaredTypes } = extractTypeExports(content)
+  const exported = await Promise.all(exportedTypes.map(searchType))
+  // A declared interface whose props all come from elsewhere (e.g. Ark UI's
+  // `Format.NumberProps`) adds an empty part: keep only parts with props.
+  const declared = (await Promise.all(declaredTypes.map(searchType))).map(
+    (value) =>
+      Object.fromEntries(
+        Object.entries(value).filter(
+          ([, props]) => Object.keys(props).length > 0,
+        ),
+      ),
   )
 
-  return promises
+  return [...exported, ...declared]
     .filter((value) => Object.keys(value).length !== 0)
     .reduce((acc, value) => ({ ...acc, ...value }), {})
 }

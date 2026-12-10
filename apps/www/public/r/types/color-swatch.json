@@ -1,6 +1,10 @@
 {
   "ColorSwatch": {
     "props": {
+      "value": {
+        "type": "string",
+        "isRequired": true
+      },
       "as": {
         "type": "React.ElementType",
         "isRequired": false,
@@ -22,6 +26,14 @@
         "defaultValue": "rounded",
         "isRequired": false,
         "description": "The shape of the component"
+      }
+    }
+  },
+  "ColorSwatchMix": {
+    "props": {
+      "items": {
+        "type": "string[]",
+        "isRequired": true
       }
     }
   }

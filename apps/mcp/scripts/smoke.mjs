@@ -61,6 +61,17 @@ const CALLS = [
     { component: "button" },
     (t) => JSON.parse(t).examples.length > 0,
   ],
+  // Linked names (apps/www/utils/component-data-links.ts)
+  [
+    "get_component_props",
+    { component: "radio" },
+    (t) => "Root" in JSON.parse(t),
+  ],
+  [
+    "get_component_example",
+    { component: "radio-group" },
+    (t) => JSON.parse(t).examples.length > 0,
+  ],
   ["get_theme", {}, (t) => t.includes("semanticTokens")],
   [
     "customize_theme",

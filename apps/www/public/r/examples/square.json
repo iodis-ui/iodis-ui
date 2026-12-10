@@ -1,0 +1,20 @@
+{
+  "name": "square",
+  "note": "Square is documented on the \"Center\" page; these are its examples that use Square.",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "center-with-square",
+      "content": "export const CenterWithSquare = () => {\n  return (\n    <Square size=\"10\" bg=\"purple.700\" color=\"white\">\n      <LuPhoneForwarded />\n    </Square>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Square } from \"@iodis-ui/react\"",
+        "import { LuPhoneForwarded } from \"react-icons/lu\""
+      ],
+      "importPath": "import { Center } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "react-icons"
+      ]
+    }
+  ]
+}

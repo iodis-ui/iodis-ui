@@ -117,6 +117,7 @@
     "tree-view",
     "visually-hidden",
     "wrap",
+    "theme",
     "close-button",
     "overlay",
     "password-input",
@@ -125,7 +126,6 @@
     "rating",
     "rich-text-editor",
     "segmented-control",
-    "theme",
     "toaster",
     "hstack",
     "vstack"

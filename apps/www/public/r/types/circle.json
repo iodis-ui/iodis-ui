@@ -1,6 +1,11 @@
 {
   "Circle": {
     "props": {
+      "size": {
+        "type": "BoxProps[\"boxSize\"] | undefined",
+        "isRequired": false,
+        "description": "The size (width and height) of the square"
+      },
       "as": {
         "type": "React.ElementType",
         "isRequired": false,

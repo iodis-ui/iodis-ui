@@ -1,0 +1,16 @@
+{
+  "name": "environment",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "environment-basic",
+      "content": "\"use client\"\nexport const EnvironmentBasic = () => {\n  // Without `value`, the provider uses the root node it is rendered in.\n  // In an iframe or a shadow root, pass it: `value={() => shadowRoot}`.\n  return (\n    <EnvironmentProvider>\n      <RootNodeInfo />\n    </EnvironmentProvider>\n  )\n}\n\nconst RootNodeInfo = () => {\n  const env = useEnvironmentContext()\n  const [rootNode, setRootNode] = useState<string | null>(null)\n  return (\n    <Stack gap=\"3\" align=\"flex-start\">\n      <Button\n        size=\"sm\"\n        variant=\"outline\"\n        onClick={() => setRootNode(env.getRootNode().nodeName)}\n      >\n        Read the root node\n      </Button>\n      <Text>\n        Root node: <Code>{rootNode ?? \"not read yet\"}</Code>\n      </Text>\n    </Stack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import {\n  Button,\n  Code,\n  EnvironmentProvider,\n  Stack,\n  Text,\n  useEnvironmentContext,\n} from \"@iodis-ui/react\"",
+        "import { useState } from \"react\""
+      ],
+      "importPath": "import { Environment } from \"@iodis-ui/react\""
+    }
+  ]
+}

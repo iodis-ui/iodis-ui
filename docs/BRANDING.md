@@ -142,6 +142,13 @@ pnpm www build            # examples, theme and the docs index
 pnpm mcp build            # embeds the data and builds the server
 ```
 
+Every component of the index must have props and examples:
+`apps/mcp/__tests__/data-coverage.test.ts` fails otherwise. A component whose
+data lives under another name (a docs page or snippet name such as `radio`
+versus the component directory `radio-group`) is linked in
+`apps/www/utils/component-data-links.ts`; a new component needs examples in
+`apps/compositions/src/examples` (`<component>-*.tsx`).
+
 Then restart the MCP server in the assistant. The embed step stops with a clear
 message, and keeps the previous `apps/mcp/data`, when generated data is missing
 or invalid, or when it still mentions the name of the project IodisUI started

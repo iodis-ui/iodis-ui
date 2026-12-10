@@ -1,0 +1,43 @@
+{
+  "name": "input-addon",
+  "note": "InputAddon is rendered by InputGroup: pass `startAddon` or `endAddon` to InputGroup instead of using InputAddon directly. These are the Input examples that do that.",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "input-with-end-addon",
+      "content": "export const InputWithEndAddon = () => {\n  return (\n    <InputGroup endAddon=\".com\">\n      <Input placeholder=\"yoursite\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-addon",
+      "content": "export const InputWithStartAddon = () => {\n  return (\n    <InputGroup startAddon=\"https://\">\n      <Input placeholder=\"yoursite.com\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-and-end-addon",
+      "content": "export const InputWithStartAndEndAddon = () => {\n  return (\n    <InputGroup startAddon=\"$\" endAddon=\"USD\">\n      <Input placeholder=\"0.00\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-element-end-addon",
+      "content": "export const InputWithStartElementEndAddon = () => {\n  return (\n    <InputGroup startElement=\"$\" endAddon=\"USD\">\n      <Input placeholder=\"0.00\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    }
+  ]
+}

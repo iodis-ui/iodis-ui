@@ -1,0 +1,17 @@
+{
+  "name": "vstack",
+  "note": "VStack is documented on the \"Stack\" page; these are its examples that use VStack.",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "stack-with-vstack",
+      "content": "export const StackWithVstack = () => {\n  return (\n    <VStack>\n      <Box w=\"50%\" h=\"20\" />\n      <Box w=\"25%\" h=\"20\" />\n      <Box w=\"100%\" h=\"20\" />\n    </VStack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { VStack } from \"@iodis-ui/react\"",
+        "import { Box } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Stack } from \"@iodis-ui/react\""
+    }
+  ]
+}

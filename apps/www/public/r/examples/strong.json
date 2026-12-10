@@ -1,0 +1,15 @@
+{
+  "name": "strong",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "strong-basic",
+      "content": "export const StrongBasic = () => {\n  return (\n    <Text>\n      Back up your files <Strong>before</Strong> you update the app.\n    </Text>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Strong, Text } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Strong } from \"@iodis-ui/react\""
+    }
+  ]
+}

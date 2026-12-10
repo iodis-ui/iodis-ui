@@ -1,0 +1,32 @@
+{
+  "Root": {
+    "props": {
+      "editor": {
+        "type": "Editor | null",
+        "isRequired": true,
+        "description": "The Tiptap editor instance, from `useEditor` of `@tiptap/react`. It is shared with the toolbar controls through context."
+      },
+      "disabled": {
+        "type": "boolean",
+        "isRequired": false,
+        "description": "Whether the editor is disabled: the content is dimmed and does not take pointer events."
+      }
+    }
+  },
+  "Toolbar": {
+    "props": {
+      "variant": {
+        "type": "\"fixed\" | \"sticky\" | \"floating\"",
+        "isRequired": false,
+        "defaultValue": "fixed",
+        "description": "How the toolbar is placed: above the content, sticky while the content scrolls, or as a floating panel."
+      },
+      "stickyOffset": {
+        "type": "string",
+        "isRequired": false,
+        "defaultValue": "0px",
+        "description": "The top offset of the toolbar when `variant` is `sticky`."
+      }
+    }
+  }
+}

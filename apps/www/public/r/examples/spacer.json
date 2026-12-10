@@ -1,0 +1,16 @@
+{
+  "name": "spacer",
+  "note": "Spacer is documented on the \"Flex\" page; these are its examples that use Spacer.",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "flex-with-spacer",
+      "content": "export const FlexWithSpacer = () => {\n  return (\n    <Flex>\n      <Box p=\"4\" bg=\"red.400\" color=\"white\">\n        Box 1\n      </Box>\n      <Spacer />\n      <Box p=\"4\" bg=\"green.400\" color=\"white\">\n        Box 2\n      </Box>\n    </Flex>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Box, Flex, Spacer } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Flex } from \"@iodis-ui/react\""
+    }
+  ]
+}

@@ -35,3 +35,9 @@ export const staticComponentList = [
   "radiomark",
   "heading",
 ]
+
+/**
+ * Components that are a single file in the components directory instead of a
+ * directory (`packages/react/src/components/theme.tsx`).
+ */
+export const fileComponentList = ["theme"]

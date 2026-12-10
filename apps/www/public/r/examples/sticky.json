@@ -1,0 +1,15 @@
+{
+  "name": "sticky",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "sticky-basic",
+      "content": "export const StickyBasic = () => {\n  return (\n    <Box maxW=\"sm\" height=\"48\" overflowY=\"auto\" borderWidth=\"1px\" rounded=\"l2\">\n      {sections.map((section) => (\n        <Box key={section.title}>\n          <Sticky\n            bg=\"bg.subtle\"\n            px=\"4\"\n            py=\"2\"\n            borderBottomWidth=\"1px\"\n            fontWeight=\"medium\"\n          >\n            {section.title}\n          </Sticky>\n          {section.items.map((item) => (\n            <Text key={item} px=\"4\" py=\"2\" textStyle=\"sm\">\n              {item}\n            </Text>\n          ))}\n        </Box>\n      ))}\n    </Box>\n  )\n}\n\nconst sections = [\n  { title: \"Fruits\", items: [\"Apple\", \"Banana\", \"Cherry\", \"Mango\"] },\n  { title: \"Vegetables\", items: [\"Carrot\", \"Leek\", \"Pepper\", \"Spinach\"] },\n  { title: \"Grains\", items: [\"Barley\", \"Oats\", \"Rice\", \"Wheat\"] },\n]\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Box, Sticky, Text } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Sticky } from \"@iodis-ui/react\""
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "name": "input-group",
+  "note": "InputGroup is documented on the \"Input\" page; these are its examples that use InputGroup.",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "input-with-card-details",
+      "content": "\"use client\"\nconst images = cardImages as unknown as CardImages\n\nconst CardImage = (props: ReturnType<typeof usePaymentInputs>) => {\n  const { meta, getCardImageProps } = props\n  return (\n    <Show\n      when={meta.cardType}\n      fallback={<LuCreditCard size={16} aria-hidden=\"true\" />}\n    >\n      <svg {...getCardImageProps({ images })} />\n    </Show>\n  )\n}\n\nexport const InputWithCardDetails = () => {\n  const payment = usePaymentInputs()\n  return (\n    <Box spaceY=\"-1px\">\n      <InputGroup\n        zIndex={{ _focusWithin: \"1\" }}\n        endElement={<CardImage {...payment} />}\n      >\n        <Input roundedBottom=\"0\" {...payment.getCardNumberProps()} />\n      </InputGroup>\n      <Group w=\"full\" attached>\n        <Input roundedTopLeft=\"0\" {...payment.getExpiryDateProps()} />\n        <Input roundedTopRight=\"0\" {...payment.getCVCProps()} />\n      </Group>\n    </Box>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Box, Group, Input, InputGroup, Show } from \"@iodis-ui/react\"",
+        "import { LuCreditCard } from \"react-icons/lu\"",
+        "import { usePaymentInputs } from \"react-payment-inputs\"",
+        "import cardImages, { type CardImages } from \"react-payment-inputs/images\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "react-icons",
+        "react-payment-inputs"
+      ]
+    },
+    {
+      "name": "input-with-card-number",
+      "content": "\"use client\"\nexport const InputWithCardNumber = () => {\n  const { wrapperProps, getCardNumberProps } = usePaymentInputs()\n  return (\n    <InputGroup {...wrapperProps} endElement={<LuCreditCard />}>\n      <Input {...getCardNumberProps()} />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\"",
+        "import { LuCreditCard } from \"react-icons/lu\"",
+        "import { usePaymentInputs } from \"react-payment-inputs\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "react-icons",
+        "react-payment-inputs"
+      ]
+    },
+    {
+      "name": "input-with-character-counter",
+      "content": "\"use client\"\nconst MAX_CHARACTERS = 20\n\nexport const InputWithCharacterCounter = () => {\n  const [value, setValue] = useState(\"\")\n  return (\n    <InputGroup\n      endElement={\n        <Span color=\"fg.muted\" textStyle=\"xs\">\n          {value.length} / {MAX_CHARACTERS}\n        </Span>\n      }\n    >\n      <Input\n        placeholder=\"Enter your message\"\n        value={value}\n        maxLength={MAX_CHARACTERS}\n        onChange={(e) => {\n          setValue(e.currentTarget.value.slice(0, MAX_CHARACTERS))\n        }}\n      />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup, Span } from \"@iodis-ui/react\"",
+        "import { useState } from \"react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-clear-button",
+      "content": "\"use client\"\nexport const InputWithClearButton = () => {\n  const [value, setValue] = useState(\"Initial value\")\n  const inputRef = useRef<HTMLInputElement | null>(null)\n\n  const endElement = value ? (\n    <CloseButton\n      size=\"xs\"\n      onClick={() => {\n        setValue(\"\")\n        inputRef.current?.focus()\n      }}\n      me=\"-2\"\n    />\n  ) : undefined\n\n  return (\n    <InputGroup endElement={endElement}>\n      <Input\n        ref={inputRef}\n        placeholder=\"Email\"\n        value={value}\n        onChange={(e) => {\n          setValue(e.currentTarget.value)\n        }}\n      />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { CloseButton, Input, InputGroup } from \"@iodis-ui/react\"",
+        "import { useRef, useState } from \"react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-end-addon",
+      "content": "export const InputWithEndAddon = () => {\n  return (\n    <InputGroup endAddon=\".com\">\n      <Input placeholder=\"yoursite\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-end-icon",
+      "content": "export const InputWithEndIcon = () => {\n  return (\n    <InputGroup endElement={<LuMail />}>\n      <Input placeholder=\"Email\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\"",
+        "import { LuMail } from \"react-icons/lu\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "react-icons"
+      ]
+    },
+    {
+      "name": "input-with-end-text",
+      "content": "export const InputWithEndText = () => {\n  return (\n    <InputGroup endElement=\".com\">\n      <Input placeholder=\"yoursite\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-kbd",
+      "content": "export const InputWithKbd = () => (\n  <InputGroup flex=\"1\" startElement={<LuSearch />} endElement={<Kbd>⌘K</Kbd>}>\n    <Input placeholder=\"Search contacts\" />\n  </InputGroup>\n)\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup, Kbd } from \"@iodis-ui/react\"",
+        "import { LuSearch } from \"react-icons/lu\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "react-icons"
+      ]
+    },
+    {
+      "name": "input-with-select",
+      "content": "const DomainSelect = () => (\n  <NativeSelect.Root size=\"xs\" variant=\"plain\" width=\"auto\" me=\"-1\">\n    <NativeSelect.Field defaultValue=\".com\" fontSize=\"sm\">\n      <option value=\".com\">.com</option>\n      <option value=\".org\">.org</option>\n      <option value=\".net\">.net</option>\n    </NativeSelect.Field>\n    <NativeSelect.Indicator />\n  </NativeSelect.Root>\n)\n\nexport const InputWithSelect = () => {\n  return (\n    <InputGroup flex=\"1\" startElement=\"https://\" endElement={<DomainSelect />}>\n      <Input ps=\"4.75em\" pe=\"0\" placeholder=\"yoursite.com\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup, NativeSelect } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-addon",
+      "content": "export const InputWithStartAddon = () => {\n  return (\n    <InputGroup startAddon=\"https://\">\n      <Input placeholder=\"yoursite.com\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-and-end-addon",
+      "content": "export const InputWithStartAndEndAddon = () => {\n  return (\n    <InputGroup startAddon=\"$\" endAddon=\"USD\">\n      <Input placeholder=\"0.00\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-and-end-text",
+      "content": "export const InputWithStartAndEndText = () => {\n  return (\n    <InputGroup startElement=\"$\" endElement=\"USD\">\n      <Input placeholder=\"0.00\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-element-end-addon",
+      "content": "export const InputWithStartElementEndAddon = () => {\n  return (\n    <InputGroup startElement=\"$\" endAddon=\"USD\">\n      <Input placeholder=\"0.00\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "input-with-start-icon",
+      "content": "export const InputWithStartIcon = () => {\n  return (\n    <InputGroup startElement={<LuUser />}>\n      <Input placeholder=\"Username\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\"",
+        "import { LuUser } from \"react-icons/lu\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "react-icons"
+      ]
+    },
+    {
+      "name": "input-with-start-text",
+      "content": "export const InputWithStartText = () => {\n  return (\n    <InputGroup\n      startElement=\"https://\"\n      startElementProps={{ color: \"fg.muted\" }}\n    >\n      <Input ps=\"7ch\" placeholder=\"yoursite.com\" />\n    </InputGroup>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Input, InputGroup } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Input } from \"@iodis-ui/react\""
+    }
+  ]
+}

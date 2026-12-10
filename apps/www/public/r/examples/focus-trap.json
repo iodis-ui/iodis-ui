@@ -1,0 +1,16 @@
+{
+  "name": "focus-trap",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "focus-trap-basic",
+      "content": "\"use client\"\nexport const FocusTrapBasic = () => {\n  const [trapped, setTrapped] = useState(false)\n  return (\n    <Stack gap=\"4\" align=\"flex-start\">\n      <Button size=\"sm\" variant=\"outline\" onClick={() => setTrapped(true)}>\n        {trapped ? \"Focus is trapped\" : \"Trap focus\"}\n      </Button>\n      <FocusTrap\n        disabled={!trapped}\n        onDeactivate={() => setTrapped(false)}\n        p=\"4\"\n        borderWidth=\"1px\"\n        rounded=\"l2\"\n        width=\"full\"\n        maxW=\"sm\"\n      >\n        <Stack gap=\"3\">\n          <Input placeholder=\"Name\" />\n          <Input placeholder=\"Email\" />\n          <HStack>\n            <Button size=\"sm\" onClick={() => setTrapped(false)}>\n              Release focus\n            </Button>\n          </HStack>\n        </Stack>\n      </FocusTrap>\n    </Stack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Button, FocusTrap, HStack, Input, Stack } from \"@iodis-ui/react\"",
+        "import { useState } from \"react\""
+      ],
+      "importPath": "import { FocusTrap } from \"@iodis-ui/react\""
+    }
+  ]
+}

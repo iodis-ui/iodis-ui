@@ -1,0 +1,15 @@
+{
+  "name": "quote",
+  "snippet": null,
+  "examples": [
+    {
+      "name": "quote-basic",
+      "content": "export const QuoteBasic = () => {\n  return (\n    <Text>\n      As the guide puts it, <Quote>start small, then iterate</Quote>.\n    </Text>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Quote, Text } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { Quote } from \"@iodis-ui/react\""
+    }
+  ]
+}
