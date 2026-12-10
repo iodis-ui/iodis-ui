@@ -1,0 +1,203 @@
+---
+title: "MCP Server"
+description: "Bridging the gap between AI agents and IodisUI"
+---
+
+The IodisUI MCP Server is a specialized
+[Model Context Protocol](https://modelcontextprotocol.io/introduction) server
+that provides AI assistants (like Claude Code, Cursor, and Copilot) with access
+to the IodisUI component library, design tokens and documentation.
+
+## Tools
+
+The IodisUI MCP exposes the following tools to AI agents:
+
+### Component Tools
+
+- **`list_components`**: Get a complete list of all available components
+- **`get_component_props`**: Detailed props, types, and configuration options
+  for any component
+- **`get_component_example`**: Retrieve code examples and usage patterns
+
+### Design System Tools
+
+- **`get_theme`**: Get a detailed list of all the design tokens
+- **`customize_theme`**: Custom theme token creation and modification
+
+### Documentation Tools
+
+- **`installation`**: Installation steps for the supported frameworks
+- **`search_docs`**: Search the IodisUI documentation
+
+## How it works
+
+The server has no built-in component data. Every tool reads from the HTTP API of
+an IodisUI docs site (`/api/types`, `/r/examples`, `/api/theme`, `/api/search`).
+A docs site must be running, and its address must be set in the `IODIS_DOCS_URL`
+environment variable.
+
+There is no default address. If `IODIS_DOCS_URL` is missing or invalid, the
+server stops at startup with an error that says how to fix it.
+
+The server is not published to npm. It runs from this repository, over the
+[stdio transport](https://modelcontextprotocol.io/specification/2025-06-18/basic/transports#stdio).
+
+## Setup
+
+:::steps
+
+### Start the docs site
+
+From the repository root, start the docs site. It serves
+`http://localhost:3000`.
+
+```bash
+pnpm install
+pnpm www build
+pnpm www start
+```
+
+### Build the server
+
+```bash
+pnpm --filter @iodis-ui/react-mcp build
+```
+
+The entry point is `apps/mcp/dist/stdio.js`. In the configurations below,
+replace `<path>` with the absolute path to the repository.
+
+### Register the server
+
+Add the server to your AI assistant, as shown in the next sections.
+
+:::
+
+### Claude Code
+
+Run the following command in your terminal:
+
+```bash
+claude mcp add iodis-ui --env IODIS_DOCS_URL=http://localhost:3000 -- node <path>/apps/mcp/dist/stdio.js
+```
+
+The MCP server is now ready to use. Start a Claude Code session by running
+`claude`.
+
+### Visual Studio Code
+
+> Make sure you have the
+> [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
+> and
+> [GitHub Copilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat)
+> extensions installed.
+
+In the `.vscode/mcp.json` file at the root of your project, add the MCP server
+block:
+
+```json title=".vscode/mcp.json"
+{
+  "servers": {
+    "iodis-ui": {
+      "command": "node",
+      "args": ["<path>/apps/mcp/dist/stdio.js"],
+      "env": {
+        "IODIS_DOCS_URL": "http://localhost:3000"
+      }
+    }
+  }
+}
+```
+
+The MCP server is now ready to use. Click on Start on the MCP server.
+
+### Cursor
+
+In the `.cursor/mcp.json` file at the root of your project, add the following
+configuration:
+
+```json
+{
+  "mcpServers": {
+    "iodis-ui": {
+      "command": "node",
+      "args": ["<path>/apps/mcp/dist/stdio.js"],
+      "env": {
+        "IODIS_DOCS_URL": "http://localhost:3000"
+      }
+    }
+  }
+}
+```
+
+> If Cursor doesn't automatically detect the changes, restart the editor or
+> manually enable the IodisUI server via "MCP Tools."
+
+### Windsurf
+
+1. Navigate to "Settings" > "Windsurf Settings" > "Cascade"
+
+2. Click the "Manage MCPs" button, then click the "View raw config" button.
+
+3. Add the following to the MCP configuration file:
+
+```json title=".codeium/windsurf/mcp_config.json"
+{
+  "mcpServers": {
+    "iodis-ui": {
+      "command": "node",
+      "args": ["<path>/apps/mcp/dist/stdio.js"],
+      "env": {
+        "IODIS_DOCS_URL": "http://localhost:3000"
+      }
+    }
+  }
+}
+```
+
+> You might need to click the "Refresh" button to see the MCP server in the
+> list.
+
+### Zed
+
+1. Go to Settings > Open Settings
+
+2. In the `settings.json` file, add MCP server as a new **context server**
+
+```json title=".config/zed/settings.json"
+{
+  "context_servers": {
+    "iodis-ui": {
+      "source": "custom",
+      "command": "node",
+      "args": ["<path>/apps/mcp/dist/stdio.js"],
+      "env": {
+        "IODIS_DOCS_URL": "http://localhost:3000"
+      }
+    }
+  }
+}
+```
+
+### Custom MCP Client
+
+Add the server to the client's configuration file:
+
+```json
+{
+  "mcpServers": {
+    "iodis-ui": {
+      "command": "node",
+      "args": ["<path>/apps/mcp/dist/stdio.js"],
+      "env": {
+        "IODIS_DOCS_URL": "http://localhost:3000"
+      }
+    }
+  }
+}
+```
+
+## HTTP transport
+
+The server can also run over HTTP (`pnpm --filter @iodis-ui/react-mcp serve`).
+It listens on port `3000` by default, the same port as the docs site, so set
+`PORT` to another value when both run on the same machine.

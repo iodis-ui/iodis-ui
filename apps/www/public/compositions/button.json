@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "button",
+  "file": {
+    "name": "button.tsx",
+    "content": "import type { ButtonProps as IodisButtonProps } from \"@iodis-ui/react\"\nimport {\n  AbsoluteCenter,\n  Button as IodisButton,\n  Span,\n  Spinner,\n} from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\ninterface ButtonLoadingProps {\n  loading?: boolean\n  loadingText?: React.ReactNode\n}\n\nexport interface ButtonProps extends IodisButtonProps, ButtonLoadingProps {}\n\nexport const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(\n  function Button(props, ref) {\n    const { loading, disabled, loadingText, children, ...rest } = props\n    return (\n      <IodisButton disabled={loading || disabled} ref={ref} {...rest}>\n        {loading && !loadingText ? (\n          <>\n            <AbsoluteCenter display=\"inline-flex\">\n              <Spinner size=\"inherit\" color=\"inherit\" />\n            </AbsoluteCenter>\n            <Span opacity={0}>{children}</Span>\n          </>\n        ) : loading && loadingText ? (\n          <>\n            <Spinner size=\"inherit\" color=\"inherit\" />\n            {loadingText}\n          </>\n        ) : (\n          children\n        )}\n      </IodisButton>\n    )\n  },\n)\n"
+  },
+  "component": "Button"
+}

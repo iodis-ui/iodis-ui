@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "avatar",
+  "file": {
+    "name": "avatar.tsx",
+    "content": "import {\n  Avatar as IodisAvatar,\n  AvatarGroup as IodisAvatarGroup,\n} from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\ntype ImageProps = React.ImgHTMLAttributes<HTMLImageElement>\n\nexport interface AvatarProps extends IodisAvatar.RootProps {\n  name?: string\n  src?: string\n  srcSet?: string\n  loading?: ImageProps[\"loading\"]\n  icon?: React.ReactElement\n  fallback?: React.ReactNode\n}\n\nexport const Avatar = React.forwardRef<HTMLDivElement, AvatarProps>(\n  function Avatar(props, ref) {\n    const { name, src, srcSet, loading, icon, fallback, children, ...rest } =\n      props\n    return (\n      <IodisAvatar.Root ref={ref} {...rest}>\n        <IodisAvatar.Fallback name={name}>\n          {icon || fallback}\n        </IodisAvatar.Fallback>\n        <IodisAvatar.Image src={src} srcSet={srcSet} loading={loading} />\n        {children}\n      </IodisAvatar.Root>\n    )\n  },\n)\n\nexport const AvatarGroup = IodisAvatarGroup\n"
+  },
+  "component": "Avatar"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [
+    "@tiptap/react"
+  ],
+  "fileDependencies": [],
+  "id": "rich-text-editor-context",
+  "file": {
+    "name": "rich-text-editor-context.tsx",
+    "content": "\"use client\"\r\n\r\nimport { Editor } from \"@tiptap/react\"\r\nimport * as React from \"react\"\r\n\r\nexport interface RichTextEditorContextValue {\r\n  editor: Editor | null\r\n}\r\n\r\nexport const RichTextEditorContext =\r\n  React.createContext<RichTextEditorContextValue | null>(null)\r\n\r\nRichTextEditorContext.displayName = \"RichTextEditorContext\"\r\n\r\nexport function useRichTextEditorContext() {\r\n  const context = React.useContext(RichTextEditorContext)\r\n  if (!context) {\r\n    throw new Error(\r\n      \"useRichTextEditorContext must be used within a RichTextEditorRoot\",\r\n    )\r\n  }\r\n  return context\r\n}\r\n"
+  },
+  "component": "RichTextEditorContext"
+}

@@ -1,0 +1,45 @@
+import { defineGlobalStyles } from "./def"
+
+export const globalCss = defineGlobalStyles({
+  "*": {
+    fontFeatureSettings: '"cv11"',
+    "--ring-inset": "var(--io-empty, )",
+    "--ring-offset-width": "0px",
+    "--ring-offset-color": "#fff",
+    "--ring-color": "rgba(66, 153, 225, 0.6)",
+    "--ring-offset-shadow": "0 0 #0000",
+    "--ring-shadow": "0 0 #0000",
+    "--brightness": "var(--io-empty, )",
+    "--contrast": "var(--io-empty, )",
+    "--grayscale": "var(--io-empty, )",
+    "--hue-rotate": "var(--io-empty, )",
+    "--invert": "var(--io-empty, )",
+    "--saturate": "var(--io-empty, )",
+    "--sepia": "var(--io-empty, )",
+    "--drop-shadow": "var(--io-empty, )",
+    "--backdrop-blur": "var(--io-empty, )",
+    "--backdrop-brightness": "var(--io-empty, )",
+    "--backdrop-contrast": "var(--io-empty, )",
+    "--backdrop-grayscale": "var(--io-empty, )",
+    "--backdrop-hue-rotate": "var(--io-empty, )",
+    "--backdrop-invert": "var(--io-empty, )",
+    "--backdrop-opacity": "var(--io-empty, )",
+    "--backdrop-saturate": "var(--io-empty, )",
+    "--backdrop-sepia": "var(--io-empty, )",
+    "--global-font-mono": "fonts.mono",
+    "--global-font-body": "fonts.body",
+    "--global-color-border": "colors.border",
+  },
+  html: {
+    color: "fg",
+    bg: "bg",
+    lineHeight: "1.5",
+    colorPalette: "gray",
+  },
+  "*::placeholder, *[data-placeholder]": {
+    color: "fg.muted/80",
+  },
+  "*::selection": {
+    bg: "colorPalette.emphasized/80",
+  },
+})

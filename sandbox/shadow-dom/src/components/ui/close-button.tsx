@@ -1,0 +1,14 @@
+import type { ButtonProps } from "@iodis-ui/react"
+import { IconButton as IodisIconButton } from "@iodis-ui/react"
+import * as React from "react"
+import { LuX } from "react-icons/lu"
+
+export const CloseButton = React.forwardRef<HTMLButtonElement, ButtonProps>(
+  function CloseButton(props, ref) {
+    return (
+      <IodisIconButton variant="ghost" aria-label="Close" ref={ref} {...props}>
+        {props.children ?? <LuX />}
+      </IodisIconButton>
+    )
+  },
+)

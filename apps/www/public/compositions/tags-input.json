@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [
+    "compositions/ui/close-button"
+  ],
+  "id": "tags-input",
+  "file": {
+    "name": "tags-input.tsx",
+    "content": "\"use client\"\n\nimport { TagsInput as IodisTagsInput } from \"@iodis-ui/react\"\nimport { CloseButton } from \"./close-button\"\nimport * as React from \"react\"\n\ninterface TagsInputControlProps extends IodisTagsInput.ControlProps {\n  clearable?: boolean\n}\n\nexport const TagsInputControl = React.forwardRef<\n  HTMLDivElement,\n  TagsInputControlProps\n>(function TagsInputControl(props, ref) {\n  const { children, clearable, ...rest } = props\n  return (\n    <IodisTagsInput.Control {...rest} ref={ref}>\n      {children}\n      {clearable && <TagsInputClearTrigger />}\n    </IodisTagsInput.Control>\n  )\n})\n\nconst TagsInputClearTrigger = React.forwardRef<\n  HTMLButtonElement,\n  IodisTagsInput.ClearTriggerProps\n>(function TagsInputClearTrigger(props, ref) {\n  return (\n    <IodisTagsInput.ClearTrigger asChild {...props} ref={ref}>\n      <CloseButton\n        size=\"xs\"\n        variant=\"plain\"\n        focusVisibleRing=\"inside\"\n        focusRingWidth=\"2px\"\n        pointerEvents=\"auto\"\n      />\n    </IodisTagsInput.ClearTrigger>\n  )\n})\n\nexport const TagsInputItem = React.forwardRef<\n  HTMLDivElement,\n  IodisTagsInput.ItemProps\n>(function TagsInputItem(props, ref) {\n  const { children, ...rest } = props\n  return (\n    <IodisTagsInput.Item {...rest} ref={ref}>\n      <IodisTagsInput.ItemText>{children}</IodisTagsInput.ItemText>\n      <IodisTagsInput.ItemDeleteTrigger asChild>\n        <CloseButton\n          size=\"2xs\"\n          variant=\"plain\"\n          focusVisibleRing=\"inside\"\n          focusRingWidth=\"2px\"\n          pointerEvents=\"auto\"\n        />\n      </IodisTagsInput.ItemDeleteTrigger>\n    </IodisTagsInput.Item>\n  )\n})\n\nexport const TagsInputRoot = React.forwardRef<\n  HTMLDivElement,\n  IodisTagsInput.RootProps\n>(function TagsInputRoot(props, ref) {\n  return <IodisTagsInput.Root {...props} ref={ref} />\n}) as IodisTagsInput.RootProps\n\nexport const TagsInputItemText = IodisTagsInput.ItemText\nexport const TagsInputItemPreview = IodisTagsInput.ItemPreview\nexport const TagsInputItemInput = IodisTagsInput.ItemInput\nexport const TagsInputItemContext = IodisTagsInput.ItemContext\nexport const TagsInputRootProvider = IodisTagsInput.RootProvider\nexport const TagsInputPropsProvider = IodisTagsInput.PropsProvider\nexport const TagsInputLabel = IodisTagsInput.Label\nexport const TagsInputInput = IodisTagsInput.Input\nexport const TagsInputContext = IodisTagsInput.Context\nexport const TagsInputHiddenInput = IodisTagsInput.HiddenInput\n"
+  },
+  "component": "TagsInput"
+}

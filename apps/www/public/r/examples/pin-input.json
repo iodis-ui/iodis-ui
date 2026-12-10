@@ -1,0 +1,162 @@
+{
+  "name": "pin-input",
+  "file": "compositions/ui/pin-input",
+  "snippet": "import { Group, PinInput as IodisPinInput } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface PinInputProps extends IodisPinInput.RootProps {\n  rootRef?: React.RefObject<HTMLDivElement | null>\n  count?: number\n  inputProps?: React.InputHTMLAttributes<HTMLInputElement>\n  attached?: boolean\n}\n\nexport const PinInput = React.forwardRef<HTMLInputElement, PinInputProps>(\n  function PinInput(props, ref) {\n    const { count = 4, inputProps, rootRef, attached, ...rest } = props\n    return (\n      <IodisPinInput.Root ref={rootRef} {...rest}>\n        <IodisPinInput.HiddenInput ref={ref} {...inputProps} />\n        <IodisPinInput.Control>\n          <Group attached={attached}>\n            {Array.from({ length: count }).map((_, index) => (\n              <IodisPinInput.Input key={index} index={index} />\n            ))}\n          </Group>\n        </IodisPinInput.Control>\n      </IodisPinInput.Root>\n    )\n  },\n)\n",
+  "examples": [
+    {
+      "name": "pin-input-alphanumeric",
+      "content": "export const PinInputAlphanumeric = () => {\n  return (\n    <PinInput.Root type=\"alphanumeric\">\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-attached",
+      "content": "export const PinInputAttached = () => {\n  return (\n    <PinInput.Root attached>\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-basic",
+      "content": "export const PinInputBasic = () => {\n  return (\n    <PinInput.Root>\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-closed-component",
+      "content": "export interface PinInputProps extends IodisPinInput.RootProps {\n  rootRef?: React.RefObject<HTMLDivElement | null>\n  count?: number\n  inputProps?: React.InputHTMLAttributes<HTMLInputElement>\n  attached?: boolean\n}\n\nexport const PinInput = React.forwardRef<HTMLInputElement, PinInputProps>(\n  function PinInput(props, ref) {\n    const { count = 4, inputProps, rootRef, attached, ...rest } = props\n    return (\n      <IodisPinInput.Root ref={rootRef} {...rest}>\n        <IodisPinInput.HiddenInput ref={ref} {...inputProps} />\n        <IodisPinInput.Control>\n          <Group attached={attached}>\n            {Array.from({ length: count }).map((_, index) => (\n              <IodisPinInput.Input key={index} index={index} />\n            ))}\n          </Group>\n        </IodisPinInput.Control>\n      </IodisPinInput.Root>\n    )\n  },\n)\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Group, PinInput as IodisPinInput } from \"@iodis-ui/react\"",
+        "import * as React from \"react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-controlled",
+      "content": "\"use client\"\nexport const PinInputControlled = () => {\n  const [value, setValue] = useState([\"\", \"\", \"\", \"\"])\n  return (\n    <PinInput.Root value={value} onValueChange={(e) => setValue(e.value)}>\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\"",
+        "import { useState } from \"react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-count",
+      "content": "export const PinInputCount = () => {\n  return (\n    <PinInput.Root>\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n        <PinInput.Input index={4} />\n        <PinInput.Input index={5} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-auto-submit",
+      "content": "\"use client\"\nexport const PinInputWithAutoSubmit = () => {\n  const [submitted, setSubmitted] = useState(false)\n\n  return (\n    <form\n      onSubmit={(event) => {\n        event.preventDefault()\n        setSubmitted(true)\n      }}\n    >\n      <Stack gap=\"3\">\n        <PinInput.Root autoSubmit onValueChange={() => setSubmitted(false)}>\n          <PinInput.HiddenInput name=\"pin\" />\n          <PinInput.Control>\n            <PinInput.Input index={0} />\n            <PinInput.Input index={1} />\n            <PinInput.Input index={2} />\n            <PinInput.Input index={3} />\n          </PinInput.Control>\n        </PinInput.Root>\n        <Text textStyle=\"sm\" color={submitted ? \"fg.success\" : \"fg.muted\"}>\n          {submitted\n            ? \"The form was submitted.\"\n            : \"The form submits when all digits are entered.\"}\n        </Text>\n      </Stack>\n    </form>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput, Stack, Text } from \"@iodis-ui/react\"",
+        "import { useState } from \"react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-field",
+      "content": "export const PinInputWithField = () => {\n  return (\n    <Field.Root>\n      <Field.Label>Enter otp</Field.Label>\n      <PinInput.Root>\n        <PinInput.HiddenInput />\n        <PinInput.Control>\n          <PinInput.Input index={0} />\n          <PinInput.Input index={1} />\n          <PinInput.Input index={2} />\n          <PinInput.Input index={3} />\n        </PinInput.Control>\n      </PinInput.Root>\n    </Field.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Field, PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-hook-form",
+      "content": "\"use client\"\nconst formSchema = z.object({\n  pin: z\n    .array(z.string().min(1))\n    .min(1, { message: \"Pin is required\" })\n    .length(4, { message: \"Pin must be 4 digits long\" }),\n})\n\ntype FormValues = z.infer<typeof formSchema>\n\nexport const PinInputWithHookForm = () => {\n  const { handleSubmit, control, formState } = useForm<FormValues>({\n    resolver: standardSchemaResolver(formSchema),\n  })\n\n  const onSubmit = handleSubmit((data) => console.log(data))\n\n  return (\n    <form onSubmit={onSubmit}>\n      <Stack gap=\"4\" align=\"flex-start\" maxW=\"sm\">\n        <Field.Root invalid={!!formState.errors.pin}>\n          <Controller\n            control={control}\n            name=\"pin\"\n            render={({ field }) => (\n              <PinInput.Root\n                value={field.value}\n                onValueChange={(e) => field.onChange(e.value)}\n              >\n                <PinInput.HiddenInput />\n                <PinInput.Control>\n                  <PinInput.Input index={0} />\n                  <PinInput.Input index={1} />\n                  <PinInput.Input index={2} />\n                  <PinInput.Input index={3} />\n                </PinInput.Control>\n              </PinInput.Root>\n            )}\n          />\n          <Field.ErrorText>{formState.errors.pin?.message}</Field.ErrorText>\n        </Field.Root>\n        <Button type=\"submit\">Submit</Button>\n      </Stack>\n    </form>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { standardSchemaResolver } from \"@hookform/resolvers/standard-schema\"",
+        "import { Button, Field, PinInput, Stack } from \"@iodis-ui/react\"",
+        "import { Controller, useForm } from \"react-hook-form\"",
+        "import { z } from \"zod\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\"",
+      "npmDependencies": [
+        "@hookform/resolvers",
+        "react-hook-form",
+        "zod"
+      ]
+    },
+    {
+      "name": "pin-input-with-mask",
+      "content": "export const PinInputWithMask = () => {\n  return (\n    <PinInput.Root mask>\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-otp",
+      "content": "export const PinInputWithOtp = () => {\n  return (\n    <PinInput.Root otp>\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-placeholder",
+      "content": "export const PinInputWithPlaceholder = () => {\n  return (\n    <PinInput.Root placeholder=\"🥳\">\n      <PinInput.HiddenInput />\n      <PinInput.Control>\n        <PinInput.Input index={0} />\n        <PinInput.Input index={1} />\n        <PinInput.Input index={2} />\n        <PinInput.Input index={3} />\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { PinInput } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-sanitized-value",
+      "content": "\"use client\"\nexport const PinInputWithSanitizedValue = () => {\n  return (\n    <Stack gap=\"4\">\n      <Clipboard.Root value=\"1-2-3-4\">\n        <Clipboard.ValueText fontFamily=\"mono\" />\n        <Clipboard.Trigger asChild>\n          <IconButton size=\"xs\" variant=\"outline\">\n            <Clipboard.Indicator />\n          </IconButton>\n        </Clipboard.Trigger>\n      </Clipboard.Root>\n\n      <Field.Root>\n        <Field.Label>Paste the copied code</Field.Label>\n        <PinInput.Root sanitizeValue={(value) => value.replace(/\\D/g, \"\")}>\n          <PinInput.HiddenInput />\n          <PinInput.Control>\n            <PinInput.Input index={0} />\n            <PinInput.Input index={1} />\n            <PinInput.Input index={2} />\n            <PinInput.Input index={3} />\n          </PinInput.Control>\n        </PinInput.Root>\n        <Field.HelperText>\n          Dashes are removed before validation.\n        </Field.HelperText>\n      </Field.Root>\n    </Stack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Clipboard, Field, IconButton, PinInput, Stack } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-separator",
+      "content": "export const PinInputWithSeparator = () => {\n  return (\n    <PinInput.Root count={6}>\n      <PinInput.HiddenInput />\n      <PinInput.Control alignItems=\"center\" gap=\"3\">\n        <Group attached>\n          <PinInput.Input index={0} />\n          <PinInput.Input index={1} />\n          <PinInput.Input index={2} />\n        </Group>\n        <Span color=\"fg.subtle\">–</Span>\n        <Group attached>\n          <PinInput.Input index={3} />\n          <PinInput.Input index={4} />\n          <PinInput.Input index={5} />\n        </Group>\n      </PinInput.Control>\n    </PinInput.Root>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { Group, PinInput, Span } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-sizes",
+      "content": "export const PinInputWithSizes = () => {\n  return (\n    <Stack gap=\"4\">\n      <For each={[\"sm\", \"md\", \"lg\"]}>\n        {(size) => (\n          <PinInput.Root key={size} size={size}>\n            <PinInput.HiddenInput />\n            <PinInput.Control>\n              <PinInput.Input index={0} />\n              <PinInput.Input index={1} />\n              <PinInput.Input index={2} />\n              <PinInput.Input index={3} />\n            </PinInput.Control>\n          </PinInput.Root>\n        )}\n      </For>\n    </Stack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import { For, PinInput, Stack } from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    },
+    {
+      "name": "pin-input-with-store",
+      "content": "\"use client\"\nexport const PinInputWithStore = () => {\n  const store = usePinInput()\n  return (\n    <Stack align=\"flex-start\">\n      <PinInput.RootProvider value={store}>\n        <PinInput.Control>\n          <PinInput.Input index={0} />\n          <PinInput.Input index={1} />\n          <PinInput.Input index={2} />\n          <PinInput.Input index={3} />\n        </PinInput.Control>\n      </PinInput.RootProvider>\n\n      <ButtonGroup variant=\"outline\" size=\"sm\">\n        <Button onClick={() => store.setValue([\"1\", \"2\", \"3\", \"4\"])}>\n          Set value\n        </Button>\n        <Button onClick={() => store.clearValue()}>Clear value</Button>\n      </ButtonGroup>\n    </Stack>\n  )\n}\n",
+      "hasSnippet": false,
+      "importPaths": [
+        "import {\n  Button,\n  ButtonGroup,\n  PinInput,\n  Stack,\n  usePinInput,\n} from \"@iodis-ui/react\""
+      ],
+      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+    }
+  ]
+}

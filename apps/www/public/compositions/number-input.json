@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "number-input",
+  "file": {
+    "name": "number-input.tsx",
+    "content": "import { NumberInput as IodisNumberInput } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface NumberInputProps extends IodisNumberInput.RootProps {}\n\nexport const NumberInputRoot = React.forwardRef<\n  HTMLDivElement,\n  NumberInputProps\n>(function NumberInput(props, ref) {\n  const { children, ...rest } = props\n  return (\n    <IodisNumberInput.Root ref={ref} variant=\"outline\" {...rest}>\n      {children}\n      <IodisNumberInput.Control>\n        <IodisNumberInput.IncrementTrigger />\n        <IodisNumberInput.DecrementTrigger />\n      </IodisNumberInput.Control>\n    </IodisNumberInput.Root>\n  )\n})\n\nexport const NumberInputField = IodisNumberInput.Input\nexport const NumberInputScrubber = IodisNumberInput.Scrubber\nexport const NumberInputLabel = IodisNumberInput.Label\n"
+  },
+  "component": "NumberInput"
+}

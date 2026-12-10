@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "qr-code",
+  "file": {
+    "name": "qr-code.tsx",
+    "content": "import { QrCode as IodisQrCode } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface QrCodeProps extends Omit<\n  IodisQrCode.RootProps,\n  \"fill\" | \"overlay\"\n> {\n  fill?: string\n  overlay?: React.ReactNode\n}\n\nexport const QrCode = React.forwardRef<HTMLDivElement, QrCodeProps>(\n  function QrCode(props, ref) {\n    const { children, fill, overlay, ...rest } = props\n    return (\n      <IodisQrCode.Root ref={ref} {...rest}>\n        <IodisQrCode.Frame style={{ fill }}>\n          <IodisQrCode.Pattern />\n        </IodisQrCode.Frame>\n        {overlay}\n        {children && <IodisQrCode.Overlay>{children}</IodisQrCode.Overlay>}\n      </IodisQrCode.Root>\n    )\n  },\n)\n"
+  },
+  "component": "QrCode"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [
+    "compositions/ui/toggle-tip"
+  ],
+  "id": "progress",
+  "file": {
+    "name": "progress.tsx",
+    "content": "import { Progress as IodisProgress } from \"@iodis-ui/react\"\nimport { InfoTip } from \"./toggle-tip\"\nimport * as React from \"react\"\n\nexport const ProgressBar = React.forwardRef<\n  HTMLDivElement,\n  IodisProgress.TrackProps\n>(function ProgressBar(props, ref) {\n  return (\n    <IodisProgress.Track {...props} ref={ref}>\n      <IodisProgress.Range />\n    </IodisProgress.Track>\n  )\n})\n\nexport interface ProgressLabelProps extends IodisProgress.LabelProps {\n  info?: React.ReactNode\n}\n\nexport const ProgressLabel = React.forwardRef<\n  HTMLDivElement,\n  ProgressLabelProps\n>(function ProgressLabel(props, ref) {\n  const { children, info, ...rest } = props\n  return (\n    <IodisProgress.Label {...rest} ref={ref}>\n      {children}\n      {info && <InfoTip>{info}</InfoTip>}\n    </IodisProgress.Label>\n  )\n})\n\nexport const ProgressRoot = IodisProgress.Root\nexport const ProgressValueText = IodisProgress.ValueText\n"
+  },
+  "component": "Progress"
+}

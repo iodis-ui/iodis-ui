@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "splitter",
+  "file": {
+    "name": "splitter.tsx",
+    "content": "import { Splitter as IodisSplitter } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface SplitterProps extends IodisSplitter.RootProps {\n  orientation?: \"horizontal\" | \"vertical\"\n}\n\nexport const Splitter = React.forwardRef<HTMLDivElement, SplitterProps>(\n  function Splitter(props, ref) {\n    const { orientation = \"horizontal\", children, ...rest } = props\n    return (\n      <IodisSplitter.Root ref={ref} orientation={orientation} {...rest}>\n        {children}\n      </IodisSplitter.Root>\n    )\n  },\n)\n\nexport const SplitterPanel = React.forwardRef<\n  HTMLDivElement,\n  IodisSplitter.PanelProps\n>(function SplitterPanel(props, ref) {\n  return <IodisSplitter.Panel {...props} ref={ref} />\n})\n\nexport const SplitterResizeTrigger = React.forwardRef<\n  HTMLButtonElement,\n  IodisSplitter.ResizeTriggerProps\n>(function SplitterResizeTrigger(props, ref) {\n  return <IodisSplitter.ResizeTrigger {...props} ref={ref} />\n})\n\nexport const SplitterRoot = IodisSplitter.Root\nexport const SplitterRootProvider = IodisSplitter.RootProvider\nexport const SplitterPropsProvider = IodisSplitter.PropsProvider\nexport const SplitterContext = IodisSplitter.Context\n"
+  },
+  "component": "Splitter"
+}

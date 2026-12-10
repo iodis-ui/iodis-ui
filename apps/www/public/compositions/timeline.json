@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "timeline",
+  "file": {
+    "name": "timeline.tsx",
+    "content": "import { Timeline as IodisTimeline } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport const TimelineConnector = React.forwardRef<\n  HTMLDivElement,\n  IodisTimeline.IndicatorProps\n>(function TimelineConnector(props, ref) {\n  return (\n    <IodisTimeline.Connector ref={ref}>\n      <IodisTimeline.Separator />\n      <IodisTimeline.Indicator {...props} />\n    </IodisTimeline.Connector>\n  )\n})\n\nexport const TimelineRoot = IodisTimeline.Root\nexport const TimelineContent = IodisTimeline.Content\nexport const TimelineItem = IodisTimeline.Item\nexport const TimelineIndicator = IodisTimeline.Indicator\nexport const TimelineTitle = IodisTimeline.Title\nexport const TimelineDescription = IodisTimeline.Description\n"
+  },
+  "component": "Timeline"
+}

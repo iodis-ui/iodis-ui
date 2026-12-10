@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [
+    "compositions/ui/close-button"
+  ],
+  "id": "drawer",
+  "file": {
+    "name": "drawer.tsx",
+    "content": "import { Drawer as IodisDrawer, Portal } from \"@iodis-ui/react\"\nimport { CloseButton } from \"./close-button\"\nimport * as React from \"react\"\n\ninterface DrawerContentProps extends IodisDrawer.ContentProps {\n  portalled?: boolean\n  portalRef?: React.RefObject<HTMLElement | null>\n  offset?: IodisDrawer.ContentProps[\"padding\"]\n  backdrop?: boolean\n}\n\nexport const DrawerContent = React.forwardRef<\n  HTMLDivElement,\n  DrawerContentProps\n>(function DrawerContent(props, ref) {\n  const {\n    children,\n    portalled = true,\n    portalRef,\n    offset,\n    backdrop = true,\n    ...rest\n  } = props\n  return (\n    <Portal disabled={!portalled} container={portalRef}>\n      {backdrop && <IodisDrawer.Backdrop />}\n      <IodisDrawer.Positioner padding={offset}>\n        <IodisDrawer.Content ref={ref} {...rest} asChild={false}>\n          {children}\n        </IodisDrawer.Content>\n      </IodisDrawer.Positioner>\n    </Portal>\n  )\n})\n\nexport const DrawerCloseTrigger = React.forwardRef<\n  HTMLButtonElement,\n  IodisDrawer.CloseTriggerProps\n>(function DrawerCloseTrigger(props, ref) {\n  return (\n    <IodisDrawer.CloseTrigger\n      position=\"absolute\"\n      top=\"2\"\n      insetEnd=\"2\"\n      {...props}\n      asChild\n    >\n      <CloseButton size=\"sm\" ref={ref} />\n    </IodisDrawer.CloseTrigger>\n  )\n})\n\nexport const DrawerTrigger = IodisDrawer.Trigger\nexport const DrawerRoot = IodisDrawer.Root\nexport const DrawerFooter = IodisDrawer.Footer\nexport const DrawerHeader = IodisDrawer.Header\nexport const DrawerBody = IodisDrawer.Body\nexport const DrawerBackdrop = IodisDrawer.Backdrop\nexport const DrawerDescription = IodisDrawer.Description\nexport const DrawerTitle = IodisDrawer.Title\nexport const DrawerActionTrigger = IodisDrawer.ActionTrigger\n"
+  },
+  "component": "Drawer"
+}

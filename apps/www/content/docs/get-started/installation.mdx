@@ -1,0 +1,122 @@
+---
+title: Installation
+description: How to install and set up IodisUI in your project
+---
+
+## Framework Guide
+
+IodisUI works in your favorite framework. We've put together step-by-step guides
+for these frameworks
+
+:::card-group
+
+<Card title="Next.js" href="/docs/get-started/frameworks/next-app" icon="nextjs">
+
+Easily add IodisUI with Next.js app
+
+</Card>
+
+<Card title="Vite" href="/docs/get-started/frameworks/vite" icon="vite">
+
+Use IodisUI with Vite
+
+</Card>
+
+:::
+
+> The minimum Node.js version required is 20.x
+
+## Installation
+
+To manually set up IodisUI in your project, follow the steps below.
+
+:::steps
+
+### Install `@iodis-ui/react`
+
+```bash
+npm i @iodis-ui/react @emotion/react
+```
+
+### Add snippets
+
+Snippets are pre-built components that you can use to build your UI faster.
+Using the `@iodis-ui/cli` you can add snippets to your project.
+
+```bash
+npx @iodis-ui/cli snippet add
+```
+
+### Setup provider
+
+Wrap your application with the `Provider` component generated in the
+`components/ui/provider` component at the root of your application.
+
+This provider composes the following:
+
+- `IodisProvider` from `@iodis-ui/react` for the styling system
+- `ThemeProvider` from `next-themes` for color mode
+
+```jsx
+import { Provider } from "@/components/ui/provider"
+
+function App({ Component, pageProps }) {
+  return (
+    <Provider>
+      <Component {...pageProps} />
+    </Provider>
+  )
+}
+```
+
+### Update tsconfig
+
+If you're using TypeScript, you need to update the `compilerOptions` in the
+tsconfig file to include the following options:
+
+```json
+{
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "skipLibCheck": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
+```
+
+> If you're using JavaScript, create a `jsconfig.json` file and add the above
+> code to the file.
+
+### Enjoy!
+
+With the power of the snippets and the primitive components from IodisUI, you
+can build your UI faster.
+
+```tsx
+import { Button, HStack } from "@iodis-ui/react"
+
+const Demo = () => {
+  return (
+    <HStack>
+      <Button>Click me</Button>
+      <Button>Click me</Button>
+    </HStack>
+  )
+}
+```
+
+:::
+
+## Learn
+
+Watch our official courses and dive into dozens of videos that will teach you
+everything you need to know about IodisUI, from basics to advanced concepts.
+
+## Contribute
+
+Whether you're a beginner or advanced IodisUI user, joining our community is the
+best way to connect with like-minded people who build great products with the
+library.

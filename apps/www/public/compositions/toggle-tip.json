@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [
+    "react-icons"
+  ],
+  "fileDependencies": [],
+  "id": "toggle-tip",
+  "file": {
+    "name": "toggle-tip.tsx",
+    "content": "import {\n  IconButton,\n  type IconButtonProps,\n  Popover as IodisPopover,\n  Portal,\n} from \"@iodis-ui/react\"\nimport * as React from \"react\"\nimport { HiOutlineInformationCircle } from \"react-icons/hi\"\n\nexport interface ToggleTipProps extends IodisPopover.RootProps {\n  showArrow?: boolean\n  portalled?: boolean\n  portalRef?: React.RefObject<HTMLElement | null>\n  content?: React.ReactNode\n  contentProps?: IodisPopover.ContentProps\n}\n\nexport const ToggleTip = React.forwardRef<HTMLDivElement, ToggleTipProps>(\n  function ToggleTip(props, ref) {\n    const {\n      showArrow,\n      children,\n      portalled = true,\n      content,\n      contentProps,\n      portalRef,\n      ...rest\n    } = props\n\n    return (\n      <IodisPopover.Root\n        {...rest}\n        positioning={{\n          ...rest.positioning,\n          gutter: rest.positioning?.gutter ?? 4,\n        }}\n      >\n        <IodisPopover.Trigger asChild>{children}</IodisPopover.Trigger>\n        <Portal disabled={!portalled} container={portalRef}>\n          <IodisPopover.Positioner>\n            <IodisPopover.Content\n              width=\"auto\"\n              px=\"2\"\n              py=\"1\"\n              textStyle=\"xs\"\n              rounded=\"sm\"\n              ref={ref}\n              {...contentProps}\n            >\n              {showArrow && (\n                <IodisPopover.Arrow>\n                  <IodisPopover.ArrowTip />\n                </IodisPopover.Arrow>\n              )}\n              {content}\n            </IodisPopover.Content>\n          </IodisPopover.Positioner>\n        </Portal>\n      </IodisPopover.Root>\n    )\n  },\n)\n\nexport interface InfoTipProps extends Partial<ToggleTipProps> {\n  buttonProps?: IconButtonProps | undefined\n}\n\nexport const InfoTip = React.forwardRef<HTMLDivElement, InfoTipProps>(\n  function InfoTip(props, ref) {\n    const { children, buttonProps, ...rest } = props\n    return (\n      <ToggleTip content={children} {...rest} ref={ref}>\n        <IconButton\n          variant=\"ghost\"\n          aria-label=\"info\"\n          size=\"2xs\"\n          colorPalette=\"gray\"\n          {...buttonProps}\n        >\n          <HiOutlineInformationCircle />\n        </IconButton>\n      </ToggleTip>\n    )\n  },\n)\n"
+  },
+  "component": "ToggleTip"
+}

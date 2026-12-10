@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "progress-circle",
+  "file": {
+    "name": "progress-circle.tsx",
+    "content": "import type { SystemStyleObject } from \"@iodis-ui/react\"\nimport {\n  AbsoluteCenter,\n  ProgressCircle as IodisProgressCircle,\n} from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\ninterface ProgressCircleRingProps extends IodisProgressCircle.CircleProps {\n  trackColor?: SystemStyleObject[\"stroke\"]\n  cap?: SystemStyleObject[\"strokeLinecap\"]\n}\n\nexport const ProgressCircleRing = React.forwardRef<\n  SVGSVGElement,\n  ProgressCircleRingProps\n>(function ProgressCircleRing(props, ref) {\n  const { trackColor, cap, color, ...rest } = props\n  return (\n    <IodisProgressCircle.Circle {...rest} ref={ref}>\n      <IodisProgressCircle.Track stroke={trackColor} />\n      <IodisProgressCircle.Range stroke={color} strokeLinecap={cap} />\n    </IodisProgressCircle.Circle>\n  )\n})\n\nexport const ProgressCircleValueText = React.forwardRef<\n  HTMLDivElement,\n  IodisProgressCircle.ValueTextProps\n>(function ProgressCircleValueText(props, ref) {\n  return (\n    <AbsoluteCenter>\n      <IodisProgressCircle.ValueText {...props} ref={ref} />\n    </AbsoluteCenter>\n  )\n})\n\nexport const ProgressCircleRoot = IodisProgressCircle.Root\n"
+  },
+  "component": "ProgressCircle"
+}

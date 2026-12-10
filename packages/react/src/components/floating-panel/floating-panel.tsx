@@ -1,0 +1,215 @@
+"use client"
+
+import type { Assign } from "@ark-ui/react"
+import { FloatingPanel as ArkFloatingPanel } from "@ark-ui/react/floating-panel"
+import {
+  type HTMLIodisProps,
+  type SlotRecipeProps,
+  type UnstyledProp,
+  createSlotRecipeContext,
+} from "../../styled-system"
+import { For } from "../for"
+
+////////////////////////////////////////////////////////////////////////////////////
+
+const {
+  withRootProvider,
+  withContext,
+  useStyles: useFloatingPanelStyles,
+  PropsProvider,
+} = createSlotRecipeContext({ key: "floatingPanel" })
+
+export { useFloatingPanelStyles }
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelRootProviderBaseProps
+  extends
+    Assign<
+      ArkFloatingPanel.RootProviderProps,
+      SlotRecipeProps<"floatingPanel">
+    >,
+    UnstyledProp {}
+
+export interface FloatingPanelRootProviderProps extends FloatingPanelRootProviderBaseProps {
+  children?: React.ReactNode
+}
+
+export const FloatingPanelRootProvider =
+  withRootProvider<FloatingPanelRootProviderProps>(
+    ArkFloatingPanel.RootProvider,
+  )
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelRootBaseProps
+  extends
+    Assign<ArkFloatingPanel.RootProps, SlotRecipeProps<"floatingPanel">>,
+    UnstyledProp {}
+
+export interface FloatingPanelRootProps extends FloatingPanelRootBaseProps {
+  children?: React.ReactNode
+}
+
+export const FloatingPanelRoot = withRootProvider<FloatingPanelRootProps>(
+  ArkFloatingPanel.Root,
+  {
+    defaultProps: {
+      lazyMount: true,
+      unmountOnExit: true,
+      minSize: { width: 240, height: 100 },
+    },
+  },
+)
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export const FloatingPanelPropsProvider =
+  PropsProvider as React.Provider<FloatingPanelRootBaseProps>
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelTriggerProps
+  extends
+    HTMLIodisProps<"button", ArkFloatingPanel.TriggerBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelTrigger = withContext<
+  HTMLButtonElement,
+  FloatingPanelTriggerProps
+>(ArkFloatingPanel.Trigger, "trigger", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelPositionerProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.PositionerBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelPositioner = withContext<
+  HTMLDivElement,
+  FloatingPanelPositionerProps
+>(ArkFloatingPanel.Positioner, "positioner", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelContentProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.ContentBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelContent = withContext<
+  HTMLDivElement,
+  FloatingPanelContentProps
+>(ArkFloatingPanel.Content, "content", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelHeaderProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.HeaderBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelHeader = withContext<
+  HTMLDivElement,
+  FloatingPanelHeaderProps
+>(ArkFloatingPanel.Header, "header", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelBodyProps
+  extends HTMLIodisProps<"div", ArkFloatingPanel.BodyBaseProps>, UnstyledProp {}
+
+export const FloatingPanelBody = withContext<
+  HTMLDivElement,
+  FloatingPanelBodyProps
+>(ArkFloatingPanel.Body, "body", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelTitleProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.TitleBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelTitle = withContext<
+  HTMLDivElement,
+  FloatingPanelTitleProps
+>(ArkFloatingPanel.Title, "title", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelDragTriggerProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.DragTriggerBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelDragTrigger = withContext<
+  HTMLDivElement,
+  FloatingPanelDragTriggerProps
+>(ArkFloatingPanel.DragTrigger, "dragTrigger", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelResizeTriggerProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.ResizeTriggerBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelResizeTrigger = withContext<
+  HTMLDivElement,
+  FloatingPanelResizeTriggerProps
+>(ArkFloatingPanel.ResizeTrigger, "resizeTrigger", { forwardAsChild: true })
+
+const RESIZE_AXES = ["n", "s", "e", "w", "ne", "nw", "se", "sw"] as const
+
+export interface FloatingPanelResizeTriggersProps extends Omit<
+  FloatingPanelResizeTriggerProps,
+  "axis"
+> {
+  axes?: (typeof RESIZE_AXES)[number][]
+}
+
+export const FloatingPanelResizeTriggers = (
+  props: FloatingPanelResizeTriggersProps,
+) => (
+  <For each={props.axes ?? RESIZE_AXES}>
+    {(axis) => <FloatingPanelResizeTrigger key={axis} {...props} axis={axis} />}
+  </For>
+)
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelStageTriggerProps
+  extends
+    HTMLIodisProps<"button", ArkFloatingPanel.StageTriggerBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelStageTrigger = withContext<
+  HTMLButtonElement,
+  FloatingPanelStageTriggerProps
+>(ArkFloatingPanel.StageTrigger, "stageTrigger", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelCloseTriggerProps
+  extends
+    HTMLIodisProps<"button", ArkFloatingPanel.CloseTriggerBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelCloseTrigger = withContext<
+  HTMLButtonElement,
+  FloatingPanelCloseTriggerProps
+>(ArkFloatingPanel.CloseTrigger, "closeTrigger", { forwardAsChild: true })
+
+////////////////////////////////////////////////////////////////////////////////////
+
+export interface FloatingPanelControlProps
+  extends
+    HTMLIodisProps<"div", ArkFloatingPanel.ControlBaseProps>,
+    UnstyledProp {}
+
+export const FloatingPanelControl = withContext<
+  HTMLDivElement,
+  FloatingPanelControlProps
+>(ArkFloatingPanel.Control, "control", { forwardAsChild: true })

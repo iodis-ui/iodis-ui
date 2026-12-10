@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [
+    "compositions/ui/toggle-tip"
+  ],
+  "id": "data-list",
+  "file": {
+    "name": "data-list.tsx",
+    "content": "import { DataList as IodisDataList } from \"@iodis-ui/react\"\nimport { InfoTip } from \"./toggle-tip\"\nimport * as React from \"react\"\n\nexport const DataListRoot = IodisDataList.Root\n\ninterface ItemProps extends IodisDataList.ItemProps {\n  label: React.ReactNode\n  value: React.ReactNode\n  info?: React.ReactNode\n  grow?: boolean\n}\n\nexport const DataListItem = React.forwardRef<HTMLDivElement, ItemProps>(\n  function DataListItem(props, ref) {\n    const { label, info, value, children, grow, ...rest } = props\n    return (\n      <IodisDataList.Item ref={ref} {...rest}>\n        <IodisDataList.ItemLabel flex={grow ? \"1\" : undefined}>\n          {label}\n          {info && <InfoTip>{info}</InfoTip>}\n        </IodisDataList.ItemLabel>\n        <IodisDataList.ItemValue flex={grow ? \"1\" : undefined}>\n          {value}\n        </IodisDataList.ItemValue>\n        {children}\n      </IodisDataList.Item>\n    )\n  },\n)\n"
+  },
+  "component": "DataList"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "switch",
+  "file": {
+    "name": "switch.tsx",
+    "content": "import { Switch as IodisSwitch } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface SwitchProps extends IodisSwitch.RootProps {\n  inputProps?: React.InputHTMLAttributes<HTMLInputElement>\n  rootRef?: React.RefObject<HTMLLabelElement | null>\n  trackLabel?: { on: React.ReactNode; off: React.ReactNode }\n  thumbLabel?: { on: React.ReactNode; off: React.ReactNode }\n}\n\nexport const Switch = React.forwardRef<HTMLInputElement, SwitchProps>(\n  function Switch(props, ref) {\n    const { inputProps, children, rootRef, trackLabel, thumbLabel, ...rest } =\n      props\n\n    return (\n      <IodisSwitch.Root ref={rootRef} {...rest}>\n        <IodisSwitch.HiddenInput ref={ref} {...inputProps} />\n        <IodisSwitch.Control>\n          <IodisSwitch.Thumb>\n            {thumbLabel && (\n              <IodisSwitch.ThumbIndicator fallback={thumbLabel?.off}>\n                {thumbLabel?.on}\n              </IodisSwitch.ThumbIndicator>\n            )}\n          </IodisSwitch.Thumb>\n          {trackLabel && (\n            <IodisSwitch.Indicator fallback={trackLabel.off}>\n              {trackLabel.on}\n            </IodisSwitch.Indicator>\n          )}\n        </IodisSwitch.Control>\n        {children != null && <IodisSwitch.Label>{children}</IodisSwitch.Label>}\n      </IodisSwitch.Root>\n    )\n  },\n)\n"
+  },
+  "component": "Switch"
+}

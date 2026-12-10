@@ -1,0 +1,37 @@
+[
+  {
+    "id": "overview",
+    "title": "Overview",
+    "description": "High-level questions about IodisUI"
+  },
+  {
+    "id": "snippets",
+    "title": "Snippets",
+    "description": "Questions about component snippets"
+  },
+  {
+    "id": "recipe",
+    "title": "Recipes",
+    "description": "Understanding recipe customizations and design"
+  },
+  {
+    "id": "components",
+    "title": "Components",
+    "description": "Tips and recommendations for components"
+  },
+  {
+    "id": "next-js",
+    "title": "Next.js",
+    "description": "Using IodisUI with Next.js App or Pages Router"
+  },
+  {
+    "id": "styling",
+    "title": "Styling",
+    "description": "Styling IodisUI components"
+  },
+  {
+    "id": "theming",
+    "title": "Theming",
+    "description": "Configuring colors, fonts, breakpoints, and more"
+  }
+]

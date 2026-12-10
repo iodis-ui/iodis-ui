@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "alert",
+  "file": {
+    "name": "alert.tsx",
+    "content": "import { Alert as IodisAlert } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface AlertProps extends Omit<IodisAlert.RootProps, \"title\"> {\n  startElement?: React.ReactNode\n  endElement?: React.ReactNode\n  title?: React.ReactNode\n  icon?: React.ReactElement\n}\n\nexport const Alert = React.forwardRef<HTMLDivElement, AlertProps>(\n  function Alert(props, ref) {\n    const { title, children, icon, startElement, endElement, ...rest } = props\n    return (\n      <IodisAlert.Root ref={ref} {...rest}>\n        {startElement || <IodisAlert.Indicator>{icon}</IodisAlert.Indicator>}\n        {children ? (\n          <IodisAlert.Content>\n            <IodisAlert.Title>{title}</IodisAlert.Title>\n            <IodisAlert.Description>{children}</IodisAlert.Description>\n          </IodisAlert.Content>\n        ) : (\n          <IodisAlert.Title flex=\"1\">{title}</IodisAlert.Title>\n        )}\n        {endElement}\n      </IodisAlert.Root>\n    )\n  },\n)\n"
+  },
+  "component": "Alert"
+}

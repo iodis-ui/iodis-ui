@@ -1,0 +1,59 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "dependencyDashboard": false,
+  "extends": ["config:recommended", "schedule:earlyMondays"],
+  "labels": ["dependencies"],
+  "rebaseWhen": "conflicted",
+  "timezone": "UTC",
+  "minimumReleaseAge": "1 day",
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true,
+      "groupName": "all non-major dependencies",
+      "groupSlug": "all-minor-patch"
+    },
+    {
+      "groupName": "ark-ui",
+      "matchPackageNames": ["/^@ark-ui\\//", "/^@zag-js\\//"],
+      "automerge": false
+    },
+    {
+      "groupName": "react",
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "@types/react",
+        "@types/react-dom"
+      ],
+      "automerge": false
+    },
+    {
+      "groupName": "eslint",
+      "matchPackageNames": ["/eslint/"]
+    },
+    {
+      "groupName": "storybook",
+      "matchPackageNames": ["/storybook/"]
+    },
+    {
+      "groupName": "babel",
+      "matchPackageNames": ["/^@babel/"]
+    },
+    {
+      "groupName": "panda",
+      "matchPackageNames": ["/^@pandacss\\//"]
+    },
+    {
+      "groupName": "prettier",
+      "matchPackageNames": ["prettier"],
+      "automerge": false
+    },
+    {
+      "groupName": "0.x minor updates",
+      "matchCurrentVersion": "<1.0.0",
+      "matchUpdateTypes": ["minor"],
+      "automerge": false
+    }
+  ]
+}

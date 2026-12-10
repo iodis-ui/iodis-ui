@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "skeleton",
+  "file": {
+    "name": "skeleton.tsx",
+    "content": "import type {\n  CircleProps,\n  SkeletonProps as IodisSkeletonProps,\n} from \"@iodis-ui/react\"\nimport { Circle, Skeleton as IodisSkeleton, Stack } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface SkeletonCircleProps extends IodisSkeletonProps {\n  size?: CircleProps[\"size\"]\n}\n\nexport const SkeletonCircle = React.forwardRef<\n  HTMLDivElement,\n  SkeletonCircleProps\n>(function SkeletonCircle(props, ref) {\n  const { size, ...rest } = props\n  return (\n    <Circle size={size} asChild ref={ref}>\n      <IodisSkeleton {...rest} />\n    </Circle>\n  )\n})\n\nexport interface SkeletonTextProps extends IodisSkeletonProps {\n  noOfLines?: number\n}\n\nexport const SkeletonText = React.forwardRef<HTMLDivElement, SkeletonTextProps>(\n  function SkeletonText(props, ref) {\n    const { noOfLines = 3, gap, ...rest } = props\n    return (\n      <Stack gap={gap} width=\"full\" ref={ref}>\n        {Array.from({ length: noOfLines }).map((_, index) => (\n          <IodisSkeleton\n            height=\"4\"\n            key={index}\n            {...props}\n            _last={{ maxW: \"80%\" }}\n            {...rest}\n          />\n        ))}\n      </Stack>\n    )\n  },\n)\n\nexport const Skeleton = IodisSkeleton\n"
+  },
+  "component": "Skeleton"
+}

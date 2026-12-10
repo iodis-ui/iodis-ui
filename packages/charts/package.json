@@ -1,0 +1,61 @@
+{
+  "name": "@iodis-ui/charts",
+  "version": "3.38.0",
+  "description": "Data visualization components for IodisUI",
+  "type": "module",
+  "main": "dist/cjs/index.cjs",
+  "module": "dist/esm/index.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "IodisUI",
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "charts",
+    "chart",
+    "react",
+    "recharts",
+    "chartjs"
+  ],
+  "scripts": {
+    "prepack": "tsx ../../scripts/conditions.ts",
+    "postpack": "tsx ../../scripts/conditions.ts --restore",
+    "build:fast": "tsx ../../scripts/build/main.ts",
+    "build": "tsx ../../scripts/build/main.ts --dts",
+    "dev": "pnpm build:fast --watch",
+    "clean": "rimraf dist .turbo",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    ".": {
+      "dev": "./src/index.ts",
+      "import": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "devDependencies": {
+    "@iodis-ui/react": "workspace:*",
+    "recharts": "^3.7.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "peerDependencies": {
+    "@iodis-ui/react": ">=3",
+    "recharts": ">=3",
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}

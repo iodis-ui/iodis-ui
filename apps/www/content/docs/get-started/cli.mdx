@@ -1,0 +1,224 @@
+---
+title: "CLI"
+description:
+  Learn more to use the Iodis CLI command to generate snippets and typings
+---
+
+The IodisUI CLI can be used to generate typings for your custom theme tokens,
+like colors, semantic tokens, recipe variants, etc. You can also add snippets to
+your project.
+
+## Installation
+
+In order to use the CLI, you need to install it as a dev dependency in your
+project:
+
+:::code-group
+
+```bash [npm]
+npm i -D @iodis-ui/cli
+```
+
+```bash [pnpm]
+pnpm add -D @iodis-ui/cli
+```
+
+```bash [bun]
+bun add -d @iodis-ui/cli
+```
+
+:::
+
+:::warning
+
+To use the CLI tool, please ensure that the version of Node.js is `>= 20.6.0`.
+
+:::
+
+## Usage
+
+Use the Iodis CLI to run any of the commands listed below with your preferred
+package manager.
+
+```bash
+Usage: npx iodis [options] [command]
+
+The official CLI for IodisUI projects
+
+Options:
+  -V, --version               output the version number
+  -h, --help                  display help for command
+
+Commands:
+  typegen [options] <source>  Generate theme and recipe typings
+  snippet                     Add snippets to your project for better DX
+  eject [options]             Take control over the default theme tokens and recipes
+  help [command]              display help for command
+```
+
+## `iodis typegen`
+
+Generates theme and recipe typings for your custom theme. This helps to provide
+autocompletion and type safety in your project.
+
+```bash
+# Generate typings
+iodis typegen src/theme.ts
+
+# Watch for changes and rebuild
+iodis typegen src/theme.ts --watch
+
+# Generate strict types for props variant and size
+iodis typegen src/theme.ts --strict
+```
+
+### When to run typegen
+
+The `typegen` command works in both **development** and **CI/CD**. It is not
+limited to local use—run it everywhere your project is built or installed so
+generated types stay up to date.
+
+### Is typegen required?
+
+Run `typegen` if all of these are true:
+
+- You use TypeScript
+- You customize the Iodis system (tokens, semantic tokens, recipes, slot
+  recipes, etc.)
+- You want type-safe autocompletion and strict token validation
+
+If you're using JavaScript only, or TypeScript without custom Iodis theme types,
+`typegen` is optional.
+
+### Workflow integration
+
+Add `typegen` to the `postinstall` or `prepare` script of the frontend
+application that uses IodisUI. This keeps types generated:
+
+- After `npm install` / `pnpm install` / `bun install` (local development)
+- During CI/CD when dependencies are installed before build
+- In production builds when running `npm ci` or similar
+
+```json
+{
+  "scripts": {
+    "postinstall": "iodis typegen src/theme.ts",
+    "prepare": "iodis typegen src/theme.ts"
+  }
+}
+```
+
+:::tip
+
+Use `postinstall` if you want types after every install. Use `prepare` if you
+also want it to run when the package is packed (for publishing). Pick one to
+avoid running `typegen` twice.
+
+:::
+
+### CI/CD strategy
+
+Run `typegen` before type-checking and build steps in CI.
+
+```json
+{
+  "scripts": {
+    "typegen": "iodis typegen src/theme.ts",
+    "typecheck": "npm run typegen && tsc --noEmit",
+    "build": "npm run typegen && your-build-command"
+  }
+}
+```
+
+This prevents CI failures caused by stale or missing Iodis types.
+
+### Monorepo setup
+
+In a monorepo (e.g. pnpm workspaces), run `typegen` **in the package that
+depends on IodisUI**—typically your frontend application—not at the monorepo
+root.
+
+1. Install `@iodis-ui/cli` as a dev dependency in the frontend package.
+2. Add the `postinstall` or `prepare` script to that package's `package.json`.
+
+```json
+// packages/frontend/package.json
+{
+  "scripts": {
+    "postinstall": "iodis typegen src/theme.ts"
+  },
+  "dependencies": {
+    "@iodis-ui/react": "..."
+  },
+  "devDependencies": {
+    "@iodis-ui/cli": "..."
+  }
+}
+```
+
+When you run `pnpm install` at the root, that frontend package's `postinstall`
+runs and generates types in the right place.
+
+### Should generated types be committed?
+
+By default, no. The CLI writes generated files to Iodis's installed package
+types directory (`node_modules/@iodis-ui/react/types/styled-system/generated`),
+which should not be committed.
+
+If you use a custom `--outdir` inside your repository, follow your team's
+codegen policy. In most cases, regenerating in CI is better than committing
+generated files.
+
+## `iodis snippet`
+
+Generates useful component compositions that boost your development speed.
+
+```bash
+# Add all snippets
+iodis snippet add --all
+
+# Add a specific snippet
+iodis snippet add button
+
+# List all available snippets
+iodis snippet list
+
+# Specify a custom directory
+iodis snippet add dialog --outdir ./components/custom
+```
+
+The snippets are read from the registry of an IodisUI docs site. Set its address
+in `REGISTRY_URL` (for a local docs site started with `pnpm www start`, use
+`http://localhost:3000`). There is no default address; without it the command
+stops with an error that says how to set it. `typegen` and `eject` work offline.
+
+## `iodis eject`
+
+Generates the file(s) that contain the default theme tokens and recipes so you
+can have full control over them.
+
+```bash
+# Copy the tokens and recipes to your project
+iodis eject --outdir src/theme
+```
+
+## FAQ
+
+### Is typegen only for local development?
+
+No. The `typegen` command works in both development and CI/CD. Add it to
+`postinstall` or `prepare` so it runs after installs—locally and in your CI
+pipeline.
+
+### Does strictTokens require typegen?
+
+Yes. If you enable `strictTokens`, run `typegen` in local and CI workflows so
+token types stay in sync with your theme.
+
+### Autocomplete for custom tokens not working?
+
+After generating the typings, you need to "Restart TS Server" for the
+autocomplete to show up.
+
+Alternatively, you can install the `@iodis-ui/cli` package locally as a dev
+dependency and run the `iodis typegen` command to generate the typings.

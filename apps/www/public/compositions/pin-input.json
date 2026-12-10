@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "pin-input",
+  "file": {
+    "name": "pin-input.tsx",
+    "content": "import { Group, PinInput as IodisPinInput } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface PinInputProps extends IodisPinInput.RootProps {\n  rootRef?: React.RefObject<HTMLDivElement | null>\n  count?: number\n  inputProps?: React.InputHTMLAttributes<HTMLInputElement>\n  attached?: boolean\n}\n\nexport const PinInput = React.forwardRef<HTMLInputElement, PinInputProps>(\n  function PinInput(props, ref) {\n    const { count = 4, inputProps, rootRef, attached, ...rest } = props\n    return (\n      <IodisPinInput.Root ref={rootRef} {...rest}>\n        <IodisPinInput.HiddenInput ref={ref} {...inputProps} />\n        <IodisPinInput.Control>\n          <Group attached={attached}>\n            {Array.from({ length: count }).map((_, index) => (\n              <IodisPinInput.Input key={index} index={index} />\n            ))}\n          </Group>\n        </IodisPinInput.Control>\n      </IodisPinInput.Root>\n    )\n  },\n)\n"
+  },
+  "component": "PinInput"
+}

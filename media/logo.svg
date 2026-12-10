@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 36" fill="none">
+  <title>IodisUI</title>
+  <path fill="#18181B" fill-rule="evenodd" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32zM18 8.25a2.75 2.75 0 1 0 0 5.5a2.75 2.75 0 1 0 0-5.5zM15.75 17.75a2.25 2.25 0 0 1 4.5 0v7a2.25 2.25 0 0 1-4.5 0z"/>
+  <text x="44" y="25.5" fill="#18181B" font-family="&apos;Satoshi&apos;, &apos;Inter&apos;, &apos;Segoe UI&apos;, system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4">IodisUI</text>
+</svg>

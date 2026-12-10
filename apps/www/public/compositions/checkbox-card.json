@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "checkbox-card",
+  "file": {
+    "name": "checkbox-card.tsx",
+    "content": "import { CheckboxCard as IodisCheckboxCard } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface CheckboxCardProps extends IodisCheckboxCard.RootProps {\n  icon?: React.ReactElement\n  label?: React.ReactNode\n  description?: React.ReactNode\n  addon?: React.ReactNode\n  indicator?: React.ReactNode | null\n  indicatorPlacement?: \"start\" | \"end\" | \"inside\"\n  inputProps?: React.InputHTMLAttributes<HTMLInputElement>\n}\n\nexport const CheckboxCard = React.forwardRef<\n  HTMLInputElement,\n  CheckboxCardProps\n>(function CheckboxCard(props, ref) {\n  const {\n    inputProps,\n    label,\n    description,\n    icon,\n    addon,\n    indicator = <IodisCheckboxCard.Indicator />,\n    indicatorPlacement = \"end\",\n    ...rest\n  } = props\n\n  const hasContent = label || description || icon\n  const ContentWrapper = indicator ? IodisCheckboxCard.Content : React.Fragment\n\n  return (\n    <IodisCheckboxCard.Root {...rest}>\n      <IodisCheckboxCard.HiddenInput ref={ref} {...inputProps} />\n      <IodisCheckboxCard.Control>\n        {indicatorPlacement === \"start\" && indicator}\n        {hasContent && (\n          <ContentWrapper>\n            {icon}\n            {label && (\n              <IodisCheckboxCard.Label>{label}</IodisCheckboxCard.Label>\n            )}\n            {description && (\n              <IodisCheckboxCard.Description>\n                {description}\n              </IodisCheckboxCard.Description>\n            )}\n            {indicatorPlacement === \"inside\" && indicator}\n          </ContentWrapper>\n        )}\n        {indicatorPlacement === \"end\" && indicator}\n      </IodisCheckboxCard.Control>\n      {addon && <IodisCheckboxCard.Addon>{addon}</IodisCheckboxCard.Addon>}\n    </IodisCheckboxCard.Root>\n  )\n})\n\nexport const CheckboxCardIndicator = IodisCheckboxCard.Indicator\n"
+  },
+  "component": "CheckboxCard"
+}

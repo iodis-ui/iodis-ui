@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "blockquote",
+  "file": {
+    "name": "blockquote.tsx",
+    "content": "import { Blockquote as IodisBlockquote } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface BlockquoteProps extends IodisBlockquote.RootProps {\n  cite?: React.ReactNode\n  citeUrl?: string\n  icon?: React.ReactNode\n  showDash?: boolean\n}\n\nexport const Blockquote = React.forwardRef<HTMLDivElement, BlockquoteProps>(\n  function Blockquote(props, ref) {\n    const { children, cite, citeUrl, showDash, icon, ...rest } = props\n\n    return (\n      <IodisBlockquote.Root ref={ref} {...rest}>\n        {icon}\n        <IodisBlockquote.Content cite={citeUrl}>\n          {children}\n        </IodisBlockquote.Content>\n        {cite && (\n          <IodisBlockquote.Caption>\n            {showDash ? <>&mdash;</> : null} <cite>{cite}</cite>\n          </IodisBlockquote.Caption>\n        )}\n      </IodisBlockquote.Root>\n    )\n  },\n)\n\nexport const BlockquoteIcon = IodisBlockquote.Icon\n"
+  },
+  "component": "Blockquote"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@iodis-ui/react-mcp",
+  "description": "The official MCP server for IodisUI",
+  "version": "2.1.1",
+  "main": "dist/stdio.js",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "IodisUI",
+  "scripts": {
+    "build": "tsup && node -e \"require('node:fs').chmodSync('dist/stdio.js', 0o755)\"",
+    "dev": "tsup --watch",
+    "serve": "tsx --watch src/http.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "bin": {
+    "iodis-ui-mcp": "./dist/stdio.js"
+  },
+  "keywords": [
+    "iodis-ui",
+    "mcp-server",
+    "chat",
+    "chatgpt",
+    "mcp"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@tsconfig/node24": "^24.0.0",
+    "@types/express": "^5.0.5",
+    "@types/fs-extra": "^11.0.4",
+    "tsup": "^8.5.1",
+    "tsx": "^4.20.6",
+    "typescript": "5.9.3"
+  }
+}

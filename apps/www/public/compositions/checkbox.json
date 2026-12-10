@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "checkbox",
+  "file": {
+    "name": "checkbox.tsx",
+    "content": "import { Checkbox as IodisCheckbox } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface CheckboxProps extends IodisCheckbox.RootProps {\n  icon?: React.ReactNode\n  inputProps?: React.InputHTMLAttributes<HTMLInputElement>\n  rootRef?: React.RefObject<HTMLLabelElement | null>\n}\n\nexport const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(\n  function Checkbox(props, ref) {\n    const { icon, children, inputProps, rootRef, ...rest } = props\n    return (\n      <IodisCheckbox.Root ref={rootRef} {...rest}>\n        <IodisCheckbox.HiddenInput ref={ref} {...inputProps} />\n        <IodisCheckbox.Control>\n          {icon || <IodisCheckbox.Indicator />}\n        </IodisCheckbox.Control>\n        {children != null && (\n          <IodisCheckbox.Label>{children}</IodisCheckbox.Label>\n        )}\n      </IodisCheckbox.Root>\n    )\n  },\n)\n"
+  },
+  "component": "Checkbox"
+}

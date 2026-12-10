@@ -1,0 +1,11 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [],
+  "id": "field",
+  "file": {
+    "name": "field.tsx",
+    "content": "import { Field as IodisField } from \"@iodis-ui/react\"\nimport * as React from \"react\"\n\nexport interface FieldProps extends Omit<IodisField.RootProps, \"label\"> {\n  label?: React.ReactNode\n  helperText?: React.ReactNode\n  errorText?: React.ReactNode\n  optionalText?: React.ReactNode\n}\n\nexport const Field = React.forwardRef<HTMLDivElement, FieldProps>(\n  function Field(props, ref) {\n    const { label, children, helperText, errorText, optionalText, ...rest } =\n      props\n    return (\n      <IodisField.Root ref={ref} {...rest}>\n        {label && (\n          <IodisField.Label>\n            {label}\n            <IodisField.RequiredIndicator fallback={optionalText} />\n          </IodisField.Label>\n        )}\n        {children}\n        {helperText && (\n          <IodisField.HelperText>{helperText}</IodisField.HelperText>\n        )}\n        {errorText && <IodisField.ErrorText>{errorText}</IodisField.ErrorText>}\n      </IodisField.Root>\n    )\n  },\n)\n"
+  },
+  "component": "Field"
+}

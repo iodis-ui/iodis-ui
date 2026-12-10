@@ -1,0 +1,62 @@
+{
+  "SimpleGrid": {
+    "props": {
+      "templateColumns": {
+        "type": "ConditionalValue<(string & {}) | Property.GridTemplateColumns<(string & {}) | (number & {})> | readonly NonNullable<Property.GridTemplateColumns<(string & {}) | (number & {})> | undefined>[] | undefined>",
+        "isRequired": false
+      },
+      "autoFlow": {
+        "type": "ConditionalValue<(string & {}) | Property.GridAutoFlow | readonly string[] | undefined>",
+        "isRequired": false
+      },
+      "autoRows": {
+        "type": "ConditionalValue<(string & {}) | Property.GridAutoRows<(string & {}) | (number & {})> | readonly NonNullable<Property.GridAutoRows<(string & {}) | (number & {})> | undefined>[] | undefined>",
+        "isRequired": false
+      },
+      "autoColumns": {
+        "type": "ConditionalValue<(string & {}) | Property.GridAutoColumns<(string & {}) | (number & {})> | readonly NonNullable<Property.GridAutoColumns<(string & {}) | (number & {})> | undefined>[] | undefined>",
+        "isRequired": false
+      },
+      "templateRows": {
+        "type": "ConditionalValue<(string & {}) | Property.GridTemplateRows<(string & {}) | (number & {})> | readonly NonNullable<Property.GridTemplateRows<(string & {}) | (number & {})> | undefined>[] | undefined>",
+        "isRequired": false
+      },
+      "templateAreas": {
+        "type": "ConditionalValue<(string & {}) | readonly string[] | Property.GridTemplateAreas | undefined>",
+        "isRequired": false
+      },
+      "column": {
+        "type": "ConditionalValue<(string & {}) | Property.GridColumn | readonly NonNullable<Property.GridColumn | undefined>[] | undefined>",
+        "isRequired": false
+      },
+      "row": {
+        "type": "ConditionalValue<(string & {}) | Property.GridRow | readonly NonNullable<Property.GridRow | undefined>[] | undefined>",
+        "isRequired": false
+      },
+      "inline": {
+        "type": "boolean | undefined",
+        "isRequired": false
+      },
+      "minChildWidth": {
+        "type": "GridProps[\"minWidth\"] | undefined",
+        "isRequired": false,
+        "description": "The width at which child elements will break into columns. Pass a number for pixel values or a string for any other valid CSS length."
+      },
+      "columns": {
+        "type": "ConditionalValue<number> | undefined",
+        "isRequired": false,
+        "description": "The number of columns"
+      },
+      "as": {
+        "type": "React.ElementType",
+        "isRequired": false,
+        "description": "The underlying element to render."
+      },
+      "asChild": {
+        "type": "boolean",
+        "isRequired": false,
+        "description": "Use the provided child element as the default rendered element, combining their props and behavior."
+      }
+    }
+  }
+}

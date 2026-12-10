@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [],
+  "fileDependencies": [
+    "compositions/ui/toggle-tip"
+  ],
+  "id": "stat",
+  "file": {
+    "name": "stat.tsx",
+    "content": "import {\n  Badge,\n  type BadgeProps,\n  FormatNumber,\n  Stat as IodisStat,\n} from \"@iodis-ui/react\"\nimport { InfoTip } from \"./toggle-tip\"\nimport * as React from \"react\"\n\ninterface StatLabelProps extends IodisStat.LabelProps {\n  info?: React.ReactNode\n}\n\nexport const StatLabel = React.forwardRef<HTMLDivElement, StatLabelProps>(\n  function StatLabel(props, ref) {\n    const { info, children, ...rest } = props\n    return (\n      <IodisStat.Label {...rest} ref={ref}>\n        {children}\n        {info && <InfoTip>{info}</InfoTip>}\n      </IodisStat.Label>\n    )\n  },\n)\n\ninterface StatValueTextProps extends IodisStat.ValueTextProps {\n  value?: number\n  formatOptions?: Intl.NumberFormatOptions\n}\n\nexport const StatValueText = React.forwardRef<\n  HTMLDivElement,\n  StatValueTextProps\n>(function StatValueText(props, ref) {\n  const { value, formatOptions, children, ...rest } = props\n  return (\n    <IodisStat.ValueText {...rest} ref={ref}>\n      {children ||\n        (value != null && <FormatNumber value={value} {...formatOptions} />)}\n    </IodisStat.ValueText>\n  )\n})\n\nexport const StatUpTrend = React.forwardRef<HTMLDivElement, BadgeProps>(\n  function StatUpTrend(props, ref) {\n    return (\n      <Badge colorPalette=\"green\" gap=\"0\" {...props} ref={ref}>\n        <IodisStat.UpIndicator />\n        {props.children}\n      </Badge>\n    )\n  },\n)\n\nexport const StatDownTrend = React.forwardRef<HTMLDivElement, BadgeProps>(\n  function StatDownTrend(props, ref) {\n    return (\n      <Badge colorPalette=\"red\" gap=\"0\" {...props} ref={ref}>\n        <IodisStat.DownIndicator />\n        {props.children}\n      </Badge>\n    )\n  },\n)\n\nexport const StatRoot = IodisStat.Root\nexport const StatHelpText = IodisStat.HelpText\nexport const StatValueUnit = IodisStat.ValueUnit\n"
+  },
+  "component": "Stat"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "composition",
+  "npmDependencies": [
+    "react-icons"
+  ],
+  "fileDependencies": [],
+  "id": "close-button",
+  "file": {
+    "name": "close-button.tsx",
+    "content": "import type { ButtonProps } from \"@iodis-ui/react\"\nimport { IconButton as IodisIconButton } from \"@iodis-ui/react\"\nimport * as React from \"react\"\nimport { LuX } from \"react-icons/lu\"\n\nexport type CloseButtonProps = ButtonProps\n\nexport const CloseButton = React.forwardRef<\n  HTMLButtonElement,\n  CloseButtonProps\n>(function CloseButton(props, ref) {\n  return (\n    <IodisIconButton variant=\"ghost\" aria-label=\"Close\" ref={ref} {...props}>\n      {props.children ?? <LuX />}\n    </IodisIconButton>\n  )\n})\n"
+  },
+  "component": "CloseButton"
+}
