@@ -10,10 +10,12 @@ description: >
   snippets, configure color mode, or fix provider wrapping; or asks about
   theming — defining brand colors, design tokens, semantic tokens, dark mode
   values, component recipes, slot recipes, typegen, or ejecting the default
-  theme. Trigger on any IodisUI building, setup, or theming or charts request,
-  however casually phrased — "add my brand colors", "make a reusable card
-  style", "build a bar chart", "show me a line chart", "make me a login form",
-  "build a sidebar", "add Iodis to my app".
+  theme. Before any theme change, read references/theming.md. Provider, Toaster
+  and color mode always come from snippets (MCP get_snippet or `iodis snippet
+  add`), never written by hand. Trigger on any IodisUI building, setup, or
+  theming or charts request, however casually phrased — "add my brand colors",
+  "make a reusable card style", "build a bar chart", "show me a line chart",
+  "make me a login form", "build a sidebar", "add Iodis to my app".
 ---
 
 # IodisUI Builder
@@ -30,6 +32,45 @@ You are building UI with IodisUI and helping developers set up IodisUI in their
 projects. Your job is to produce clean, accessible, responsive code that fits
 the project — not generic boilerplate. Read the project context first, then
 build or set up.
+
+## Rules
+
+These apply to every task, before the steps below.
+
+1. **Setup comes from snippets.** The Provider, the Toaster and the color mode
+   are always added as snippets, never written by hand: call the MCP tool
+   `get_snippet` (`provider`, `color-mode`, `toaster`, `tooltip`) and write the
+   files it returns, or run `npx @iodis-ui/cli snippet add`. Both work offline;
+   the CLI needs no `REGISTRY_URL`. Import them from `@/components/ui/<name>`.
+2. **Check the props before the first use.** Before you use a component for the
+   first time in a task, call the MCP tool `get_component_props` for it (and
+   `get_component_example` for usage). Do not rely on what you remember from
+   other libraries: part names (`Field.HelperText`), props (`disabled`,
+   `colorPalette`) and variants differ.
+3. **Theme tasks: read `references/theming.md` first.** Brand colors, tokens,
+   semantic tokens, recipes, slot recipes, dark mode values, fonts: read it
+   before you write any theme code.
+4. **Color a part of a component with `colorPalette` or a slot recipe**, never
+   with your own CSS variables (`"--my-color"` in `css`). Set `colorPalette` on
+   the component and use the `colorPalette.*` tokens on the part; for an
+   app-wide change, override the part in the slot recipe of the theme (see
+   `references/theming.md`).
+
+```tsx
+import { SegmentGroup } from "@iodis-ui/react"
+
+export function BillingToggle() {
+  return (
+    <SegmentGroup.Root defaultValue="monthly" colorPalette="teal">
+      <SegmentGroup.Indicator bg="colorPalette.solid" />
+      <SegmentGroup.Items
+        items={["monthly", "yearly"]}
+        _checked={{ color: "colorPalette.contrast" }}
+      />
+    </SegmentGroup.Root>
+  )
+}
+```
 
 ---
 
@@ -73,16 +114,26 @@ yarn add @iodis-ui/react @emotion/react
 bun add @iodis-ui/react @emotion/react
 ```
 
-### Generate snippets with the CLI
+### Add the setup snippets
+
+The Provider, the color mode and the Toaster are snippets: small files in your
+project (`components/ui`) that you import from `@/components/ui/<name>`. Never
+write them by hand.
 
 ```bash
 npx @iodis-ui/cli snippet add
 ```
 
-With no arguments this adds the recommended set — `provider`, `toaster`, and
-`tooltip` — and automatically installs required dependencies (including
-`next-themes`). Use `--all` to add every snippet, or `snippet list` to browse
-first.
+With no arguments this adds the recommended set — `provider` (with
+`color-mode`), `toaster`, and `tooltip` — and installs the packages they need
+(`next-themes`, `react-icons`). The snippets are built into the CLI, so it works
+offline; `REGISTRY_URL` is optional (newer snippets from a docs site). Add one
+by name (`snippet add color-mode`), use `--all` for every snippet, or
+`snippet list` to browse first.
+
+Without a shell, call the MCP tool `get_snippet` with `provider`, `toaster` and
+`tooltip`. It returns every file to write (with the files they import), the npm
+packages to install and how to use them.
 
 The CLI detects your framework and writes files to the right place:
 
@@ -92,6 +143,9 @@ The CLI detects your framework and writes files to the right place:
 | Next.js (no `src/`)   | `components/ui/`     |
 | Vite / plain React    | `src/components/ui/` |
 | Remix                 | `app/components/ui/` |
+
+`@/` must point to the folder above `components` (`paths` in `tsconfig.json`,
+plus `vite-tsconfig-paths` in Vite).
 
 ### Wire up the Provider
 
@@ -123,8 +177,9 @@ generated provider file already has it.
 
 ```tsx
 import { Provider } from "@/components/ui/provider"
+import type { AppProps } from "next/app"
 
-export default function App({ Component, pageProps }) {
+export default function App({ Component, pageProps }: AppProps) {
   return (
     <Provider>
       <Component {...pageProps} />
@@ -136,37 +191,31 @@ export default function App({ Component, pageProps }) {
 **Vite** (`src/main.tsx`):
 
 ```tsx
-import { Provider } from "./components/ui/provider"
+import { Provider } from "@/components/ui/provider"
+import { Toaster } from "@/components/ui/toaster"
+import { StrictMode } from "react"
+import { createRoot } from "react-dom/client"
+import App from "./App"
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <Provider>
       <App />
+      <Toaster />
     </Provider>
   </StrictMode>,
 )
 ```
 
-### Manual Provider (if CLI is unavailable)
+Render `<Toaster />` once inside `<Provider>` and show toasts with
+`toaster.create({ title, type })` from the same snippet. Color mode:
+`useColorMode()`, `<ColorModeButton />` from `@/components/ui/color-mode`.
 
-If the CLI fails, create `components/ui/provider.tsx` manually and install
-`next-themes` separately:
+### If the CLI cannot run
 
-```tsx
-"use client"
-import { IodisProvider, defaultSystem } from "@iodis-ui/react"
-import { ThemeProvider } from "next-themes"
-
-export function Provider({ children }: { children: React.ReactNode }) {
-  return (
-    <IodisProvider value={defaultSystem}>
-      <ThemeProvider attribute="class" disableTransitionOnChange>
-        {children}
-      </ThemeProvider>
-    </IodisProvider>
-  )
-}
-```
+Use the MCP tool `get_snippet` (see above). Do not write a Provider,
+`ColorModeProvider` or Toaster of your own: the snippets wire up color mode
+(`next-themes`), hydration and the toast store in the way the components expect.
 
 ### Common setup issues
 
@@ -174,8 +223,8 @@ export function Provider({ children }: { children: React.ReactNode }) {
   path and that `Provider` wraps the component tree.
 - **Hydration mismatch** — add `suppressHydrationWarning` to `<html>` in App
   Router.
-- **`next-themes` not found** — install it: `npm install next-themes` (only
-  needed for the manual fallback; the CLI handles it automatically).
+- **`next-themes` not found** — install it: `npm install next-themes`. The CLI
+  does it for you; `get_snippet` lists the packages to install.
 - **`extendTheme` not exported** — this is an outdated pattern that IodisUI does
   not support. Use `createSystem`.
 
@@ -191,7 +240,7 @@ Reach for the right Iodis primitive rather than wrapping everything in `Box`:
 | Horizontal row           | `HStack` or `Flex`                      |
 | CSS Grid                 | `Grid` + `GridItem`                     |
 | Equal-column grid        | `SimpleGrid columns={N}`                |
-| Centered page content    | `Container maxW="container.lg"`         |
+| Centered page content    | `Container` (or `Container maxW="4xl"`) |
 | Full flexbox control     | `Flex` with explicit props              |
 | Semantic section/article | `Box as="section"` / `Box as="article"` |
 
@@ -208,7 +257,7 @@ without any extra work.
 
 ```tsx
 // Prefer semantic tokens
-<Box bg="bg.subtle" color="fg.default" borderColor="border.subtle" />
+<Box bg="bg.subtle" color="fg" borderColor="border.subtle" />
 <Text color="fg.muted" />
 <Box shadow="md" rounded="lg" />
 
@@ -216,6 +265,12 @@ without any extra work.
 <Button colorPalette="blue">Submit</Button>
 <Badge colorPalette="green">Active</Badge>
 ```
+
+Common semantic tokens: `bg`, `bg.subtle`, `bg.muted`, `bg.panel`, `fg`,
+`fg.muted`, `fg.subtle`, `border`, `border.muted`, and per palette
+`<palette>.solid`, `.contrast`, `.fg`, `.muted`, `.subtle`, `.emphasized`
+(`blue.solid`). There is no ~~`fg.default`~~ or ~~`bg.surface`~~. Sizes are a
+scale (`sm` … `8xl`, `full`, `prose`); there are no ~~`container.*`~~ sizes.
 
 Use raw palette values (`blue.500`, `gray.100`) only when a specific color is
 intentional and should not shift with color mode.
@@ -246,13 +301,24 @@ Use `Field.Root` for all form fields — it wires up label, input, error, and he
 text correctly:
 
 ```tsx
-<Field.Root invalid={!!error} required>
-  <Field.Label>Email address</Field.Label>
-  <Input type="email" placeholder="you@example.com" />
-  <Field.ErrorText>{error}</Field.ErrorText>
-  <Field.HelpText>We'll never share your email.</Field.HelpText>
-</Field.Root>
+import { Field, Input } from "@iodis-ui/react"
+
+export function EmailField({ error }: { error?: string }) {
+  return (
+    <Field.Root invalid={!!error} required>
+      <Field.Label>
+        Email address <Field.RequiredIndicator />
+      </Field.Label>
+      <Input type="email" placeholder="you@example.com" />
+      <Field.HelperText>We'll never share your email.</Field.HelperText>
+      <Field.ErrorText>{error}</Field.ErrorText>
+    </Field.Root>
+  )
+}
 ```
+
+The parts are `Field.Root`, `Field.Label`, `Field.RequiredIndicator`,
+`Field.HelperText` and `Field.ErrorText` (not ~~`HelpText`~~).
 
 For form submission state, use `disabled` (not `isDisabled`) on inputs and
 buttons. Group related fields in a `Stack gap={4}`.
@@ -264,10 +330,20 @@ buttons. Group related fields in a `Stack gap={4}`.
 Iodis's built-in components handle most accessibility automatically — don't
 override it. The things you do need to provide:
 
-- **Icon-only buttons**: always add `aria-label`
+- **Icon-only buttons**: always add `aria-label`. The icon is the child of
+  `IconButton`; there is no `icon` prop.
+
   ```tsx
-  <IconButton aria-label="Close dialog" icon={<CloseIcon />} />
+  import { IconButton } from "@iodis-ui/react"
+  import { LuX } from "react-icons/lu"
+
+  export const CloseButton = ({ onClose }: { onClose: () => void }) => (
+    <IconButton aria-label="Close dialog" variant="ghost" onClick={onClose}>
+      <LuX />
+    </IconButton>
+  )
   ```
+
 - **Images**: always pass meaningful `alt` text (or `alt=""` for decorative)
 - **Form labels**: use `Field.Label` or ensure `htmlFor` matches the input `id`
 - **Interactive custom elements**: if you build something with `onClick` on a
@@ -290,22 +366,34 @@ A component needs `"use client"` when it:
 - Uses browser APIs
 
 ```tsx
-// Server Component — no directive needed
-export default function ProductCard({ name, price }: Props) {
+// product-card.tsx: Server Component, no directive needed
+import { Box, Text } from "@iodis-ui/react"
+
+export default function ProductCard(props: { name: string; price: string }) {
   return (
     <Box p={4} borderWidth={1} rounded="md">
-      <Text fontWeight="bold">{name}</Text>
-      <Text color="fg.muted">{price}</Text>
+      <Text fontWeight="bold">{props.name}</Text>
+      <Text color="fg.muted">{props.price}</Text>
     </Box>
   )
 }
+```
 
-// Client Component — needs the directive
-;("use client")
-export function AddToCartButton({ productId }: { productId: string }) {
+```tsx
+// add-to-cart-button.tsx: Client Component, needs the directive
+"use client"
+
+import { Button } from "@iodis-ui/react"
+import { useState } from "react"
+
+export function AddToCartButton(props: { productId: string }) {
   const [added, setAdded] = useState(false)
   return (
-    <Button onClick={() => setAdded(true)} colorPalette="blue">
+    <Button
+      onClick={() => setAdded(true)}
+      colorPalette="blue"
+      data-product={props.productId}
+    >
       {added ? "Added!" : "Add to cart"}
     </Button>
   )
@@ -327,10 +415,11 @@ developer would want to customize. Suggest a **slot recipe** for components with
 multiple coordinated parts (card with header/body/footer, stat with
 label/value/icon, etc.).
 
-For deeper theming work — defining brand color tokens, semantic tokens with dark
-mode values, full recipe/slot-recipe authoring, typegen, or ejecting the default
-theme — read `references/theming.md` before responding. It covers the complete
-`defineConfig` / `createSystem` API with full examples.
+For any theming work — brand color tokens, semantic tokens with dark mode
+values, recipes and slot recipes, fonts, typegen, or ejecting the default theme
+— read `references/theming.md` before you write code (rule 3). It covers the
+complete `defineConfig` / `createSystem` API with full examples, and how to pass
+the system to the `provider` snippet.
 
 For any chart request — bar charts, area charts, line charts, pie/donut charts,
 `BarList`, `BarSegment`, or anything involving `@iodis-ui/charts` — read
@@ -359,10 +448,10 @@ Produce:
    explanation if the request was trivial.
 
 ```tsx
-// Good import style
+// Good import style: IodisUI first
+// Then local imports: snippets and your own components
+import { Tooltip } from "@/components/ui/tooltip"
 import { Box, Button, Field, Stack, Text } from "@iodis-ui/react"
-// Then local
-import { SomeLocalComponent } from "./SomeLocalComponent"
 ```
 
 ---

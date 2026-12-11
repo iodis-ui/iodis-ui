@@ -19,7 +19,12 @@ import {
   propsLinks,
   withoutProps,
 } from "../../www/utils/component-data-links.ts"
-import { DataSource } from "../src/lib/data.ts"
+import {
+  DataSource,
+  type SnippetFile,
+  type SnippetIndexEntry,
+} from "../src/lib/data.ts"
+import { SETUP_SNIPPETS, resolveSnippet } from "../src/tools/get-snippet.ts"
 
 const wwwDir = resolve(fileURLToPath(new URL("../../www/", import.meta.url)))
 const generatedDir = join(wwwDir, "public", "r")
@@ -147,6 +152,55 @@ describe("generated docs data (apps/www/public/r)", () => {
     }
 
     expect(missing, `Props tables without props. ${REGENERATE}`).toEqual([])
+  })
+})
+
+describe("generated snippets (apps/www/public/compositions)", () => {
+  // The same files the docs site serves as the snippet registry, the MCP
+  // server embeds (get_snippet) and the CLI embeds (snippet add)
+  const snippetsDir = join(wwwDir, "public", "compositions")
+  const readSnippetJson = <T>(name: string): T =>
+    JSON.parse(readFileSync(join(snippetsDir, `${name}.json`), "utf-8"))
+  const snippets = {
+    snippetList: async () => readSnippetJson<SnippetIndexEntry[]>("index"),
+    snippet: async (id: string) => readSnippetJson<SnippetFile>(id),
+  } as unknown as DataSource
+  const index = readSnippetJson<SnippetIndexEntry[]>("index")
+
+  test("the setup snippets are in the registry", () => {
+    const ids = index.map((entry) => entry.id)
+    expect(SETUP_SNIPPETS.filter((id) => !ids.includes(id))).toEqual([])
+  })
+
+  test("every snippet resolves with its file dependencies and relative imports", async () => {
+    const problems = await failing(
+      index.map((entry) => entry.id),
+      async (id) => {
+        // The registry file itself, as the CLI and the docs site serve it
+        if (
+          readSnippetJson<SnippetFile>(id).file.content.includes(
+            "compositions/ui",
+          )
+        ) {
+          return 'the code imports from "compositions/ui" (the repository path)'
+        }
+        const result = await resolveSnippet(snippets, id)
+        return result.files.length > 0 ? undefined : "no files"
+      },
+    )
+    expect(
+      problems,
+      "Snippets that do not resolve. Regenerate with `pnpm www generate:composition`.",
+    ).toEqual([])
+  })
+
+  test("provider brings color-mode and its packages", async () => {
+    const provider = await resolveSnippet(snippets, "provider")
+    expect(provider.files.map((file) => file.path)).toEqual([
+      "components/ui/provider.tsx",
+      "components/ui/color-mode.tsx",
+    ])
+    expect(provider.npmDependencies).toContain("next-themes")
   })
 })
 

@@ -93,7 +93,11 @@ export const SnippetCommand = new Command("snippet")
             task: async () => {
               await Promise.all(
                 fileDependencies.map(async (dep) => {
-                  if (existsSync(join(outdir, dep)) && !force) {
+                  let depFile =
+                    findCompositionById(items, dep.replace(/^\.\//, ""))
+                      ?.file ?? `${dep}.tsx`
+                  if (jsx) depFile = depFile.replace(".tsx", ".jsx")
+                  if (existsSync(join(outdir, depFile)) && !force) {
                     skippedFiles.push(dep)
                     return
                   }
@@ -150,10 +154,10 @@ export const SnippetCommand = new Command("snippet")
                       )
                     }
                   } catch (error) {
-                    if (error instanceof Error) {
-                      p.log.error(error?.message)
-                      process.exit(0)
-                    }
+                    p.log.error(
+                      error instanceof Error ? error.message : String(error),
+                    )
+                    process.exit(1)
                   }
                 }),
               )

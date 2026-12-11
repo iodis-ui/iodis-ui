@@ -273,13 +273,15 @@ specific primitive exists.
 
 - Use `VisuallyHidden` for screen-reader-only text — skip links, icon button
   labels added outside the button.
-- Use `SkipNav` to add a skip-to-main-content accessibility link.
+- Use `SkipNavLink` and `SkipNavContent` to add a skip-to-main-content
+  accessibility link.
 - Use `Portal` when a component must render outside its DOM parent to avoid
   z-index or overflow clipping issues.
 - Use `FocusTrap` to constrain keyboard focus within a region (custom modals,
   custom drawers).
 - Use `Presence` to animate components on mount and unmount.
-- Use `Show` / `Hide` for responsive conditional rendering based on breakpoints.
+- Use `Show` (`when`, `fallback`) for conditional rendering. For responsive
+  visibility use the `hideFrom` / `hideBelow` style props (`hideBelow="md"`).
 - Use `For` as a typed loop utility when rendering lists of components.
 - Use `ClientOnly` to prevent SSR hydration mismatches for browser-only content.
 - Use `FormatNumber` / `FormatByte` for locale-aware number and file-size

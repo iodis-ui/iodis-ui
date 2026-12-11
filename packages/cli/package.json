@@ -20,7 +20,8 @@
   "sideEffects": false,
   "files": [
     "dist",
-    "bin"
+    "bin",
+    "data"
   ],
   "publishConfig": {
     "access": "public"
@@ -32,8 +33,9 @@
     "prepack": "tsx ../../scripts/conditions.ts",
     "postpack": "tsx ../../scripts/conditions.ts --restore",
     "clean": "rimraf dist .turbo",
-    "build:fast": "tsx ../../scripts/build/main.ts",
-    "build": "tsx ../../scripts/build/main.ts --dts",
+    "embed-snippets": "tsx scripts/embed-snippets.ts",
+    "build:fast": "pnpm embed-snippets && tsx ../../scripts/build/main.ts",
+    "build": "pnpm embed-snippets && tsx ../../scripts/build/main.ts --dts",
     "dev": "pnpm build:fast --watch",
     "typecheck": " tsc --noEmit"
   },

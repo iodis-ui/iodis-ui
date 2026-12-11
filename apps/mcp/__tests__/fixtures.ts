@@ -17,6 +17,57 @@ export function writeJson(root: string, path: string, value: unknown) {
   writeFileSync(file, JSON.stringify(value))
 }
 
+function snippet(
+  id: string,
+  content: string,
+  deps: { files?: string[]; npm?: string[] } = {},
+) {
+  const component = id
+    .split("-")
+    .map((part) => part[0].toUpperCase() + part.slice(1))
+    .join("")
+  const meta = {
+    type: "composition",
+    npmDependencies: deps.npm ?? [],
+    fileDependencies: deps.files ?? [],
+  }
+  return {
+    index: { ...meta, id, file: `${id}.tsx`, component },
+    file: { ...meta, id, file: { name: `${id}.tsx`, content }, component },
+  }
+}
+
+/** Snippets as in `apps/www/public/compositions`: provider needs color-mode. */
+export function snippetFixtures() {
+  const snippets = [
+    snippet(
+      "provider",
+      'import { ColorModeProvider } from "./color-mode"\nexport function Provider() {}\n',
+      { files: ["compositions/ui/color-mode"] },
+    ),
+    snippet("color-mode", "export function ColorModeProvider() {}\n", {
+      npm: ["next-themes", "react-icons"],
+    }),
+    // A relative file dependency, as pagination has ./link-button
+    snippet("toaster", "export const toaster = {}\n", {
+      files: ["./color-mode"],
+    }),
+  ]
+  return {
+    index: snippets.map((s) => s.index),
+    files: Object.fromEntries(snippets.map((s) => [s.index.id, s.file])),
+  }
+}
+
+/** Writes the snippets to `dir` (`<id>.json` and `index.json`). */
+export function writeSnippets(root: string, dir: string) {
+  const { index, files } = snippetFixtures()
+  writeJson(root, `${dir}/index.json`, index)
+  for (const [id, file] of Object.entries(files)) {
+    writeJson(root, `${dir}/${id}.json`, file)
+  }
+}
+
 /** A small built-in data directory, in the format of `scripts/embed-data.ts`. */
 export function writeDataDir(dir: string, label = "embedded") {
   writeJson(dir, "manifest.json", {
@@ -27,7 +78,9 @@ export function writeDataDir(dir: string, label = "embedded") {
     types: 2,
     examples: 1,
     searchItems: 2,
+    snippets: 3,
   })
+  writeSnippets(dir, "snippets")
   writeJson(dir, "types/index.json", {
     components: ["button", "stack", "hstack", "radio"],
     charts: ["bar-chart", "button"],

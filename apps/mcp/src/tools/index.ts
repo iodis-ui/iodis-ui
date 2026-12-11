@@ -4,6 +4,7 @@ import type { Tool } from "../lib/types.js"
 import { customizeThemeTool } from "./customize-theme.js"
 import { getComponentExampleTool } from "./get-component-example.js"
 import { getComponentPropsTool } from "./get-component-props.js"
+import { getSnippetTool } from "./get-snippet.js"
 import { getThemeTool } from "./get-theme.js"
 import { installationTool } from "./installation.js"
 import { listComponentsTool } from "./list-components.js"
@@ -17,6 +18,7 @@ const tools: Tool[] = [
   customizeThemeTool,
   installationTool,
   searchDocsTool,
+  getSnippetTool,
 ]
 
 export const toolNames = tools.map((tool) => tool.name)

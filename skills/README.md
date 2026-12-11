@@ -8,6 +8,17 @@ Both skills start with the same rule: components are imported only from
 `IodisProvider`, the style factory is `iodis` (`iodis.div`) and CSS variables
 are `--io-*`.
 
+Then four rules for every task:
+
+1. The Provider, the Toaster and the color mode come from snippets (MCP tool
+   `get_snippet` or `npx @iodis-ui/cli snippet add`, both offline), never
+   written by hand.
+2. Before a component is used for the first time, the model calls the MCP tool
+   `get_component_props` for it.
+3. For theme tasks, the model reads `references/theming.md` first.
+4. A part of a component is colored with `colorPalette` or a slot recipe, not
+   with custom CSS variables.
+
 ## Skills
 
 ### `iodis-ui-builder`
@@ -19,7 +30,8 @@ charts.
 
 - Building components, pages, forms, dashboards, navbars, cards, layouts
 - Installing or configuring IodisUI in a new or existing project
-- Setting up IodisProvider, running CLI snippets, fixing provider issues
+- Setting up the Provider, Toaster and color mode from snippets, fixing provider
+  issues
 - Theming: brand colors, design tokens, semantic tokens, dark mode, recipes,
   slot recipes, typegen
 - Charts: bar charts, area charts, line charts, pie/donut, `BarList`,
@@ -75,9 +87,30 @@ skills/
 │       ├── theming.md
 │       ├── charts.md
 │       └── component-decision-tree.md
-└── iodis-ui-refactor/
-    └── SKILL.md
+├── iodis-ui-refactor/
+│   └── SKILL.md
+└── __tests__/          # checks the code in the skills (not copied)
 ```
+
+## Tests
+
+`skills/__tests__/skill-code.test.ts` (part of `pnpm test`) checks the code in
+every Markdown file of the skills against the current packages:
+
+- every ` ```ts ` / ` ```tsx ` block type-checks (tsgo) against
+  `@iodis-ui/react` and `@iodis-ui/charts`, with the snippets as
+  `@/components/ui/*`. A component, part or prop that does not exist fails. A
+  block without `import` is a fragment: the components it uses are imported for
+  it;
+- every style value in the blocks and in inline code (`` `bg="bg.subtle"` ``) is
+  a token of `defaultSystem` or of the theme example in the same file (style
+  props accept any string, so the type check alone does not catch
+  ~~`maxW="container.lg"`~~); custom CSS variables fail;
+- every component named in inline code (`` `Field.HelperText` ``) is exported. A
+  name that is wrong on purpose (an outdated API) is struck through:
+  ``~~`Field.HelpText`~~``.
+
+Use a ` ```bash `, ` ```diff ` or plain block for code that is not IodisUI code.
 
 ## Installation
 

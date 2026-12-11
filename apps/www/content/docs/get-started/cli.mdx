@@ -187,10 +187,12 @@ iodis snippet list
 iodis snippet add dialog --outdir ./components/custom
 ```
 
-The snippets are read from the registry of an IodisUI docs site. Set its address
-in `REGISTRY_URL` (for a local docs site started with `pnpm www start`, use
-`http://localhost:3000`). There is no default address; without it the command
-stops with an error that says how to set it. `typegen` and `eject` work offline.
+The snippets are built into the CLI, so the command works offline and needs no
+configuration. With no names, `snippet add` adds `provider` (with `color-mode`),
+`toaster` and `tooltip`. To read newer snippets from a docs site, set its
+address in `REGISTRY_URL` (for a local docs site started with `pnpm www start`,
+use `http://localhost:3000`); when it does not respond, the built-in snippets
+are used. `typegen` and `eject` work offline too.
 
 ## `iodis eject`
 

@@ -1,14 +1,14 @@
+import * as p from "@clack/prompts"
 import { ProxyAgent } from "undici"
 import { z } from "zod"
 import { requireUrl } from "./config"
 import {
   componentListSchema,
-  compositionFileSchema,
-  compositionIndexSchema,
   searchResultsSchema,
   themeIndexSchema,
 } from "./schema"
 import type { SearchItem } from "./schema"
+import { getSnippetSource } from "./snippets"
 
 let dispatcher: ProxyAgent | undefined
 
@@ -52,24 +52,24 @@ function parseWithSchema<T>(
   return parsed.data
 }
 
+/**
+ * The snippet list: from REGISTRY_URL when it is set and responds, otherwise
+ * the snippets built into the CLI (see `utils/snippets.ts`).
+ */
+function snippets() {
+  return getSnippetSource({
+    log: (message) => p.log.info(message),
+    warn: (message) => p.log.warn(message),
+    fetch: request,
+  })
+}
+
 export async function fetchCompositions() {
-  const registry = requireUrl("REGISTRY_URL")
-  const res = await request(`${registry}/compositions/index.json`)
-  const json = await res.json()
-  return compositionIndexSchema.parse(json)
+  return snippets().list()
 }
 
 export async function fetchComposition(id: string) {
-  const registry = requireUrl("REGISTRY_URL")
-  try {
-    const res = await request(`${registry}/compositions/${id}.json`)
-    const json = await res.json()
-    return compositionFileSchema.parse(json)
-  } catch (error) {
-    throw new Error(
-      `Failed to fetch snippet "${id}". Make sure the id is correct or run @iodis-ui/cli snippet list to see available snippets.`,
-    )
-  }
+  return snippets().get(id)
 }
 
 export async function fetchComponentList() {

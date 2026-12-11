@@ -28,13 +28,16 @@ The IodisUI MCP exposes the following tools to AI agents:
 
 - **`installation`**: Installation steps for the supported frameworks
 - **`search_docs`**: Search the IodisUI documentation
+- **`get_snippet`**: The code of a snippet (`provider`, `color-mode`, `toaster`,
+  `tooltip`, ...), with the snippets it imports and the npm packages to install.
+  The same files as `npx @iodis-ui/cli snippet add`
 
 ## How it works
 
 The server works offline and needs no configuration. The docs data (component
-props, examples, theme tokens and the search index) is built into the server
-when it is built, so the tools answer without a network connection and without a
-running docs site.
+props, examples, snippets, theme tokens and the search index) is built into the
+server when it is built, so the tools answer without a network connection and
+without a running docs site.
 
 A docs site is optional. To read newer data from one, set its address in the
 `IODIS_DOCS_URL` environment variable (see

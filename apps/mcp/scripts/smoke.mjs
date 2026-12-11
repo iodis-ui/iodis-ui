@@ -11,7 +11,7 @@
  * 3. site:        IODIS_DOCS_URL points at a running docs site, through a
  *                 counting proxy that shows the data came from the site
  *
- * Each case: `tools/list` has the 7 tools and every tool returns data, with
+ * Each case: `tools/list` has the 8 tools and every tool returns data, with
  * no stack trace on stderr.
  */
 import { Client } from "@modelcontextprotocol/sdk/client/index.js"
@@ -37,6 +37,7 @@ const TOOLS = [
   "customize_theme",
   "get_component_example",
   "get_component_props",
+  "get_snippet",
   "get_theme",
   "installation",
   "list_components",
@@ -71,6 +72,24 @@ const CALLS = [
     "get_component_example",
     { component: "radio-group" },
     (t) => JSON.parse(t).examples.length > 0,
+  ],
+  // Setup snippets: the provider brings color-mode and its packages
+  [
+    "get_snippet",
+    { name: "provider" },
+    (t) => {
+      const json = JSON.parse(t)
+      return (
+        json.files.some((f) => f.path.endsWith("color-mode.tsx")) &&
+        json.npmDependencies.includes("next-themes") &&
+        json.files.every((f) => !f.content.includes("compositions/ui"))
+      )
+    },
+  ],
+  [
+    "get_snippet",
+    { name: "toaster" },
+    (t) => JSON.parse(t).files[0].content.includes("createToaster"),
   ],
   ["get_theme", {}, (t) => t.includes("semanticTokens")],
   [
@@ -239,6 +258,8 @@ if (args.site) {
     "/api/theme",
     "/api/theme/tokens",
     "/api/search?query=button",
+    "/compositions/index.json",
+    "/compositions/provider.json",
   ]) {
     if (!paths.includes(path))
       result.failures.push(`the site was not asked for ${path}`)

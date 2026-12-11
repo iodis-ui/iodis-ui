@@ -109,7 +109,7 @@ describe("built-in data only (no IODIS_DOCS_URL)", () => {
   test("describe() names the built-in data", () => {
     const { data } = source()
     expect(data.describe()).toMatch(
-      /^Using the data built into the package \(4 components, 1 charts, generated 2026-12-10\)/,
+      /^Using the data built into the package \(4 components, 1 charts, 3 snippets, generated 2026-12-10\)/,
     )
   })
 })

@@ -25,6 +25,23 @@ You are reviewing and improving UI code using IodisUI. Depending on what the
 developer needs, you produce a structured critique, rewritten code, or both.
 Read the code and project context fully before producing any output.
 
+## Rules
+
+1. **Setup comes from snippets.** A Provider, color mode setup or Toaster
+   written by hand is a finding: replace it with the snippets (MCP tool
+   `get_snippet` with `provider`, `color-mode`, `toaster`, or
+   `npx @iodis-ui/cli snippet add`, which works offline). Never write them by
+   hand in a refactor either.
+2. **Check the props before you rely on them.** Before you keep, add or rename a
+   prop or part of a component you have not checked in this task, call the MCP
+   tool `get_component_props` for it. Do not "fix" code from memory of other
+   libraries.
+3. **Theme changes:** read `references/theming.md` of the `iodis-ui-builder`
+   skill before you write theme code (tokens, semantic tokens, recipes).
+4. **Color a part of a component with `colorPalette` or a slot recipe**, never
+   with custom CSS variables (`"--brand-bg": ...` in `css` or `style`). A custom
+   CSS variable in the code under review is a finding.
+
 ---
 
 ## Step 1 — Orient and determine intent
@@ -83,7 +100,10 @@ fix.
   `Dialog.Root`/`Dialog.Content`, etc.)
 - Is `"use client"` placed correctly in Next.js App Router?
 - Are there outdated patterns that IodisUI does not support? (`extendTheme`,
-  `ColorModeScript`, `useColorModeValue`, `sx` prop)
+  `ColorModeScript`, `useColorModeValue` from `@iodis-ui/react`, `sx` prop,
+  ~~`IconButton icon={...}`~~: the icon is the child)
+- Are the Provider, color mode and Toaster the snippets from
+  `@/components/ui/*`, not written by hand?
 
 **Token and style usage**
 
@@ -92,6 +112,8 @@ fix.
 - Are raw hex or palette values used instead of semantic tokens? These won't
   respect dark mode.
 - Are there inline `style={{}}` props that should be Iodis style props?
+- Are there custom CSS variables (`--my-color`)? Use `colorPalette` with the
+  `colorPalette.*` tokens on the part, a slot recipe, or a theme token.
 
 **Component structure**
 
@@ -139,16 +161,29 @@ users
 - Replace a one-off style with a recipe variant
 - Add a missing TypeScript type
 
-For each critical issue and significant improvement, show a minimal fix:
+For each critical issue and significant improvement, show a minimal fix: a title
+with the impact, one sentence, then the code before and after. For example:
 
-```
-**Missing aria-label on close button** (Critical)
-The IconButton for closing the dialog has no accessible label.
+**Missing aria-label on close button** (Critical) — the `IconButton` for closing
+the dialog has no accessible label.
+
+```tsx
+import { IconButton } from "@iodis-ui/react"
+import { LuX } from "react-icons/lu"
 
 // Before
-<IconButton icon={<CloseIcon />} onClick={onClose} />
+export const Before = ({ onClose }: { onClose: () => void }) => (
+  <IconButton onClick={onClose}>
+    <LuX />
+  </IconButton>
+)
+
 // After
-<IconButton aria-label="Close dialog" icon={<CloseIcon />} onClick={onClose} />
+export const After = ({ onClose }: { onClose: () => void }) => (
+  <IconButton aria-label="Close dialog" onClick={onClose}>
+    <LuX />
+  </IconButton>
+)
 ```
 
 Skip sections with nothing to report. Calibrate length to the code — a 20-line
@@ -211,10 +246,16 @@ Replace Tailwind responsive prefixes with Iodis's breakpoint object syntax:
 styles that can't be expressed as props (animations, complex selectors):
 
 ```tsx
-// Before
-<div className={styles.card}>...</div>
-// After — converted to props; className kept only for unconvertible styles
-<Box p={4} rounded="lg" shadow="sm" className={styles.fadeIn}>...</Box>
+// Before: <div className={styles.card}>...</div>
+// After: converted to props; className kept only for unconvertible styles
+import { Box } from "@iodis-ui/react"
+import styles from "./card.module.css"
+
+export const Card = ({ children }: { children: React.ReactNode }) => (
+  <Box p={4} rounded="lg" shadow="sm" className={styles.fadeIn}>
+    {children}
+  </Box>
+)
 ```
 
 Once all class names are eliminated, remove the import entirely.
@@ -223,10 +264,13 @@ Once all class names are eliminated, remove the import entirely.
 style props, then remove the import and uninstall if no longer used elsewhere:
 
 ```tsx
-// Before
-const Card = styled.div`padding: 1rem; &:hover { background: #f3f4f6; }`
+// Before: const Card = styled.div`padding: 1rem; &:hover { background: #f3f4f6; }`
 // After
-<Box p={4} _hover={{ bg: "bg.muted" }} />
+import { Box, type BoxProps } from "@iodis-ui/react"
+
+export const Card = (props: BoxProps) => (
+  <Box p={4} _hover={{ bg: "bg.muted" }} {...props} />
+)
 ```
 
 **From existing IodisUI (cleanup)**
@@ -235,6 +279,10 @@ const Card = styled.div`padding: 1rem; &:hover { background: #f3f4f6; }`
   `Stack gap={N}`
 - Replace `sx` with `css` (outdated name); update nested `&:hover` selectors
   inside it
+- Replace ~~`IconButton icon={<X />}`~~ with the icon as the child, and
+  ~~`Field.HelpText`~~ (or ~~`FormHelperText`~~) with `Field.HelperText`
+- Replace a hand-written Provider, `ColorModeProvider` or Toaster with the
+  snippets (`get_snippet` / `snippet add`)
 - Replace `bg="gray.50"` → `bg="bg.subtle"` and other semantic token equivalents
 - Update outdated prop names: `isDisabled→disabled`, `colorScheme→colorPalette`,
   `spacing→gap`
@@ -256,12 +304,25 @@ const Card = styled.div`padding: 1rem; &:hover { background: #f3f4f6; }`
 ### `asChild` for Next.js Link and Image
 
 ```tsx
-import NextLink from "next/link"
-<IodisLink asChild><NextLink href="/about">About</NextLink></IodisLink>
-
+import { Image, Link } from "@iodis-ui/react"
 import NextImage from "next/image"
-<IodisImage asChild><NextImage src="/hero.png" alt="Hero" width={800} height={400} /></IodisImage>
+import NextLink from "next/link"
+
+export const AboutLink = () => (
+  <Link asChild>
+    <NextLink href="/about">About</NextLink>
+  </Link>
+)
+
+export const Hero = () => (
+  <Image asChild>
+    <NextImage src="/hero.png" alt="Hero" width={800} height={400} />
+  </Image>
+)
 ```
+
+`Link` and `Image` are the IodisUI components; the Next.js ones are imported as
+`NextLink` and `NextImage`.
 
 ### Refactor output format
 

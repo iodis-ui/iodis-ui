@@ -71,8 +71,15 @@ npx @iodis-ui/cli snippet add provider toaster
 npx @iodis-ui/cli snippet list
 ```
 
-Snippet JSON is loaded from the registry URL below (override for local docs or
-mirrors).
+The snippets are built into the CLI (`data/snippets`, the registry of the docs
+site at build time), so `snippet add` and `snippet list` work offline and need
+no configuration. With no names, `snippet add` adds the recommended set:
+`provider` (with `color-mode`), `toaster` and `tooltip`, and installs the
+packages they need.
+
+`REGISTRY_URL` is optional: set it to read newer snippets from a docs site. When
+that site does not respond (or has no such snippet), the command prints one
+warning and uses the built-in snippets.
 
 ---
 
@@ -127,16 +134,17 @@ npx @iodis-ui/cli docs theming
 
 The CLI loads `.env` from the current working directory when present.
 
-| Variable         | Purpose                                                                               |
-| ---------------- | ------------------------------------------------------------------------------------- |
-| `IODIS_DOCS_URL` | Base URL of the docs site for `/api/types`, `/api/theme`, `/api/search` and examples. |
-| `REGISTRY_URL`   | Base URL of the snippet registry (`/compositions/*.json`, served by the docs site).   |
-| `HTTPS_PROXY`    | Proxy for outbound HTTP(S) requests.                                                  |
+| Variable         | Purpose                                                                                 |
+| ---------------- | --------------------------------------------------------------------------------------- |
+| `IODIS_DOCS_URL` | Base URL of the docs site for `/api/types`, `/api/theme`, `/api/search` and examples.   |
+| `REGISTRY_URL`   | Optional. Snippet registry with newer snippets (`/compositions/*.json` of a docs site). |
+| `HTTPS_PROXY`    | Proxy for outbound HTTP(S) requests.                                                    |
 
-There are no default addresses. `snippet` needs `REGISTRY_URL`; `component`,
-`theme` and `docs` need `IODIS_DOCS_URL`. When a required address is missing,
-the command stops with an error that says how to set it. `typegen` and `eject`
-work offline and need neither.
+`typegen`, `eject` and `snippet` work offline. `snippet` uses the built-in
+snippets unless `REGISTRY_URL` is set (an invalid value is ignored with a
+warning). `component`, `theme` and `docs` need `IODIS_DOCS_URL`; there is no
+default address, and without it the command stops with an error that says how to
+set it.
 
 To use a local docs site, run `pnpm www build` and `pnpm www start` in the
 IodisUI repository and set both variables to `http://localhost:3000`, for

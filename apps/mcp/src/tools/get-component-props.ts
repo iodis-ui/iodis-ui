@@ -5,7 +5,7 @@ import { type Tool } from "../lib/types.js"
 export const getComponentPropsTool: Tool<{ componentList: string[] }> = {
   name: "get_component_props",
   description:
-    "Get detailed properties of a specific IodisUI component. This tool retrieves the properties, attributes, design related props for a component, like size, variant, etc. and configuration options available for a given IodisUI component.",
+    "Get detailed properties of a specific IodisUI component. This tool retrieves the properties, attributes, design related props for a component, like size, variant, etc. and configuration options available for a given IodisUI component. Call it before you use a component for the first time: the props, parts (Field.HelperText) and variants differ from other UI libraries.",
   async ctx(data) {
     try {
       return { componentList: await data.regularComponentNames() }

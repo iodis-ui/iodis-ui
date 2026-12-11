@@ -11,6 +11,7 @@
  * | theme/index.json     | public/r/theme (`pnpm www generate:theme`)       |
  * | theme/tokens.json    | public/r/theme (`pnpm www generate:theme`)       |
  * | search.json          | .velite/docs.json (velite, run by `www build`)   |
+ * | snippets/*.json      | public/compositions (`pnpm www generate:composition`, run by `www build`) |
  *
  * Run by `pnpm mcp build` (prebuild) or on its own with `pnpm mcp embed-data`.
  */
@@ -62,6 +63,7 @@ export interface EmbedDataResult {
   types: number
   examples: number
   searchItems: number
+  snippets: number
   bytes: number
 }
 
@@ -69,7 +71,7 @@ const HOW_TO_GENERATE = [
   "Generate the docs data first, in the root of the IodisUI repository:",
   "",
   "  pnpm www generate:types   # public/r/types",
-  "  pnpm www build            # public/r/examples, public/r/theme and .velite",
+  "  pnpm www build            # public/r/examples, public/r/theme, public/compositions and .velite",
   "",
   "then run `pnpm mcp build` again.",
 ].join("\n")
@@ -110,6 +112,47 @@ function isComponentList(
   )
 }
 
+/** Snippets import each other from here in the repository. */
+const SNIPPET_SOURCE_DIR = "compositions/ui"
+
+interface SnippetIndexEntry {
+  id: string
+  file: string
+  fileDependencies: string[]
+  npmDependencies: string[]
+}
+
+const isStringList = (value: unknown): value is string[] =>
+  Array.isArray(value) && value.every((item) => typeof item === "string")
+
+function isSnippetIndex(value: unknown): value is SnippetIndexEntry[] {
+  return (
+    Array.isArray(value) &&
+    value.every((entry: Record<string, unknown> | null) => {
+      return (
+        !!entry &&
+        typeof entry.id === "string" &&
+        typeof entry.file === "string" &&
+        isStringList(entry.fileDependencies) &&
+        isStringList(entry.npmDependencies)
+      )
+    })
+  )
+}
+
+function isSnippetFile(
+  value: unknown,
+): value is { id: string; file: { name: string; content: string } } {
+  const v = value as Record<string, unknown> | null
+  const file = v?.file as Record<string, unknown> | undefined
+  return (
+    !!v &&
+    typeof v.id === "string" &&
+    typeof file?.name === "string" &&
+    typeof file?.content === "string"
+  )
+}
+
 function isDocPage(value: unknown): value is DocPage {
   const v = value as Record<string, unknown> | null
   return (
@@ -132,6 +175,7 @@ export async function embedData(
     examples: join(wwwDir, "public", "r", "examples"),
     theme: join(wwwDir, "public", "r", "theme"),
     docs: join(wwwDir, ".velite", "docs.json"),
+    snippets: join(wwwDir, "public", "compositions"),
   }
 
   const required = [
@@ -140,6 +184,7 @@ export async function embedData(
     join(src.theme, "index.json"),
     join(src.theme, "tokens.json"),
     src.docs,
+    join(src.snippets, "index.json"),
   ]
   const missing = required.filter((path) => !existsSync(path))
   if (missing.length > 0) {
@@ -202,12 +247,61 @@ export async function embedData(
     items: searchItems,
   })
 
+  const snippetIndex = await readJson(join(src.snippets, "index.json"), root)
+  if (!isSnippetIndex(snippetIndex) || snippetIndex.length === 0) {
+    throw new EmbedDataError(
+      "apps/www/public/compositions/index.json is not a list of snippets with id, file, fileDependencies and npmDependencies.",
+    )
+  }
+  files.set("snippets/index.json", snippetIndex)
+  const brokenSnippets: string[] = []
+  for (const entry of snippetIndex) {
+    const path = join(src.snippets, `${entry.id}.json`)
+    if (!existsSync(path)) {
+      brokenSnippets.push(`${entry.id}: no ${rel(root, path)}`)
+      continue
+    }
+    const snippet = await readJson(path, root)
+    if (!isSnippetFile(snippet) || snippet.id !== entry.id) {
+      brokenSnippets.push(`${entry.id}: no id and file content`)
+      continue
+    }
+    // Imports between snippets must be relative (./tooltip): the
+    // repository path does not exist in a project
+    if (snippet.file.content.includes(SNIPPET_SOURCE_DIR)) {
+      brokenSnippets.push(
+        `${entry.id}: the code imports from "${SNIPPET_SOURCE_DIR}"`,
+      )
+    }
+    for (const dep of entry.fileDependencies) {
+      // `compositions/ui/close-button` or a relative `./link-button`
+      const depId = dep
+        .replace(`${SNIPPET_SOURCE_DIR}/`, "")
+        .replace(/^\.\//, "")
+      if (!snippetIndex.some((other) => other.id === depId)) {
+        brokenSnippets.push(`${entry.id}: unknown file dependency "${dep}"`)
+      }
+    }
+    files.set(`snippets/${entry.id}.json`, snippet)
+  }
+  if (brokenSnippets.length > 0) {
+    throw new EmbedDataError(
+      [
+        "The generated snippets in apps/www/public/compositions are not usable:",
+        ...brokenSnippets.map((line) => `  - ${line}`),
+        "",
+        "Regenerate them with `pnpm www generate:composition`.",
+      ].join("\n"),
+    )
+  }
+
   const counts = {
     components: index.components.length,
     charts: index.charts.length,
     types: typeFiles.filter((name) => name !== "index.json").length,
     examples: exampleFiles.length,
     searchItems: searchItems.length,
+    snippets: snippetIndex.length,
   }
   files.set("manifest.json", {
     formatVersion: DATA_FORMAT_VERSION,
@@ -272,7 +366,7 @@ export async function embedData(
     `Embedded docs data in ${rel(root, outDir)}: ` +
       `${counts.components} components, ${counts.charts} charts, ` +
       `${counts.types} props files, ${counts.examples} example files, ` +
-      `${counts.searchItems} search entries, ${(bytes / 1024 / 1024).toFixed(1)} MB`,
+      `${counts.searchItems} search entries, ${counts.snippets} snippets, ${(bytes / 1024 / 1024).toFixed(1)} MB`,
   )
 
   return { ...counts, bytes }

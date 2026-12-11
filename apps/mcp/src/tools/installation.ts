@@ -21,8 +21,10 @@ const baseSteps: InstallationStep[] = [
     command: "npm i @iodis-ui/react @emotion/react",
   },
   {
-    title: "Add snippets (optional)",
-    command: "npx @iodis-ui/cli snippet add",
+    title: "Add the setup snippets",
+    description:
+      "The Provider, the color mode and the Toaster always come from snippets, never written by hand. The CLI writes provider, color-mode, toaster and tooltip to components/ui and installs their packages. It works offline from the snippets built into the CLI; REGISTRY_URL is optional. Without a shell, call the get_snippet tool for each of them and write the files it returns.",
+    command: "npx @iodis-ui/cli snippet add provider toaster tooltip",
   },
 ]
 

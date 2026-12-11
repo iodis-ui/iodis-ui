@@ -51,6 +51,30 @@ export interface DataManifest {
   types: number
   examples: number
   searchItems: number
+  /** Missing in data built before the snippets were embedded. */
+  snippets?: number
+}
+
+/** An entry of the snippet registry (`/compositions/index.json`). */
+export interface SnippetIndexEntry {
+  type: string
+  id: string
+  /** File name, e.g. `provider.tsx`. */
+  file: string
+  component: string
+  npmDependencies: string[]
+  /** Other snippets, as `compositions/ui/<id>`. */
+  fileDependencies: string[]
+}
+
+/** A snippet with its code (`/compositions/<id>.json`). */
+export interface SnippetFile {
+  type: string
+  id: string
+  file: { name: string; content: string }
+  component: string
+  npmDependencies: string[]
+  fileDependencies: string[]
 }
 
 /** A failure with a message meant for the user of a tool. */
@@ -149,7 +173,7 @@ export class DataSource {
   describe(): string {
     const manifest = this.manifest()
     const builtIn = manifest
-      ? `the data built into the package (${manifest.components} components, ${manifest.charts} charts, generated ${manifest.generatedAt.slice(0, 10)})`
+      ? `the data built into the package (${manifest.components} components, ${manifest.charts} charts${manifest.snippets ? `, ${manifest.snippets} snippets` : ""}, generated ${manifest.generatedAt.slice(0, 10)})`
       : undefined
 
     if (this.docsUrl) {
@@ -211,6 +235,24 @@ export class DataSource {
     )
   }
 
+  /** The snippet registry: provider, color-mode, toaster, tooltip, ... */
+  async snippetList(): Promise<SnippetIndexEntry[]> {
+    return this.get<SnippetIndexEntry[]>(
+      "/compositions/index.json",
+      "snippets/index.json",
+      "the snippet list",
+    )
+  }
+
+  async snippet(id: string): Promise<SnippetFile> {
+    const name = this.checkName(id, "snippet")
+    return this.get<SnippetFile>(
+      `/compositions/${name}.json`,
+      `snippets/${name}.json`,
+      `the snippet "${name}"`,
+    )
+  }
+
   async search(query: string): Promise<SearchItem[]> {
     const path = `/api/search?query=${encodeURIComponent(query)}`
     const remote = await this.remote<SearchItem[]>(path)
@@ -236,11 +278,11 @@ export class DataSource {
       }))
   }
 
-  private checkName(component: string): string {
-    if (!COMPONENT_NAME.test(component)) {
-      throw new DataError(`"${component}" is not a valid component name.`)
+  private checkName(name: string, what = "component"): string {
+    if (!COMPONENT_NAME.test(name)) {
+      throw new DataError(`"${name}" is not a valid ${what} name.`)
     }
-    return component
+    return name
   }
 
   private async get<T>(

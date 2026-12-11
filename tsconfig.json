@@ -1,6 +1,12 @@
 {
   "extends": ["./tsconfig.build.json"],
-  "include": ["vitest.setup.ts", "packages", "apps/compositions", "**/*.mjs"],
+  "include": [
+    "vitest.setup.ts",
+    "packages",
+    "apps/compositions",
+    "skills/__tests__",
+    "**/*.mjs"
+  ],
   "compilerOptions": {
     "paths": {
       "compositions/*": ["./apps/compositions/src/*"]

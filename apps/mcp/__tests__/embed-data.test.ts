@@ -11,7 +11,7 @@ import { afterEach, beforeEach, describe, expect, test } from "vitest"
 import { searchFuseOptions } from "../../www/lib/search-data.ts"
 import { EmbedDataError, OLD_BRAND, embedData } from "../scripts/embed-data.ts"
 import { DataSource } from "../src/lib/data.ts"
-import { noFetch, tempDir, writeJson } from "./fixtures.ts"
+import { noFetch, tempDir, writeJson, writeSnippets } from "./fixtures.ts"
 
 let root: string
 let wwwDir: string
@@ -32,6 +32,7 @@ function writeWww() {
   writeJson(wwwDir, "public/r/theme/index.json", [{ key: "colors" }])
   writeJson(wwwDir, "public/r/theme/tokens.json", ["colors"])
   writeJson(wwwDir, "public/r/theme/layer-styles.json", ["not embedded"])
+  writeSnippets(wwwDir, "public/compositions")
   writeJson(wwwDir, ".velite/docs.json", [
     {
       title: "Button",
@@ -84,7 +85,14 @@ test("embeds types, examples, theme and the search index", async () => {
     types: 2,
     examples: 1,
     searchItems: 3,
+    snippets: 3,
   })
+  expect(readdirSync(join(outDir, "snippets")).sort()).toEqual([
+    "color-mode.json",
+    "index.json",
+    "provider.json",
+    "toaster.json",
+  ])
   expect(readdirSync(join(outDir, "types")).sort()).toEqual([
     "button.json",
     "index.json",
@@ -127,6 +135,12 @@ test("embeds types, examples, theme and the search index", async () => {
   expect((await data.search("install"))[0].slug).toBe(
     "/docs/get-started/installation",
   )
+  expect((await data.snippetList()).map((entry) => entry.id)).toEqual([
+    "provider",
+    "color-mode",
+    "toaster",
+  ])
+  expect((await data.snippet("provider")).file.name).toBe("provider.tsx")
 })
 
 describe("fails with a clear message and keeps the previous data", () => {
@@ -185,6 +199,40 @@ describe("fails with a clear message and keeps the previous data", () => {
     await embedData({ wwwDir, outDir })
     expect(read("examples/button.json").examples[0].content).toBe(
       "const lines = text.split(/\\r?\\n/)",
+    )
+  })
+
+  test("when a snippet imports from the repository path", async () => {
+    writeJson(wwwDir, "public/compositions/toaster.json", {
+      type: "composition",
+      id: "toaster",
+      file: {
+        name: "toaster.tsx",
+        content: 'import { Tooltip } from "compositions/ui/tooltip"\n',
+      },
+      component: "Toaster",
+      npmDependencies: [],
+      fileDependencies: [],
+    })
+
+    const error = await embedData({ wwwDir, outDir }).catch((e) => e)
+    expect(error).toBeInstanceOf(EmbedDataError)
+    expect(error.message).toContain(
+      'toaster: the code imports from "compositions/ui"',
+    )
+    expect(error.message).toContain("pnpm www generate:composition")
+    expect(read("snippets/toaster.json").file.content).toBe(
+      "export const toaster = {}\n",
+    )
+  })
+
+  test("when a snippet of the index has no file", async () => {
+    rmSync(join(wwwDir, "public/compositions/color-mode.json"))
+
+    const error = await embedData({ wwwDir, outDir }).catch((e) => e)
+    expect(error).toBeInstanceOf(EmbedDataError)
+    expect(error.message).toContain(
+      "color-mode: no apps/www/public/compositions/color-mode.json",
     )
   })
 
