@@ -10,23 +10,24 @@ name them explicitly.
 
 ## Installation
 
-The skills live in the `skills/` folder of the IodisUI repository. They are
-plain Markdown files and need no network access. Copy the ones you need into the
-`.claude/skills/` folder of your project:
+The skills come with `@iodis-ui/cli`, at the same version as the other
+`@iodis-ui` packages. In the root of your project (with the registry set up, see
+[Installation](/docs/get-started/installation)):
 
 ```bash
-# Install all skills
-cp -r <path>/skills/iodis-ui-builder <path>/skills/iodis-ui-refactor .claude/skills/
-
-# Install a specific skill
-cp -r <path>/skills/iodis-ui-builder .claude/skills/
+npx @iodis-ui/cli@<version> ai add
 ```
 
-Replace `<path>` with the path to the IodisUI repository. On Windows
-(PowerShell), use `Copy-Item -Recurse` instead of `cp -r`.
+Use the version of `@iodis-ui/react` in your project. The command writes:
 
-Claude Code automatically discovers the installed skills in your project. No
-configuration or registration is needed.
+- `.claude/skills/iodis-ui-builder` and `.claude/skills/iodis-ui-refactor`
+- `.mcp.json` with the [MCP server](/docs/get-started/ai/mcp-server) at the same
+  version
+
+Commit both, so everyone working on the project has the same skills. Claude Code
+discovers the skills automatically. To update, run the command again with the
+new version: skills that were not edited by hand are replaced; `--force`
+replaces edited ones too. `--no-mcp` writes only the skills.
 
 ---
 

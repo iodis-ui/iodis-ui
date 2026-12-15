@@ -32,6 +32,23 @@ To manually set up IodisUI in your project, follow the steps below.
 
 :::steps
 
+### Set up the registry
+
+The `@iodis-ui` packages are published to GitHub Packages (organization
+`iodis-ui`), not to npmjs.org. Once per machine, sign in with a personal access
+token (classic) that has the `read:packages` scope:
+
+```bash
+npm login --scope=@iodis-ui --auth-type=legacy --registry=https://npm.pkg.github.com
+```
+
+The token is stored in your user `.npmrc`, never in the project. In the project,
+add an `.npmrc` with one line and commit it:
+
+```bash
+@iodis-ui:registry=https://npm.pkg.github.com
+```
+
 ### Install `@iodis-ui/react`
 
 ```bash

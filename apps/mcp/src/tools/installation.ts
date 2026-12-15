@@ -17,6 +17,11 @@ type FrameworkSteps = {
 
 const baseSteps: InstallationStep[] = [
   {
+    title: "Registry of the @iodis-ui packages",
+    description:
+      "The @iodis-ui packages are on GitHub Packages, not on npmjs.org. The project's .npmrc needs the line `@iodis-ui:registry=https://npm.pkg.github.com` (if it already has an `@iodis-ui:registry` line, keep that line as it is), and the user's own .npmrc a token with read:packages, written once by `npm login --scope=@iodis-ui --auth-type=legacy --registry=https://npm.pkg.github.com`. A 404 for an @iodis-ui package means the registry line is missing; a 401 or 403 means the token is missing or has expired.",
+  },
+  {
     title: "Install packages",
     command: "npm i @iodis-ui/react @emotion/react",
   },

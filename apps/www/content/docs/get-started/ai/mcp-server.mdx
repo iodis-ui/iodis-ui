@@ -47,42 +47,35 @@ A docs site is optional. To read newer data from one, set its address in the
 does not respond, the server prints one line on stderr and uses the built-in
 data. It never stops at startup because of the configuration or the network.
 
-The server is not published to npm. It runs from this repository, over the
+The server is the package `@iodis-ui/react-mcp` on GitHub Packages, at the same
+version as the other `@iodis-ui` packages. It runs with `npx` over the
 [stdio transport](https://modelcontextprotocol.io/specification/2025-06-18/basic/transports#stdio).
+Use the version of `@iodis-ui/react` in your project in place of `<version>`.
 
 ## Setup
 
-:::steps
-
-### Build the server
-
-From the repository root:
-
-```bash
-pnpm install
-pnpm mcp build
-```
-
-The build embeds the docs data in `apps/mcp/data`. The entry point is
-`apps/mcp/dist/stdio.js`. In the configurations below, replace `<path>` with the
-absolute path to the repository.
-
-### Register the server
-
-Add the server to your AI assistant, as shown in the next sections.
-
-:::
+The project needs the registry line in its `.npmrc` and you need a token in your
+user `.npmrc` (see [Installation](/docs/get-started/installation)), as for the
+other packages.
 
 ### Claude Code
 
-Run the following command in your terminal:
+In the root of your project:
 
 ```bash
-claude mcp add iodis-ui -- node <path>/apps/mcp/dist/stdio.js
+npx @iodis-ui/cli@<version> ai add
 ```
 
-The MCP server is now ready to use. Start a Claude Code session by running
-`claude`.
+This writes `.mcp.json` with the server at that version, and the
+[skills](/docs/get-started/ai/skills). Commit it. On Windows the command is
+`cmd /c npx …`, because `npx` is a `.cmd` file there; `--platform posix` or
+`--platform windows` chooses it explicitly. To add only the server:
+
+```bash
+claude mcp add --scope project iodis-ui -- npx -y @iodis-ui/react-mcp@<version>
+```
+
+Start a Claude Code session with `claude`; `/mcp` shows the server.
 
 ### Visual Studio Code
 
@@ -99,8 +92,8 @@ block:
 {
   "servers": {
     "iodis-ui": {
-      "command": "node",
-      "args": ["<path>/apps/mcp/dist/stdio.js"]
+      "command": "npx",
+      "args": ["-y", "@iodis-ui/react-mcp@<version>"]
     }
   }
 }
@@ -117,8 +110,8 @@ configuration:
 {
   "mcpServers": {
     "iodis-ui": {
-      "command": "node",
-      "args": ["<path>/apps/mcp/dist/stdio.js"]
+      "command": "npx",
+      "args": ["-y", "@iodis-ui/react-mcp@<version>"]
     }
   }
 }
@@ -139,8 +132,8 @@ configuration:
 {
   "mcpServers": {
     "iodis-ui": {
-      "command": "node",
-      "args": ["<path>/apps/mcp/dist/stdio.js"]
+      "command": "npx",
+      "args": ["-y", "@iodis-ui/react-mcp@<version>"]
     }
   }
 }
@@ -160,8 +153,8 @@ configuration:
   "context_servers": {
     "iodis-ui": {
       "source": "custom",
-      "command": "node",
-      "args": ["<path>/apps/mcp/dist/stdio.js"]
+      "command": "npx",
+      "args": ["-y", "@iodis-ui/react-mcp@<version>"]
     }
   }
 }
@@ -175,12 +168,25 @@ Add the server to the client's configuration file:
 {
   "mcpServers": {
     "iodis-ui": {
-      "command": "node",
-      "args": ["<path>/apps/mcp/dist/stdio.js"]
+      "command": "npx",
+      "args": ["-y", "@iodis-ui/react-mcp@<version>"]
     }
   }
 }
 ```
+
+## From the repository
+
+While working on IodisUI itself, run the server from the repository instead:
+
+```bash
+pnpm install
+pnpm mcp build
+claude mcp add iodis-ui -- node <path>/apps/mcp/dist/stdio.js
+```
+
+The build embeds the docs data in `apps/mcp/data`; `<path>` is the absolute path
+to the repository.
 
 ## Newer data from a docs site
 

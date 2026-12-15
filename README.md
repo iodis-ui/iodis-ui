@@ -8,7 +8,10 @@ IodisUI is a React component system for building accessible, high-quality web
 applications and design systems. It works with Next.js (including React Server
 Components), Vite, Remix and React Router.
 
-The packages are not published to npm yet. Everything runs from this repository.
+The packages are published to GitHub Packages (organization `iodis-ui`,
+private), all with the same version (see `CHANGELOG.md`). To use IodisUI in a
+project, with its AI layer: [docs/GETTING-STARTED.md](docs/GETTING-STARTED.md).
+To publish a release: [docs/RELEASING.md](docs/RELEASING.md).
 
 ## Packages
 
@@ -16,12 +19,12 @@ The packages are not published to npm yet. Everything runs from this repository.
 | ------------------------ | ----------------------- | ------------------------------------------- |
 | `@iodis-ui/react`        | `packages/react`        | Components, styled system and default theme |
 | `@iodis-ui/charts`       | `packages/charts`       | Chart components (built on Recharts)        |
-| `@iodis-ui/cli`          | `packages/cli`          | `iodis` CLI: typegen, snippets, eject       |
-| `@iodis-ui/panda-preset` | `packages/panda-preset` | Panda CSS preset generated from the theme   |
+| `@iodis-ui/cli`          | `packages/cli`          | `iodis` CLI: snippets, AI setup, typegen    |
+| `@iodis-ui/panda-preset` | `packages/panda-preset` | Panda CSS preset (private, not published)   |
 | `@iodis-ui/react-mcp`    | `apps/mcp`              | MCP server for AI assistants                |
 | docs site                | `apps/www`              | Documentation, llms.txt and the API for MCP |
 
-## Getting started
+## Working on IodisUI
 
 Requirements: Node 22 or newer and pnpm (the version is set in `packageManager`
 in `package.json`).

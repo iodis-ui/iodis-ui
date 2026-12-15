@@ -70,6 +70,20 @@ The server never stops at startup because of the configuration or the network:
 
 At startup the server prints on stderr where its data comes from.
 
+## Using the published server
+
+The server is published to GitHub Packages as `@iodis-ui/react-mcp`, with the
+same version as the other `@iodis-ui` packages. In a project (registry set up as
+in `docs/GETTING-STARTED.md`), `npx @iodis-ui/cli@<version> ai add` adds it to
+`.mcp.json`, or by hand:
+
+```bash
+claude mcp add --scope project iodis-ui -- npx -y @iodis-ui/react-mcp@<version>
+```
+
+On Windows: `... -- cmd /c npx -y @iodis-ui/react-mcp@<version>`. The server
+reports the version of its package (`src/lib/version.ts`).
+
 ## Running locally
 
 1. Build the server (this embeds the docs data, see below):

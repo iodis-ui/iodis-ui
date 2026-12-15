@@ -99,7 +99,9 @@ All commands run from the repository root.
    No environment variable is needed. `IODIS_DOCS_URL` is optional (see below).
    At startup the server prints on stderr where its data comes from.
 
-6. Copy the skills into your project:
+6. Copy the skills into your project (with the published packages,
+   `npx @iodis-ui/cli@<version> ai add` writes them, see
+   `docs/GETTING-STARTED.md`):
 
    ```bash
    mkdir -p .claude/skills
@@ -212,15 +214,18 @@ answer for an item. An invalid address is ignored with a warning.
 | `README.md`, `apps/www/README.md`, `CLAUDE.md`, this file         | Local instructions                                                                                                                                     |
 | `.storybook/storybook-theme.ts`                                   | Add `brandUrl`                                                                                                                                         |
 
-Once the packages are on npm:
+The packages are published to GitHub Packages (private, see
+`docs/RELEASING.md`); a project installs them as described in
+`docs/GETTING-STARTED.md`:
 
-- `apps/www/lib/stackblitz.ts`: the "Open in StackBlitz" button installs
-  `@iodis-ui/react` and `@iodis-ui/cli` from npm. Until they are published, the
-  button opens a project that cannot install.
-- `apps/www/content/docs/get-started/ai/mcp-server.mdx` and
-  `apps/mcp/README.md`: `node <path>/apps/mcp/dist/stdio.js` can become
-  `npx -y @iodis-ui/react-mcp`. The package carries the built-in data (`files`
-  has `data`), so this works offline too.
+- `apps/www/lib/stackblitz.ts`: the "Open in StackBlitz" button is hidden
+  (`STACKBLITZ_ENABLED` in `apps/www/lib/constants.ts`), because StackBlitz
+  cannot install private packages. Turn it on when the packages can be installed
+  without a token.
+- `apps/www/content/docs/get-started/ai/mcp-server.mdx` and `apps/mcp/README.md`
+  start the published server with `npx -y @iodis-ui/react-mcp@<version>`; the
+  package carries the built-in data (`files` has `data`), so it works offline
+  too.
 
 ## Replacing the logo
 
