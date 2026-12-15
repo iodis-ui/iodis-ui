@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Code, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Text } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "text-with-line-clamp",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { Flex, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Text } from \"@iodis-ui/react\""
+      "importPath": "import { Flex, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "text-with-sizes",
@@ -36,7 +36,7 @@
       "importPaths": [
         "import { Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Text } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "text-with-truncate",
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { Flex, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Text } from \"@iodis-ui/react\""
+      "importPath": "import { Flex, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "text-with-weights",
@@ -54,7 +54,7 @@
       "importPaths": [
         "import { Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Text } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

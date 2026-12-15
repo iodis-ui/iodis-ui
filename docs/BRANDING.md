@@ -110,9 +110,9 @@ All commands run from the repository root.
 
    > Build a login form with IodisUI: email, password and a submit button.
 
-   Expected: the assistant calls `get_component_props` and
-   `get_component_example`, adds the Provider and the Toaster as snippets
-   (`get_snippet` or `npx @iodis-ui/cli snippet add`), imports only from
+   Expected: the assistant calls `get_component_example` (and
+   `get_component_props` for what the example does not show), adds the Provider
+   with `npx @iodis-ui/cli snippet add provider`, imports only from
    `@iodis-ui/react` and wraps the app in the `Provider` snippet.
 
 The MCP server has 8 tools: `list_components`, `get_component_props`,
@@ -147,10 +147,17 @@ docs pages:
 
 ```bash
 pnpm www generate:types   # when props changed
-pnpm www build            # examples, theme, snippets and the docs index
+pnpm www build            # examples, skills, theme, snippets and the docs index
 pnpm mcp build            # embeds the data and builds the server
 pnpm build                # also embeds the snippets in the CLI
 ```
+
+The examples in the skills (`skills/iodis-ui-builder/references/charts.md`) are
+generated from the same examples as `get_component_example`:
+`pnpm skills:generate` (part of `pnpm www build`) writes them, and
+`skills/__tests__/skill-examples.test.ts` fails when a skill differs from the
+examples or the snippets. Change an example in `apps/compositions/src/examples`,
+never in a skill.
 
 Every component of the index must have props and examples:
 `apps/mcp/__tests__/data-coverage.test.ts` fails otherwise. A component whose

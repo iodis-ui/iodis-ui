@@ -9,7 +9,7 @@
       "importPaths": [
         "import { AbsoluteCenter, Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { AbsoluteCenter } from \"@iodis-ui/react\""
+      "importPath": "import { AbsoluteCenter, Box } from \"@iodis-ui/react\""
     },
     {
       "name": "absolute-center-with-axis",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { AbsoluteCenter, Box, For, Text, VStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { AbsoluteCenter } from \"@iodis-ui/react\""
+      "importPath": "import { AbsoluteCenter, Box, For, Text, VStack } from \"@iodis-ui/react\""
     },
     {
       "name": "absolute-center-with-content",
@@ -28,7 +28,7 @@
         "import { AbsoluteCenter, Box } from \"@iodis-ui/react\"",
         "import { LuHeart } from \"react-icons/lu\""
       ],
-      "importPath": "import { AbsoluteCenter } from \"@iodis-ui/react\"",
+      "importPath": "import { AbsoluteCenter, Box } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -40,7 +40,7 @@
       "importPaths": [
         "import { AbsoluteCenter, Box, HStack, Spinner, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { AbsoluteCenter } from \"@iodis-ui/react\""
+      "importPath": "import { AbsoluteCenter, Box, HStack, Spinner, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "absolute-center-with-rtl",
@@ -48,8 +48,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  AbsoluteCenter,\n  Box,\n  For,\n  HStack,\n  Span,\n  Text,\n  VStack,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { AbsoluteCenter } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

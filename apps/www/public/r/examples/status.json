@@ -10,7 +10,7 @@
       "importPaths": [
         "import { HStack, Status } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Status } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Status } from \"@iodis-ui/react\""
     },
     {
       "name": "status-closed-component",
@@ -21,7 +21,7 @@
         "import { Status as IodisStatus } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Status } from \"@iodis-ui/react\""
+      "importPath": "import { Status as IodisStatus } from \"@iodis-ui/react\""
     },
     {
       "name": "status-with-label",
@@ -30,7 +30,7 @@
       "importPaths": [
         "import { HStack, Status } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Status } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Status } from \"@iodis-ui/react\""
     },
     {
       "name": "status-with-sizes",
@@ -39,7 +39,7 @@
       "importPaths": [
         "import { For, HStack, Stack, Status } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Status } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, Stack, Status } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -11,7 +11,7 @@
         "import { VStack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stack } from \"@iodis-ui/react\""
+      "importPath": "import { VStack } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -17,7 +17,8 @@ The IodisUI MCP exposes the following tools to AI agents:
 - **`list_components`**: Get a complete list of all available components
 - **`get_component_props`**: Detailed props, types, and configuration options
   for any component
-- **`get_component_example`**: Retrieve code examples and usage patterns
+- **`get_component_example`**: Retrieve code examples and usage patterns, with
+  the props of every part of the component
 
 ### Design System Tools
 
@@ -28,9 +29,10 @@ The IodisUI MCP exposes the following tools to AI agents:
 
 - **`installation`**: Installation steps for the supported frameworks
 - **`search_docs`**: Search the IodisUI documentation
-- **`get_snippet`**: The code of a snippet (`provider`, `color-mode`, `toaster`,
-  `tooltip`, ...), with the snippets it imports and the npm packages to install.
-  The same files as `npx @iodis-ui/cli snippet add`
+- **`get_snippet`**: A snippet (`provider`, `color-mode`, `toaster`, `tooltip`,
+  ...). It points to `npx @iodis-ui/cli snippet add <name>`, which works offline
+  and writes the files exactly; without a shell, the files it returns are
+  written without any change
 
 ## How it works
 

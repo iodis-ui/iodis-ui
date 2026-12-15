@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Button, Input, Popover, Portal, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Input, Popover, Portal, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-controlled",
@@ -20,7 +20,7 @@
         "import { Button, Popover, Portal } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Popover, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-lazy-mounted",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Button, Popover, Portal, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Popover, Portal, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-nested",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { Button, Popover, Portal, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Popover, Portal, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-open-from-dialog",
@@ -46,8 +46,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Dialog,\n  Popover,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "popover-with-custom-bg",
@@ -56,7 +55,7 @@
       "importPaths": [
         "import { Button, Input, Popover, Portal, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Input, Popover, Portal, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-with-form",
@@ -64,8 +63,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  Field,\n  Input,\n  Popover,\n  Portal,\n  Stack,\n  Textarea,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "popover-with-initial-focus",
@@ -75,7 +73,7 @@
         "import { Box, Button, Group, Popover, Portal } from \"@iodis-ui/react\"",
         "import { useRef } from \"react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Button, Group, Popover, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-with-multiple-triggers",
@@ -84,7 +82,7 @@
       "importPaths": [
         "import { Button, HStack, Popover, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, HStack, Popover, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-with-offset",
@@ -93,7 +91,7 @@
       "importPaths": [
         "import { Button, Popover, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Popover, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-with-placement",
@@ -102,7 +100,7 @@
       "importPaths": [
         "import { Button, Popover, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Popover, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-with-same-width",
@@ -111,7 +109,7 @@
       "importPaths": [
         "import { Button, Popover, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Popover, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "popover-with-sizes",
@@ -119,8 +117,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  For,\n  Input,\n  Popover,\n  Portal,\n  Stack,\n  Text,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Popover } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

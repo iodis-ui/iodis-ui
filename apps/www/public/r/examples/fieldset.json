@@ -8,8 +8,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  Field,\n  Fieldset,\n  For,\n  Input,\n  NativeSelect,\n  Stack,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Fieldset } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "fieldset-with-disabled",
@@ -17,8 +16,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Field,\n  Fieldset,\n  For,\n  Input,\n  NativeSelect,\n  Textarea,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Fieldset } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "fieldset-with-invalid",
@@ -26,8 +24,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Field,\n  Fieldset,\n  For,\n  Input,\n  NativeSelect,\n  Textarea,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Fieldset } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

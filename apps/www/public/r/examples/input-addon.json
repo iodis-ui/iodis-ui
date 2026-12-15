@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-addon",
@@ -19,7 +19,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-and-end-addon",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-element-end-addon",
@@ -37,7 +37,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     }
   ]
 }

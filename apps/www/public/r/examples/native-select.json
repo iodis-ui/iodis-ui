@@ -20,7 +20,7 @@
         "import { NativeSelect as Select } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { NativeSelect } from \"@iodis-ui/react\""
+      "importPath": "import { NativeSelect as Select } from \"@iodis-ui/react\""
     },
     {
       "name": "native-select-controlled",
@@ -51,7 +51,7 @@
         "import { useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { NativeSelect } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, NativeSelect } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -66,7 +66,7 @@
         "import { InputGroup, NativeSelect } from \"@iodis-ui/react\"",
         "import { LuUser } from \"react-icons/lu\""
       ],
-      "importPath": "import { NativeSelect } from \"@iodis-ui/react\"",
+      "importPath": "import { InputGroup, NativeSelect } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -87,7 +87,7 @@
       "importPaths": [
         "import { Field, NativeSelect } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NativeSelect } from \"@iodis-ui/react\""
+      "importPath": "import { Field, NativeSelect } from \"@iodis-ui/react\""
     },
     {
       "name": "native-select-with-sizes",
@@ -96,7 +96,7 @@
       "importPaths": [
         "import { For, NativeSelect, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NativeSelect } from \"@iodis-ui/react\""
+      "importPath": "import { For, NativeSelect, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "native-select-with-variants",
@@ -105,7 +105,7 @@
       "importPaths": [
         "import { For, NativeSelect, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NativeSelect } from \"@iodis-ui/react\""
+      "importPath": "import { For, NativeSelect, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -11,7 +11,6 @@
         "import {\n  Avatar,\n  HStack,\n  HoverCard,\n  Icon,\n  Link,\n  Portal,\n  Stack,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuChartLine } from \"react-icons/lu\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -24,7 +23,7 @@
         "import { Box, HoverCard, Link, Portal, Strong } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      "importPath": "import { Box, HoverCard, Link, Portal, Strong } from \"@iodis-ui/react\""
     },
     {
       "name": "hover-card-open-from-dialog",
@@ -32,8 +31,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Dialog,\n  HoverCard,\n  Link,\n  Portal,\n  Stack,\n  Text,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "hover-card-rtl",
@@ -42,7 +40,7 @@
       "importPaths": [
         "import { HoverCard, LocaleProvider, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      "importPath": "import { HoverCard, LocaleProvider, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "hover-card-with-delay",
@@ -51,7 +49,7 @@
       "importPaths": [
         "import { Box, HoverCard, Link, Portal, Strong } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      "importPath": "import { Box, HoverCard, Link, Portal, Strong } from \"@iodis-ui/react\""
     },
     {
       "name": "hover-card-with-disabled",
@@ -60,7 +58,7 @@
       "importPaths": [
         "import { HoverCard, Link, Portal, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      "importPath": "import { HoverCard, Link, Portal, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "hover-card-with-multiple-triggers",
@@ -69,7 +67,7 @@
       "importPaths": [
         "import { HStack, HoverCard, Link, Portal, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, HoverCard, Link, Portal, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "hover-card-with-placement",
@@ -78,7 +76,7 @@
       "importPaths": [
         "import { Box, HoverCard, Link, Portal, Strong } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { HoverCard } from \"@iodis-ui/react\""
+      "importPath": "import { Box, HoverCard, Link, Portal, Strong } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Span, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Span } from \"@iodis-ui/react\""
+      "importPath": "import { Span, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "span-with-style-props",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { HStack, Span, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Span } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Span, Text } from \"@iodis-ui/react\""
     }
   ]
 }

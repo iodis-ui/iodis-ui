@@ -18,7 +18,7 @@
       "importPaths": [
         "import { ColorSwatchMix, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorSwatch } from \"@iodis-ui/react\""
+      "importPath": "import { ColorSwatchMix, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "color-swatch-palette",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { ColorSwatch, Group } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorSwatch } from \"@iodis-ui/react\""
+      "importPath": "import { ColorSwatch, Group } from \"@iodis-ui/react\""
     },
     {
       "name": "color-swatch-with-alpha",
@@ -36,7 +36,7 @@
       "importPaths": [
         "import { ColorSwatch, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorSwatch } from \"@iodis-ui/react\""
+      "importPath": "import { ColorSwatch, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "color-swatch-with-badge",
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { Badge, ColorSwatch } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorSwatch } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, ColorSwatch } from \"@iodis-ui/react\""
     },
     {
       "name": "color-swatch-with-sizes",

@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Pie, PieChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Pie, PieChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -38,7 +38,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Label, Pie, PieChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -52,7 +52,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Pie, PieChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -67,7 +67,7 @@
         "import { Pie, PieChart, Sector, Tooltip } from \"recharts\"",
         "import type { PieLabelRenderProps } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -81,7 +81,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Pie, PieChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -95,7 +95,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Pie, PieChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { DonutChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Separator, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Separator } from \"@iodis-ui/react\""
+      "importPath": "import { Separator, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "separator-vertical",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { HStack, Separator, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Separator } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Separator, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "separator-with-label",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { HStack, Separator, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Separator } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Separator, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "separator-with-responsive-orientation",
@@ -37,7 +37,7 @@
         "import { Separator, Stack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Separator } from \"@iodis-ui/react\""
+      "importPath": "import { Separator, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "separator-with-sizes",
@@ -46,7 +46,7 @@
       "importPaths": [
         "import { Separator, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Separator } from \"@iodis-ui/react\""
+      "importPath": "import { Separator, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "separator-with-variants",
@@ -55,7 +55,7 @@
       "importPaths": [
         "import { Separator, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Separator } from \"@iodis-ui/react\""
+      "importPath": "import { Separator, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

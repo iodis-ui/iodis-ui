@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -38,7 +38,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  CartesianGrid,\n  Label,\n  Legend,\n  Line,\n  LineChart,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -53,7 +53,7 @@
         "import { Card, ColorSwatch, HStack, Stat } from \"@iodis-ui/react\"",
         "import { CartesianGrid, Line, LineChart, XAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -69,7 +69,7 @@
         "import type { TooltipContentProps } from \"recharts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -85,7 +85,7 @@
         "import { LuArrowUp } from \"react-icons/lu\"",
         "import {\n  CartesianGrid,\n  Legend,\n  Line,\n  LineChart,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "react-icons",
@@ -100,7 +100,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  CartesianGrid,\n  Legend,\n  Line,\n  LineChart,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -114,7 +114,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  CartesianGrid,\n  Legend,\n  Line,\n  LineChart,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -128,7 +128,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -142,7 +142,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -156,7 +156,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -170,7 +170,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -184,7 +184,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -198,7 +198,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -212,7 +212,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  CartesianGrid,\n  LabelList,\n  Line,\n  LineChart,\n  Tooltip,\n  XAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -226,7 +226,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  CartesianGrid,\n  Legend,\n  Line,\n  LineChart,\n  ReferenceDot,\n  ReferenceLine,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -240,7 +240,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  CartesianGrid,\n  Legend,\n  Line,\n  LineChart,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -254,7 +254,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -269,7 +269,7 @@
         "import { For, SimpleGrid, Stack, Text } from \"@iodis-ui/react\"",
         "import { CartesianGrid, Line, LineChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -283,7 +283,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { LineChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"

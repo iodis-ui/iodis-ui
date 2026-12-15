@@ -52,10 +52,11 @@ const config = defineConfig({
 export const system = createSystem(defaultConfig, config)
 ```
 
-Pass `system` to the Provider. The Provider is the `provider` snippet (MCP
-`get_snippet` or `npx @iodis-ui/cli snippet add provider`), never a file you
-write by hand. In the generated `components/ui/provider.tsx`, change only the
-system it passes:
+Pass `system` to the Provider. The Provider is the `provider` snippet
+(`npx @iodis-ui/cli snippet add provider`), never a file you write by hand. In
+the generated `components/ui/provider.tsx`, change only the system it passes:
+
+<!-- diff against the provider snippet (get_snippet("provider")); checked by the tests -->
 
 ```diff
  "use client"

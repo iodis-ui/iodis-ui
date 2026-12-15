@@ -9,7 +9,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]
@@ -21,7 +21,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]
@@ -33,7 +33,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]
@@ -57,7 +57,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]
@@ -69,7 +69,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]
@@ -81,7 +81,7 @@
       "importPaths": [
         "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\""
       ],
-      "importPath": "import { BarList } from \"@iodis-ui/react\"",
+      "importPath": "import { BarList, type BarListData, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts"
       ]

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Badge, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "badge-with-colors",
@@ -19,7 +19,7 @@
         "import { Badge, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "badge-with-context",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { Badge, BadgePropsProvider, Group } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, BadgePropsProvider, Group } from \"@iodis-ui/react\""
     },
     {
       "name": "badge-with-group",
@@ -37,7 +37,7 @@
       "importPaths": [
         "import { Badge, Group } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Group } from \"@iodis-ui/react\""
     },
     {
       "name": "badge-with-icon",
@@ -47,7 +47,7 @@
         "import { Badge, Stack } from \"@iodis-ui/react\"",
         "import { HiAtSymbol, HiStar } from \"react-icons/hi\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\"",
+      "importPath": "import { Badge, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -59,7 +59,7 @@
       "importPaths": [
         "import { Badge, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "badge-with-variants",
@@ -68,7 +68,7 @@
       "importPaths": [
         "import { Badge, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Badge } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

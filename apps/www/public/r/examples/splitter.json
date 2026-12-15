@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-collapsible",
@@ -20,7 +20,7 @@
         "import { Box, Center, HStack, Splitter } from \"@iodis-ui/react\"",
         "import { LuMouse, LuMoveHorizontal } from \"react-icons/lu\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Center, HStack, Splitter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -32,8 +32,7 @@
       "importPaths": [
         "import {\n  Button,\n  Center,\n  HStack,\n  Splitter,\n  Stack,\n  useSplitter,\n} from \"@iodis-ui/react\"",
         "import { Fragment, useRef, useState } from \"react\""
-      ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "splitter-controlled",
@@ -44,7 +43,7 @@
         "import { useState } from \"react\"",
         "import { LuMouse, LuMoveHorizontal } from \"react-icons/lu\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
+      "importPath": "import { Center, Code, HStack, Span, Splitter, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -56,7 +55,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-disabled",
@@ -65,7 +64,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-dynamic-panel",
@@ -76,7 +75,6 @@
         "import { Fragment, useState } from \"react\"",
         "import { LuMinus, LuPlus } from \"react-icons/lu\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -91,7 +89,6 @@
         "import { LuFile, LuFolder } from \"react-icons/lu\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "shiki"
@@ -105,7 +102,7 @@
         "import { Box, Center, HStack, Span, Splitter } from \"@iodis-ui/react\"",
         "import { LuKeyboard, LuMoveLeft, LuMoveRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Center, HStack, Span, Splitter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -119,7 +116,7 @@
         "import { useState } from \"react\"",
         "import { LuMouse, LuMoveHorizontal } from \"react-icons/lu\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
+      "importPath": "import { Center, Code, HStack, Span, Splitter, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -131,7 +128,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-nested",
@@ -140,7 +137,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-reset-on-double-click",
@@ -149,7 +146,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-resize-behavior",
@@ -158,7 +155,7 @@
       "importPaths": [
         "import { Center, Code, Splitter, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Code, Splitter, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-resize-events",
@@ -170,7 +167,7 @@
         "import { useState } from \"react\"",
         "import { LuMouse, LuMoveHorizontal } from \"react-icons/lu\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
+      "importPath": "import { Center, HStack, Span, Splitter, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -182,7 +179,7 @@
       "importPaths": [
         "import { Center, Splitter, useBreakpointValue } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter, useBreakpointValue } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-separator-only",
@@ -191,7 +188,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-vertical",
@@ -200,7 +197,7 @@
       "importPaths": [
         "import { Center, Splitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Splitter } from \"@iodis-ui/react\""
     },
     {
       "name": "splitter-with-storage",
@@ -211,7 +208,6 @@
         "import { LuBox, LuMouse, LuMoveHorizontal, LuTrash2 } from \"react-icons/lu\"",
         "import { useLocalStorage } from \"react-use\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-use"
@@ -224,7 +220,7 @@
       "importPaths": [
         "import { Center, Code, Splitter, Stack, useSplitter } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Splitter } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Code, Splitter, Stack, useSplitter } from \"@iodis-ui/react\""
     }
   ]
 }

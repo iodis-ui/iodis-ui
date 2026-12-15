@@ -11,7 +11,6 @@
         "import {\n  ButtonGroup,\n  IconButton,\n  type IconButtonProps,\n  Pagination,\n  usePaginationContext,\n} from \"@iodis-ui/react\"",
         "import { HiChevronLeft, HiChevronRight } from \"react-icons/hi\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -24,7 +23,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { HiChevronLeft, HiChevronRight } from \"react-icons/hi\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -37,7 +36,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -50,7 +49,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { HiChevronLeft, HiChevronRight } from \"react-icons/hi\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -64,7 +63,7 @@
         "import { useState } from \"react\"",
         "import { HiChevronLeft, HiChevronRight } from \"react-icons/hi\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -78,7 +77,6 @@
         "import { useState } from \"react\"",
         "import { HiChevronLeft, HiChevronRight } from \"react-icons/hi\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -91,7 +89,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -104,7 +102,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -117,7 +115,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -130,7 +128,6 @@
         "import {\n  ButtonGroup,\n  For,\n  IconButton,\n  Pagination,\n  Stack,\n} from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -143,7 +140,7 @@
         "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Pagination } from \"@iodis-ui/react\"",
+      "importPath": "import { ButtonGroup, IconButton, Pagination } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

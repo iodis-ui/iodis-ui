@@ -11,7 +11,7 @@
         "import { EmptyState, VStack } from \"@iodis-ui/react\"",
         "import { LuShoppingCart } from \"react-icons/lu\""
       ],
-      "importPath": "import { EmptyState } from \"@iodis-ui/react\"",
+      "importPath": "import { EmptyState, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -24,7 +24,7 @@
         "import { EmptyState as IodisEmptyState, VStack } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { EmptyState } from \"@iodis-ui/react\""
+      "importPath": "import { EmptyState as IodisEmptyState, VStack } from \"@iodis-ui/react\""
     },
     {
       "name": "empty-state-sizes",
@@ -34,7 +34,7 @@
         "import { EmptyState, For, Stack, VStack } from \"@iodis-ui/react\"",
         "import { LuShoppingCart } from \"react-icons/lu\""
       ],
-      "importPath": "import { EmptyState } from \"@iodis-ui/react\"",
+      "importPath": "import { EmptyState, For, Stack, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -47,7 +47,7 @@
         "import { Button, ButtonGroup, EmptyState, VStack } from \"@iodis-ui/react\"",
         "import { HiColorSwatch } from \"react-icons/hi\""
       ],
-      "importPath": "import { EmptyState } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, ButtonGroup, EmptyState, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -60,7 +60,7 @@
         "import { EmptyState, List, VStack } from \"@iodis-ui/react\"",
         "import { HiColorSwatch } from \"react-icons/hi\""
       ],
-      "importPath": "import { EmptyState } from \"@iodis-ui/react\"",
+      "importPath": "import { EmptyState, List, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

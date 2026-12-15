@@ -20,7 +20,7 @@
         "import { Blockquote as IodisBlockquote } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\""
+      "importPath": "import { Blockquote as IodisBlockquote } from \"@iodis-ui/react\""
     },
     {
       "name": "blockquote-with-avatar",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Avatar, Blockquote, Float, HStack, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Blockquote, Float, HStack, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "blockquote-with-cite",
@@ -48,7 +48,7 @@
         "import { Blockquote, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\""
+      "importPath": "import { Blockquote, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "blockquote-with-custom-icon",
@@ -58,7 +58,7 @@
         "import { Blockquote, Circle, Float } from \"@iodis-ui/react\"",
         "import { LuQuote } from \"react-icons/lu\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\"",
+      "importPath": "import { Blockquote, Circle, Float } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -70,7 +70,7 @@
       "importPaths": [
         "import { Blockquote, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\""
+      "importPath": "import { Blockquote, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "blockquote-with-justify",
@@ -79,7 +79,7 @@
       "importPaths": [
         "import { Blockquote, For, HStack, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\""
+      "importPath": "import { Blockquote, For, HStack, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "blockquote-with-variants",
@@ -88,7 +88,7 @@
       "importPaths": [
         "import { Blockquote, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Blockquote } from \"@iodis-ui/react\""
+      "importPath": "import { Blockquote, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

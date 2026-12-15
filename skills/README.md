@@ -8,15 +8,19 @@ Both skills start with the same rule: components are imported only from
 `IodisProvider`, the style factory is `iodis` (`iodis.div`) and CSS variables
 are `--io-*`.
 
-Then four rules for every task:
+Then five rules for every task:
 
-1. The Provider, the Toaster and the color mode come from snippets (MCP tool
-   `get_snippet` or `npx @iodis-ui/cli snippet add`, both offline), never
-   written by hand.
-2. Before a component is used for the first time, the model calls the MCP tool
-   `get_component_props` for it.
+1. The Provider, the Toaster and the color mode come from
+   `npx @iodis-ui/cli snippet add provider` (offline), never written by hand;
+   `toaster` only when the app shows toasts. Only without a shell: MCP
+   `get_snippet`, files written without any change.
+2. No guessed APIs: the model looks at the example of a component
+   (`get_component_example`, which also lists the props of every part) and calls
+   `get_component_props` for anything the example does not show.
 3. For theme tasks, the model reads `references/theming.md` first.
-4. A part of a component is colored with `colorPalette` or a slot recipe, not
+4. Charts start from an example of `get_component_example` and keep `responsive`
+   on every Recharts chart.
+5. A part of a component is colored with `colorPalette` or a slot recipe, not
    with custom CSS variables.
 
 ## Skills
@@ -89,6 +93,7 @@ skills/
 │       └── component-decision-tree.md
 ├── iodis-ui-refactor/
 │   └── SKILL.md
+├── scripts/            # generates the examples in the skills (not copied)
 └── __tests__/          # checks the code in the skills (not copied)
 ```
 
@@ -111,6 +116,25 @@ every Markdown file of the skills against the current packages:
   ``~~`Field.HelpText`~~``.
 
 Use a ` ```bash `, ` ```diff ` or plain block for code that is not IodisUI code.
+
+`skills/__tests__/skill-examples.test.ts` checks that the skills and the MCP
+server have one source:
+
+- a code block after
+  `<!-- example <name> from get_component_example("<component>"); generated, do not edit -->`
+  is that example, as `get_component_example` returns it (from
+  `apps/compositions/src/examples`). Write the marker and an empty ` ```tsx `
+  block, then run `pnpm skills:generate`; `pnpm www build` runs it too;
+- the table after `<!-- examples of get_component_example: ... -->` lists every
+  example of those components;
+- a ` ```diff ` block after
+  `<!-- diff against the <id> snippet (get_snippet("<id>")); checked by the tests -->`
+  starts from that snippet;
+- chart code (`Chart.Root`, `BarList.Root`, `BarSegment.Root`, a Recharts chart)
+  is only allowed in generated blocks.
+
+The generator is `skills/scripts/generate.ts` (`skills/scripts/examples.ts`).
+Examples are changed in `apps/compositions/src/examples`, never in the skills.
 
 ## Installation
 

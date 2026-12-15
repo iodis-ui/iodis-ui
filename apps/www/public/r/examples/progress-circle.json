@@ -20,8 +20,7 @@
         "import type { SystemStyleObject } from \"@iodis-ui/react\"",
         "import {\n  AbsoluteCenter,\n  ProgressCircle as IodisProgressCircle,\n} from \"@iodis-ui/react\"",
         "import * as React from \"react\""
-      ],
-      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "progress-circle-indeterminate",
@@ -40,7 +39,7 @@
         "import { HStack, ProgressCircle, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, ProgressCircle, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-range-color",
@@ -67,7 +66,7 @@
       "importPaths": [
         "import { For, HStack, ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-thickness",
@@ -85,7 +84,7 @@
       "importPaths": [
         "import { AbsoluteCenter, For, HStack, ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
+      "importPath": "import { AbsoluteCenter, For, HStack, ProgressCircle } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, Rectangle, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -38,7 +38,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  ErrorBar,\n  Rectangle,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -54,7 +54,7 @@
         "import * as React from \"react\"",
         "import { Bar, BarChart, XAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -68,7 +68,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, LabelList, Rectangle } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -82,7 +82,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -96,7 +96,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -110,7 +110,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -124,7 +124,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -138,7 +138,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -152,7 +152,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -166,7 +166,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -180,7 +180,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, Legend, Tooltip, XAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -194,7 +194,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, Legend, Tooltip, XAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -208,7 +208,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -222,7 +222,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  LabelList,\n  Legend,\n  Tooltip,\n  XAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -236,7 +236,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -250,7 +250,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, CartesianGrid, Tooltip, XAxis } from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -264,7 +264,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Bar,\n  BarChart,\n  CartesianGrid,\n  ReferenceArea,\n  ReferenceLine,\n  Tooltip,\n  XAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { BarChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"

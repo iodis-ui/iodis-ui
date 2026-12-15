@@ -12,7 +12,7 @@
         "import { useState } from \"react\"",
         "import { LuShare, LuTrash2 } from \"react-icons/lu\""
       ],
-      "importPath": "import { ActionBar } from \"@iodis-ui/react\"",
+      "importPath": "import { ActionBar, Button, Checkbox, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -26,7 +26,6 @@
         "import { useState } from \"react\"",
         "import { LuShare, LuTrash2 } from \"react-icons/lu\""
       ],
-      "importPath": "import { ActionBar } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -40,7 +39,6 @@
         "import { useState } from \"react\"",
         "import { LuShare, LuTrash2 } from \"react-icons/lu\""
       ],
-      "importPath": "import { ActionBar } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -54,7 +52,7 @@
         "import { useState } from \"react\"",
         "import { LuSquarePlus, LuTrash2 } from \"react-icons/lu\""
       ],
-      "importPath": "import { ActionBar } from \"@iodis-ui/react\"",
+      "importPath": "import { ActionBar, Button, Checkbox, Dialog, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

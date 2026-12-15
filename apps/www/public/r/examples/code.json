@@ -19,7 +19,7 @@
         "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -31,7 +31,7 @@
       "importPaths": [
         "import { CodeBlock, Float, IconButton, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\""
+      "importPath": "import { CodeBlock, Float, IconButton, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "code-block-with-copy-button",
@@ -41,7 +41,7 @@
         "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -55,7 +55,7 @@
         "import { RxCodesandboxLogo } from \"react-icons/rx\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "shiki"
@@ -69,7 +69,7 @@
         "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -82,7 +82,6 @@
         "import {\n  CodeBlock,\n  Float,\n  IconButton,\n  createShikiAdapter,\n} from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -95,7 +94,7 @@
         "import { CodeBlock, createHighlightJsAdapter } from \"@iodis-ui/react\"",
         "import hljs from \"highlight.js/lib/core\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createHighlightJsAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "highlight.js"
       ]
@@ -108,7 +107,7 @@
         "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -122,7 +121,6 @@
         "import { IoLogoJavascript, IoLogoPython } from \"react-icons/io5\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "shiki"
@@ -136,7 +134,7 @@
         "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -149,7 +147,7 @@
         "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -162,7 +160,7 @@
         "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -175,7 +173,7 @@
         "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -188,7 +186,7 @@
         "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -201,7 +199,6 @@
         "import {\n  CodeBlock,\n  Float,\n  IconButton,\n  createShikiAdapter,\n} from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -214,7 +211,7 @@
         "import { CodeBlock, For, Stack, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, For, Stack, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -228,7 +225,6 @@
         "import { useEffect } from \"react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -241,7 +237,6 @@
         "import {\n  CodeBlock,\n  IconButton,\n  Tabs,\n  createShikiAdapter,\n  useTabs,\n} from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -255,7 +250,7 @@
         "import { useColorMode } from \"@/components/ui/color-mode\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { ClientOnly, CodeBlock, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ],
@@ -272,7 +267,7 @@
         "import { FaHtml5 } from \"react-icons/fa\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, Icon, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "shiki"
@@ -286,7 +281,7 @@
         "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
         "import type { HighlighterGeneric } from \"shiki\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\"",
+      "importPath": "import { CodeBlock, IconButton, createShikiAdapter } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "shiki"
       ]
@@ -299,7 +294,7 @@
         "import { Code, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "code-with-sizes",
@@ -308,7 +303,7 @@
       "importPaths": [
         "import { Code, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "code-with-variants",
@@ -317,7 +312,7 @@
       "importPaths": [
         "import { Code, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Code } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

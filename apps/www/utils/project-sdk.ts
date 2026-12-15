@@ -230,9 +230,23 @@ export class ProjectSdk {
 
     const snippetImportPath = refine(this.getSnippetImportPath(component))
 
+    // The import a reader needs first: the snippet, the component itself, or
+    // else the first value import of an IodisUI package. Never a made-up
+    // import (`BarChart` and `SkipNav` are not exports of @iodis-ui/react).
+    const mainName = component.split("-").map(trainCase).join("")
+    const iodisImport = (pkg: string) =>
+      importPaths.find((path) =>
+        new RegExp(`^import \\{.*\\} from "@iodis-ui/${pkg}"$`).test(path),
+      )
     const importPath =
       importPaths.find((path) => path.includes(snippetImportPath)) ||
-      `import { ${component.split("-").map(trainCase).join("")} } from "@iodis-ui/react"`
+      importPaths.find(
+        (path) =>
+          /^import \{.*\} from "@iodis-ui\/(react|charts)"$/.test(path) &&
+          new RegExp(`[{,] ${mainName}[ ,}]`).test(path),
+      ) ||
+      iodisImport("charts") ||
+      iodisImport("react")
 
     const finalContent = this.stripImports(content)
     const finalName = parse(file).name

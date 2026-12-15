@@ -22,7 +22,7 @@
       "importPaths": [
         "import { Circle, HStack, Marquee } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\""
+      "importPath": "import { Circle, HStack, Marquee } from \"@iodis-ui/react\""
     },
     {
       "name": "marquee-edge-gradient",
@@ -46,7 +46,7 @@
         "import { useState } from \"react\"",
         "import {\n  IoLogoFigma,\n  IoLogoGitlab,\n  IoLogoJavascript,\n  IoLogoLinkedin,\n  IoLogoTwitter,\n  IoLogoVimeo,\n} from \"react-icons/io5\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\"",
+      "importPath": "import { Marquee, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -58,7 +58,7 @@
       "importPaths": [
         "import { Box, HStack, Image, Marquee } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\""
+      "importPath": "import { Box, HStack, Image, Marquee } from \"@iodis-ui/react\""
     },
     {
       "name": "marquee-multiple",
@@ -69,7 +69,7 @@
         "import {\n  IoLogoFigma,\n  IoLogoGitlab,\n  IoLogoJavascript,\n  IoLogoLinkedin,\n  IoLogoTwitter,\n  IoLogoVimeo,\n} from \"react-icons/io5\"",
         "import type { IconType } from \"react-icons/lib\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\"",
+      "importPath": "import { Marquee, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -81,7 +81,7 @@
       "importPaths": [
         "import { Box, Circle, Flex, HStack, Marquee } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, Flex, HStack, Marquee } from \"@iodis-ui/react\""
     },
     {
       "name": "marquee-pause-interactions",
@@ -116,7 +116,7 @@
       "importPaths": [
         "import { Box, Circle, HStack, LocaleProvider, Marquee } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, HStack, LocaleProvider, Marquee } from \"@iodis-ui/react\""
     },
     {
       "name": "marquee-vertical-animation",
@@ -139,7 +139,7 @@
         "import { For, Marquee, Span, Stack } from \"@iodis-ui/react\"",
         "import {\n  IoLogoFigma,\n  IoLogoGitlab,\n  IoLogoJavascript,\n  IoLogoLinkedin,\n  IoLogoTwitter,\n  IoLogoVimeo,\n} from \"react-icons/io5\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\"",
+      "importPath": "import { For, Marquee, Span, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -153,7 +153,6 @@
         "import {\n  IoLogoFigma,\n  IoLogoGitlab,\n  IoLogoJavascript,\n  IoLogoLinkedin,\n  IoLogoTwitter,\n  IoLogoVimeo,\n} from \"react-icons/io5\"",
         "import { LuPause, LuPlay } from \"react-icons/lu\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -166,7 +165,7 @@
         "import { Avatar, Box, Card, HStack, Marquee, Stack } from \"@iodis-ui/react\"",
         "import { IoStar } from \"react-icons/io5\""
       ],
-      "importPath": "import { Marquee } from \"@iodis-ui/react\"",
+      "importPath": "import { Avatar, Box, Card, HStack, Marquee, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

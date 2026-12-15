@@ -10,7 +10,7 @@
         "import { Bleed, Box, Heading, Stack, Text } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Bleed } from \"@iodis-ui/react\""
+      "importPath": "import { Bleed, Box, Heading, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "bleed-vertical",
@@ -20,7 +20,7 @@
         "import { Bleed, Box } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Bleed } from \"@iodis-ui/react\""
+      "importPath": "import { Bleed, Box } from \"@iodis-ui/react\""
     },
     {
       "name": "bleed-with-direction",
@@ -30,7 +30,7 @@
         "import { Bleed, Box, Stack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Bleed } from \"@iodis-ui/react\""
+      "importPath": "import { Bleed, Box, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

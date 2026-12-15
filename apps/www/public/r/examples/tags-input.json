@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Span, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Span, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-controlled",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { Span, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Span, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-invalid",
@@ -47,7 +47,7 @@
       "importPaths": [
         "import { Field, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Field, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-read-only",
@@ -83,7 +83,7 @@
       "importPaths": [
         "import { AbsoluteCenter, Span, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { AbsoluteCenter, Span, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-colors",
@@ -101,8 +101,7 @@
       "importPaths": [
         "import {\n  Combobox,\n  TagsInput,\n  useCombobox,\n  useFilter,\n  useListCollection,\n  useTagsInput,\n} from \"@iodis-ui/react\"",
         "import { useId, useRef } from \"react\""
-      ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "tags-input-with-delimiter",
@@ -120,7 +119,7 @@
       "importPaths": [
         "import { Field, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Field, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-form",
@@ -129,7 +128,7 @@
       "importPaths": [
         "import { Button, Field, Input, Stack, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Field, Input, Stack, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-long-tags",
@@ -138,7 +137,7 @@
       "importPaths": [
         "import { Span, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Span, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-max",
@@ -147,7 +146,7 @@
       "importPaths": [
         "import { Badge, Button, HStack, Span, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Button, HStack, Span, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-paste",
@@ -156,7 +155,7 @@
       "importPaths": [
         "import { Box, Clipboard, IconButton, Stack, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Clipboard, IconButton, Stack, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-sanitized-value",
@@ -165,7 +164,7 @@
       "importPaths": [
         "import { TagsInput, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { TagsInput, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-sizes",
@@ -174,7 +173,7 @@
       "importPaths": [
         "import { For, Span, Stack, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { For, Span, Stack, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-start-element",
@@ -184,7 +183,7 @@
         "import { InputGroup, Span, TagsInput } from \"@iodis-ui/react\"",
         "import { LuTags } from \"react-icons/lu\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\"",
+      "importPath": "import { InputGroup, Span, TagsInput } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -197,7 +196,7 @@
         "import { Button, Stack, TagsInput } from \"@iodis-ui/react\"",
         "import { useTagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Stack, TagsInput } from \"@iodis-ui/react\""
     },
     {
       "name": "tags-input-with-variants",
@@ -206,7 +205,7 @@
       "importPaths": [
         "import { For, Span, Stack, TagsInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { TagsInput } from \"@iodis-ui/react\""
+      "importPath": "import { For, Span, Stack, TagsInput } from \"@iodis-ui/react\""
     }
   ]
 }

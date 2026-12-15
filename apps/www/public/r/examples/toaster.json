@@ -82,7 +82,7 @@
         "import { Box, Spinner, Stack, useSlotRecipe } from \"@iodis-ui/react\"",
         "import {\n  HiCheckCircle,\n  HiExclamationCircle,\n  HiX,\n  HiXCircle,\n} from \"react-icons/hi\""
       ],
-      "importPath": "import { Toaster } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Spinner, Stack, useSlotRecipe } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

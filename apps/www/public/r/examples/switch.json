@@ -20,7 +20,7 @@
         "import { Switch as IodisSwitch } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Switch } from \"@iodis-ui/react\""
+      "importPath": "import { Switch as IodisSwitch } from \"@iodis-ui/react\""
     },
     {
       "name": "switch-controlled",
@@ -40,7 +40,7 @@
         "import { Stack, Switch, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Switch } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, Switch, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "switch-with-disabled",
@@ -61,7 +61,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Switch } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, Stack, Switch } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -84,7 +84,7 @@
       "importPaths": [
         "import { For, HStack, Switch } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Switch } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, Switch } from \"@iodis-ui/react\""
     },
     {
       "name": "switch-with-thumb-indicator",
@@ -121,7 +121,7 @@
         "import { Icon, Switch } from \"@iodis-ui/react\"",
         "import { FaMoon, FaSun } from \"react-icons/fa\""
       ],
-      "importPath": "import { Switch } from \"@iodis-ui/react\"",
+      "importPath": "import { Icon, Switch } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -133,7 +133,7 @@
       "importPaths": [
         "import { For, HStack, Switch } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Switch } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, Switch } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -12,7 +12,7 @@
         "import { useMemo } from \"react\"",
         "import { useAsync } from \"react-use\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\"",
+      "importPath": "import { Portal, Select, Spinner, createListCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-use"
       ]
@@ -24,7 +24,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-controlled",
@@ -34,7 +34,7 @@
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-open-from-dialog",
@@ -42,8 +42,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Dialog,\n  Portal,\n  Select,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "select-open-from-popover",
@@ -51,8 +50,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  Popover,\n  Portal,\n  Select,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "select-virtualized",
@@ -63,7 +61,7 @@
         "import { type ScrollToOptions, useVirtualizer } from \"@tanstack/react-virtual\"",
         "import { useMemo, useRef } from \"react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\"",
+      "importPath": "import { Select, createListCollection, useLiveRef } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@tanstack/react-virtual"
       ]
@@ -74,8 +72,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Avatar,\n  HStack,\n  Select,\n  createListCollection,\n  useSelectContext,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "select-with-clear",
@@ -84,7 +81,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-color-palette",
@@ -93,7 +90,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-country",
@@ -103,7 +100,7 @@
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\"",
         "import { groupBy } from \"es-toolkit\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\"",
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "es-toolkit"
       ]
@@ -115,7 +112,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-disabled",
@@ -124,7 +121,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-hook-form",
@@ -136,7 +133,6 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -151,7 +147,6 @@
         "import {\n  HStack,\n  IconButton,\n  Portal,\n  Select,\n  createListCollection,\n  useSelectContext,\n} from \"@iodis-ui/react\"",
         "import {\n  RiAngularjsLine,\n  RiForbidLine,\n  RiReactjsLine,\n  RiSvelteLine,\n  RiVuejsLine,\n} from \"react-icons/ri\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -163,7 +158,7 @@
       "importPaths": [
         "import { Field, Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-item-description",
@@ -171,8 +166,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Portal,\n  Select,\n  Span,\n  Stack,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "select-with-multiple",
@@ -181,7 +175,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-native-form",
@@ -189,8 +183,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  Portal,\n  Select,\n  Stack,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "select-with-option-group",
@@ -200,7 +193,7 @@
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\"",
         "import { groupBy } from \"es-toolkit\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\"",
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "es-toolkit"
       ]
@@ -212,7 +205,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-positioning",
@@ -221,7 +214,7 @@
       "importPaths": [
         "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      "importPath": "import { Portal, Select, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "select-with-sizes",
@@ -229,8 +222,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  For,\n  Portal,\n  Select,\n  Stack,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "select-with-variants",
@@ -238,8 +230,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  For,\n  Portal,\n  Select,\n  Stack,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Select } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

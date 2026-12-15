@@ -4,8 +4,17 @@ import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js"
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { afterEach, beforeEach, describe, expect, test } from "vitest"
 import { DataSource } from "../src/lib/data.ts"
+import { literalValues } from "../src/lib/props-summary.ts"
+import { examplesWithProps } from "../src/tools/get-component-example.ts"
+import { lineCount } from "../src/tools/get-snippet.ts"
 import { initializeTools, toolNames } from "../src/tools/index.ts"
-import { noFetch, refusedFetch, tempDir, writeDataDir } from "./fixtures.ts"
+import {
+  noFetch,
+  refusedFetch,
+  tempDir,
+  writeDataDir,
+  writeJson,
+} from "./fixtures.ts"
 
 /** One call per tool, with arguments that exist in the fixture data. */
 const CALLS: Record<string, Record<string, unknown>> = {
@@ -121,7 +130,12 @@ test("get_snippet returns the snippet with the snippets it imports", async () =>
   expect(
     (tool?.inputSchema.properties?.name as { enum: string[] }).enum,
   ).toEqual(["provider", "color-mode", "toaster"])
-  expect(tool?.description).toMatch(/never write the Provider/)
+  // The CLI comes first, in the description and in the answer
+  expect(tool?.description).toMatch(
+    /^Add IodisUI snippets with `npx @iodis-ui\/cli snippet add <name>`/,
+  )
+  expect(tool?.description).toMatch(/Never write the Provider/)
+  expect(tool?.description).toMatch(/written without any change/)
 
   const provider = JSON.parse(
     text(
@@ -139,6 +153,16 @@ test("get_snippet returns the snippet with the snippets it imports", async () =>
   expect(provider.npmDependencies).toEqual(["next-themes", "react-icons"])
   expect(provider.install).toBe("npm i next-themes react-icons")
   expect(provider.cli).toBe("npx @iodis-ui/cli snippet add provider")
+  expect(Object.keys(provider).slice(0, 2)).toEqual(["cli", "instructions"])
+  expect(provider.instructions).toMatch(
+    /^Run `npx @iodis-ui\/cli snippet add provider` in the project root/,
+  )
+  expect(provider.instructions).toMatch(/without any change/)
+  expect(provider.instructions).toMatch(/keep every export/)
+  for (const file of provider.files) {
+    expect(file.lines).toBe(lineCount(file.content))
+    expect(file.lines).toBeGreaterThan(0)
+  }
 
   const toaster = JSON.parse(
     text(
@@ -154,6 +178,8 @@ test("get_snippet returns the snippet with the snippets it imports", async () =>
     "components/ui/color-mode.tsx",
   ])
   expect(toaster.usage).toMatch(/<Toaster \/>/)
+  expect(toaster.usage).toMatch(/only when the app shows toasts/)
+  expect(toaster.usage).toMatch(/`placement` in createToaster/)
 })
 
 test("an unknown snippet gives isError with the list of snippets", async () => {
@@ -226,4 +252,69 @@ test("without any data the server still starts and the tools report it", async (
     expect(result.isError, name).toBeFalsy()
   }
   expect(logs).toEqual([])
+})
+
+test("lineCount counts the lines of a file", () => {
+  expect(lineCount("")).toBe(0)
+  expect(lineCount("a")).toBe(1)
+  expect(lineCount("a\n")).toBe(1)
+  expect(lineCount("a\nb\n")).toBe(2)
+  expect(lineCount("a\n\nb")).toBe(3)
+})
+
+test("get_component_example lists the props of every part", async () => {
+  writeJson(dataDir, "types/button.json", {
+    Button: {
+      props: {
+        as: { type: "React.ElementType" },
+        loading: { type: "boolean | undefined" },
+        variant: { type: '"solid" | "outline" | undefined' },
+      },
+    },
+    Group: { props: { as: { type: "React.ElementType" } } },
+    ButtonGroup: {
+      props: {
+        attached: { type: "ConditionalValue<boolean | undefined>" },
+        orientation: {
+          type: 'ConditionalValue<"horizontal" | "vertical" | undefined>',
+        },
+      },
+    },
+  })
+  const client = await connect(
+    new DataSource({ dataDir, fetch: noFetch().impl }),
+  )
+  const json = JSON.parse(
+    text(
+      await client.callTool({
+        name: "get_component_example",
+        arguments: { component: "button" },
+      }),
+    ),
+  )
+  expect(json.examples[0].name).toBe("button-basic")
+  expect(json.props).toEqual({
+    Button: ["loading", 'variant: "solid" | "outline"'],
+    Group: [],
+    ButtonGroup: ["attached", 'orientation: "horizontal" | "vertical"'],
+  })
+  expect(json.propsNote).toMatch(/get_component_props/)
+
+  // Without props data (charts) the examples come alone
+  const chart = { name: "bar-chart", examples: [{ name: "bar-chart-basic" }] }
+  writeJson(dataDir, "examples/bar-chart.json", chart)
+  expect(
+    await examplesWithProps(
+      new DataSource({ dataDir, fetch: noFetch().impl }),
+      "bar-chart",
+    ),
+  ).toEqual(chart)
+})
+
+test("literalValues keeps only unions of string literals", () => {
+  expect(literalValues('"sm" | "md" | undefined')).toBe('"sm" | "md"')
+  expect(literalValues('ConditionalValue<"a" | "b">')).toBe('"a" | "b"')
+  expect(literalValues("boolean | undefined")).toBeUndefined()
+  expect(literalValues('string | "a"')).toBeUndefined()
+  expect(literalValues(undefined)).toBeUndefined()
 })

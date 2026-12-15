@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Area, AreaChart, CartesianGrid, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -38,7 +38,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -52,7 +52,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -66,7 +66,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Area, AreaChart, Label, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -80,7 +80,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -94,7 +94,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -108,7 +108,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -123,7 +123,7 @@
         "import { Box, For, Heading, SimpleGrid } from \"@iodis-ui/react\"",
         "import { Area, AreaChart, CartesianGrid, Tooltip, XAxis } from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -137,7 +137,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  Tooltip,\n  XAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -151,7 +151,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  ReferenceArea,\n  ReferenceLine,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -165,7 +165,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import {\n  Area,\n  AreaChart,\n  CartesianGrid,\n  Legend,\n  ReferenceLine,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -180,7 +180,7 @@
         "import { For, SimpleGrid, Stack, Text } from \"@iodis-ui/react\"",
         "import { Area, AreaChart, CartesianGrid, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -194,7 +194,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Area, AreaChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { AreaChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"

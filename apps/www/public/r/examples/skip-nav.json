@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Box, SkipNavContent, SkipNavLink, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SkipNav } from \"@iodis-ui/react\""
+      "importPath": "import { Box, SkipNavContent, SkipNavLink, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "skip-nav-custom-id",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Box, SkipNavContent, SkipNavLink, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SkipNav } from \"@iodis-ui/react\""
+      "importPath": "import { Box, SkipNavContent, SkipNavLink, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "skip-nav-with-content",
@@ -26,8 +26,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Box,\n  Heading,\n  SkipNavContent,\n  SkipNavLink,\n  Text,\n  VStack,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { SkipNav } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

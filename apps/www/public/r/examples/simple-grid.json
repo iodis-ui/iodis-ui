@@ -30,7 +30,7 @@
         "import { GridItem, SimpleGrid } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SimpleGrid } from \"@iodis-ui/react\""
+      "importPath": "import { GridItem, SimpleGrid } from \"@iodis-ui/react\""
     },
     {
       "name": "simple-grid-with-columns",

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Box, Center } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Center } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Center } from \"@iodis-ui/react\""
     },
     {
       "name": "center-with-absolute",
@@ -19,7 +19,7 @@
         "import { AbsoluteCenter, Box } from \"@iodis-ui/react\"",
         "import { LuPhone } from \"react-icons/lu\""
       ],
-      "importPath": "import { Center } from \"@iodis-ui/react\"",
+      "importPath": "import { AbsoluteCenter, Box } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -32,7 +32,7 @@
         "import { Circle } from \"@iodis-ui/react\"",
         "import { LuPhoneForwarded } from \"react-icons/lu\""
       ],
-      "importPath": "import { Center } from \"@iodis-ui/react\"",
+      "importPath": "import { Circle } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -45,7 +45,7 @@
         "import { Box, Center, HStack } from \"@iodis-ui/react\"",
         "import { LuPhone } from \"react-icons/lu\""
       ],
-      "importPath": "import { Center } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Center, HStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -58,7 +58,7 @@
         "import { Box, Center, Link } from \"@iodis-ui/react\"",
         "import { LuArrowRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Center } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Center, Link } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -71,7 +71,7 @@
         "import { Square } from \"@iodis-ui/react\"",
         "import { LuPhoneForwarded } from \"react-icons/lu\""
       ],
-      "importPath": "import { Center } from \"@iodis-ui/react\"",
+      "importPath": "import { Square } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

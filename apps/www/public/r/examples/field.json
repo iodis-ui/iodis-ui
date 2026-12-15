@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-closed-component",
@@ -20,7 +20,7 @@
         "import { Field as IodisField } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field as IodisField } from \"@iodis-ui/react\""
     },
     {
       "name": "field-horizontal",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Field, Input, Stack, Switch } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input, Stack, Switch } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-disabled",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-error-icon",
@@ -47,7 +47,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-error-text",
@@ -56,7 +56,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-helper-text",
@@ -65,7 +65,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-native-select",
@@ -74,7 +74,7 @@
       "importPaths": [
         "import { Field, NativeSelect } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, NativeSelect } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-optional",
@@ -83,7 +83,7 @@
       "importPaths": [
         "import { Badge, Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-required",
@@ -92,7 +92,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-target-control",
@@ -101,7 +101,7 @@
       "importPaths": [
         "import { Field, HStack, Input, NativeSelect } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, HStack, Input, NativeSelect } from \"@iodis-ui/react\""
     },
     {
       "name": "field-with-textarea",
@@ -110,7 +110,7 @@
       "importPaths": [
         "import { Field, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Field } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Textarea } from \"@iodis-ui/react\""
     }
   ]
 }

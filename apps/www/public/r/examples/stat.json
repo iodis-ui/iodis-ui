@@ -21,7 +21,7 @@
         "import { InfoTip } from \"@/components/ui/toggle-tip\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\"",
+      "importPath": "import { Badge, FormatNumber, Stat as IodisStat, Show } from \"@iodis-ui/react\"",
       "fileDependencies": [
         "compositions/ui/toggle-tip"
       ]
@@ -33,7 +33,7 @@
       "importPaths": [
         "import { FormatNumber, Stat } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Stat } from \"@iodis-ui/react\""
     },
     {
       "name": "stat-with-group",
@@ -42,7 +42,7 @@
       "importPaths": [
         "import { Stat, StatGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\""
+      "importPath": "import { Stat, StatGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "stat-with-icon",
@@ -52,7 +52,7 @@
         "import { HStack, Icon, Stat } from \"@iodis-ui/react\"",
         "import { LuDollarSign } from \"react-icons/lu\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\"",
+      "importPath": "import { HStack, Icon, Stat } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -64,7 +64,7 @@
       "importPaths": [
         "import { Badge, Stat } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Stat } from \"@iodis-ui/react\""
     },
     {
       "name": "stat-with-info-tip",
@@ -86,7 +86,7 @@
       "importPaths": [
         "import { FormatNumber, Progress, Stat } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Progress, Stat } from \"@iodis-ui/react\""
     },
     {
       "name": "stat-with-trend",
@@ -95,7 +95,7 @@
       "importPaths": [
         "import { Badge, FormatNumber, HStack, Stat } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stat } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, FormatNumber, HStack, Stat } from \"@iodis-ui/react\""
     },
     {
       "name": "stat-with-value-unit",

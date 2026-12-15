@@ -11,7 +11,7 @@
         "import { Button, Toggle } from \"@iodis-ui/react\"",
         "import { LuBold } from \"react-icons/lu\""
       ],
-      "importPath": "import { Toggle } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Toggle } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -24,7 +24,7 @@
         "import { Button, Code, Stack, Toggle } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Toggle } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Code, Stack, Toggle } from \"@iodis-ui/react\""
     },
     {
       "name": "toggle-tip-arrow",
@@ -116,7 +116,7 @@
         "import { Button, Toggle } from \"@iodis-ui/react\"",
         "import { LuVolume2, LuVolumeX } from \"react-icons/lu\""
       ],
-      "importPath": "import { Toggle } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Toggle } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -129,7 +129,7 @@
         "import { Button, Toggle } from \"@iodis-ui/react\"",
         "import { LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { Toggle } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Toggle } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

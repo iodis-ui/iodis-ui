@@ -10,12 +10,13 @@ description: >
   snippets, configure color mode, or fix provider wrapping; or asks about
   theming — defining brand colors, design tokens, semantic tokens, dark mode
   values, component recipes, slot recipes, typegen, or ejecting the default
-  theme. Before any theme change, read references/theming.md. Provider, Toaster
-  and color mode always come from snippets (MCP get_snippet or `iodis snippet
-  add`), never written by hand. Trigger on any IodisUI building, setup, or
-  theming or charts request, however casually phrased — "add my brand colors",
-  "make a reusable card style", "build a bar chart", "show me a line chart",
-  "make me a login form", "build a sidebar", "add Iodis to my app".
+  theme. Before any theme change, read references/theming.md; before any chart,
+  references/charts.md. Provider, Toaster and color mode always come from `npx
+  @iodis-ui/cli snippet add`, never written by hand. Trigger on any IodisUI
+  building, setup, or theming or charts request, however casually phrased — "add
+  my brand colors", "make a reusable card style", "build a bar chart", "show me
+  a line chart", "make me a login form", "build a sidebar", "add Iodis to my
+  app".
 ---
 
 # IodisUI Builder
@@ -37,20 +38,28 @@ build or set up.
 
 These apply to every task, before the steps below.
 
-1. **Setup comes from snippets.** The Provider, the Toaster and the color mode
-   are always added as snippets, never written by hand: call the MCP tool
-   `get_snippet` (`provider`, `color-mode`, `toaster`, `tooltip`) and write the
-   files it returns, or run `npx @iodis-ui/cli snippet add`. Both work offline;
-   the CLI needs no `REGISTRY_URL`. Import them from `@/components/ui/<name>`.
-2. **Check the props before the first use.** Before you use a component for the
-   first time in a task, call the MCP tool `get_component_props` for it (and
-   `get_component_example` for usage). Do not rely on what you remember from
-   other libraries: part names (`Field.HelperText`), props (`disabled`,
-   `colorPalette`) and variants differ.
+1. **Setup comes from the CLI.** The Provider, the color mode and the Toaster
+   are snippets, never written by hand. Add them with
+   `npx @iodis-ui/cli snippet add provider` (it brings `color-mode`); add
+   `toaster` only when the app shows toasts, `tooltip` only for tooltips
+   (`snippet add toaster`). The CLI works offline and writes the files exactly.
+   Only if you cannot run shell commands, call the MCP tool `get_snippet` and
+   write its files without any change: no shortening, no dropped exports. Import
+   them from `@/components/ui/<name>`.
+2. **Never guess an API.** Before you use a component, look at its example (MCP
+   `get_component_example`): the answer also lists the props of every part, with
+   the values of `variant`, `size` and the like. Call `get_component_props` when
+   you need a prop, part or value that is not there, or its type. Do not rely on
+   what you remember from other libraries: part names (`Field.HelperText`),
+   props (`disabled`, `colorPalette`) and variants differ.
 3. **Theme tasks: read `references/theming.md` first.** Brand colors, tokens,
    semantic tokens, recipes, slot recipes, dark mode values, fonts: read it
    before you write any theme code.
-4. **Color a part of a component with `colorPalette` or a slot recipe**, never
+4. **Charts: start from an example, keep `responsive`.** Read
+   `references/charts.md` and start from the closest example of
+   `get_component_example`. Every Recharts chart inside `Chart.Root` has the
+   `responsive` prop: without it the chart is empty, with no error.
+5. **Color a part of a component with `colorPalette` or a slot recipe**, never
    with your own CSS variables (`"--my-color"` in `css`). Set `colorPalette` on
    the component and use the `colorPalette.*` tokens on the part; for an
    app-wide change, override the part in the slot recipe of the theme (see
@@ -121,19 +130,21 @@ project (`components/ui`) that you import from `@/components/ui/<name>`. Never
 write them by hand.
 
 ```bash
-npx @iodis-ui/cli snippet add
+npx @iodis-ui/cli snippet add provider
 ```
 
-With no arguments this adds the recommended set — `provider` (with
-`color-mode`), `toaster`, and `tooltip` — and installs the packages they need
-(`next-themes`, `react-icons`). The snippets are built into the CLI, so it works
-offline; `REGISTRY_URL` is optional (newer snippets from a docs site). Add one
-by name (`snippet add color-mode`), use `--all` for every snippet, or
-`snippet list` to browse first.
+This writes `provider.tsx` and the `color-mode.tsx` it imports, and installs the
+packages they need (`next-themes`, `react-icons`). The snippets are built into
+the CLI, so it works offline; `REGISTRY_URL` is optional (newer snippets from a
+docs site). Add the others by name when the app needs them:
 
-Without a shell, call the MCP tool `get_snippet` with `provider`, `toaster` and
-`tooltip`. It returns every file to write (with the files they import), the npm
-packages to install and how to use them.
+```bash
+npx @iodis-ui/cli snippet add toaster   # only when the app shows toasts
+npx @iodis-ui/cli snippet add tooltip   # only for tooltips
+```
+
+Name the snippets: `snippet add` without names also writes `toaster` and
+`tooltip`. `snippet list` shows them all.
 
 The CLI detects your framework and writes files to the right place:
 
@@ -192,6 +203,31 @@ export default function App({ Component, pageProps }: AppProps) {
 
 ```tsx
 import { Provider } from "@/components/ui/provider"
+import { StrictMode } from "react"
+import { createRoot } from "react-dom/client"
+import App from "./App"
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <Provider>
+      <App />
+    </Provider>
+  </StrictMode>,
+)
+```
+
+Color mode: `useColorMode()`, `useColorModeValue()`, `<ColorModeButton />` from
+`@/components/ui/color-mode`.
+
+### Toasts
+
+Only when the app shows toasts: `npx @iodis-ui/cli snippet add toaster`, then
+render `<Toaster />` once, next to the app inside `<Provider>`, and show toasts
+with `toaster.create(...)` from the same file:
+
+```tsx
+// src/main.tsx
+import { Provider } from "@/components/ui/provider"
 import { Toaster } from "@/components/ui/toaster"
 import { StrictMode } from "react"
 import { createRoot } from "react-dom/client"
@@ -207,15 +243,35 @@ createRoot(document.getElementById("root")!).render(
 )
 ```
 
-Render `<Toaster />` once inside `<Provider>` and show toasts with
-`toaster.create({ title, type })` from the same snippet. Color mode:
-`useColorMode()`, `<ColorModeButton />` from `@/components/ui/color-mode`.
+```tsx
+// anywhere in the app
+import { toaster } from "@/components/ui/toaster"
+import { Button } from "@iodis-ui/react"
+
+export function SaveButton() {
+  return (
+    <Button
+      onClick={() =>
+        toaster.create({ title: "Saved", type: "success", closable: true })
+      }
+    >
+      Save
+    </Button>
+  )
+}
+```
+
+The position of the toasts is `placement` in `createToaster` in
+`components/ui/toaster.tsx` (`"top-end"`, `"bottom-end"`, ...). Change only that
+line; `type` is `"success"`, `"error"`, `"warning"`, `"info"` or `"loading"`.
 
 ### If the CLI cannot run
 
-Use the MCP tool `get_snippet` (see above). Do not write a Provider,
-`ColorModeProvider` or Toaster of your own: the snippets wire up color mode
-(`next-themes`), hydration and the toast store in the way the components expect.
+Only without a shell: call the MCP tool `get_snippet` and write every file it
+returns exactly as it is: same lines, every export, nothing shortened (each file
+has its line count in `lines`). Do not write a Provider, `ColorModeProvider` or
+Toaster of your own: the snippets wire up color mode (`next-themes`), hydration
+and the toast store in the way the components expect.
 
 ### Common setup issues
 
@@ -224,7 +280,7 @@ Use the MCP tool `get_snippet` (see above). Do not write a Provider,
 - **Hydration mismatch** — add `suppressHydrationWarning` to `<html>` in App
   Router.
 - **`next-themes` not found** — install it: `npm install next-themes`. The CLI
-  does it for you; `get_snippet` lists the packages to install.
+  does it for you.
 - **`extendTheme` not exported** — this is an outdated pattern that IodisUI does
   not support. Use `createSystem`.
 
@@ -423,9 +479,9 @@ the system to the `provider` snippet.
 
 For any chart request — bar charts, area charts, line charts, pie/donut charts,
 `BarList`, `BarSegment`, or anything involving `@iodis-ui/charts` — read
-`references/charts.md` before responding. It covers the `useChart` hook, all
-three chart types, Recharts integration, color tokens, and complete runnable
-examples.
+`references/charts.md` before responding (rule 4). It covers the `useChart`
+hook, all three chart types, Recharts integration and color tokens, with the
+examples of `get_component_example` and the list of all chart examples.
 
 When you're unsure which component to use, or the user hasn't specified one,
 read `references/component-decision-tree.md`. It covers every Iodis component

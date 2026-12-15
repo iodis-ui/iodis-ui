@@ -20,7 +20,7 @@
         "import { CheckboxCard as IodisCheckboxCard } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { CheckboxCard as IodisCheckboxCard } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-card-disabled",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { CheckboxCard, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { CheckboxCard, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-card-with-addon",
@@ -47,7 +47,7 @@
       "importPaths": [
         "import { Badge, CheckboxCard, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, CheckboxCard, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-card-with-description",
@@ -65,7 +65,7 @@
       "importPaths": [
         "import { CheckboxCard, CheckboxGroup, Flex, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { CheckboxCard, CheckboxGroup, Flex, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-card-with-icon",
@@ -75,7 +75,6 @@
         "import {\n  CheckboxCard,\n  CheckboxGroup,\n  Float,\n  Icon,\n  SimpleGrid,\n} from \"@iodis-ui/react\"",
         "import { HiGlobeAlt, HiLockClosed, HiShieldCheck, HiUser } from \"react-icons/hi\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -87,7 +86,7 @@
       "importPaths": [
         "import { CheckboxCard, For, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { CheckboxCard, For, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-card-with-states",
@@ -96,7 +95,7 @@
       "importPaths": [
         "import { CheckboxCard, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { CheckboxCard, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-card-with-variants",
@@ -105,7 +104,7 @@
       "importPaths": [
         "import { CheckboxCard, For, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CheckboxCard } from \"@iodis-ui/react\""
+      "importPath": "import { CheckboxCard, For, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

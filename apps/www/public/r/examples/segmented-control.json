@@ -10,7 +10,7 @@
       "importPaths": [
         "import { SegmentGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-controlled",
@@ -20,7 +20,7 @@
         "import { SegmentGroup } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-in-card",
@@ -30,7 +30,7 @@
         "import { Button, Card, Field, Heading, SegmentGroup } from \"@iodis-ui/react\"",
         "import { LuSearch } from \"react-icons/lu\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Card, Field, Heading, SegmentGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -42,7 +42,7 @@
       "importPaths": [
         "import { SegmentGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-with-color-palette",
@@ -51,7 +51,7 @@
       "importPaths": [
         "import { Center, For, SegmentGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { Center, For, SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-with-custom-indicator",
@@ -60,7 +60,7 @@
       "importPaths": [
         "import { SegmentGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-with-disabled-item",
@@ -69,7 +69,7 @@
       "importPaths": [
         "import { SegmentGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-with-disabled",
@@ -78,7 +78,7 @@
       "importPaths": [
         "import { SegmentGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { SegmentGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "segmented-control-with-hook-form",
@@ -90,7 +90,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, SegmentGroup, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -105,7 +105,7 @@
         "import { HStack, SegmentGroup } from \"@iodis-ui/react\"",
         "import { LuGrid2X2, LuList, LuTable } from \"react-icons/lu\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\"",
+      "importPath": "import { HStack, SegmentGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -117,7 +117,7 @@
       "importPaths": [
         "import { For, SegmentGroup, Stack, Text, VStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { SegmentedControl } from \"@iodis-ui/react\""
+      "importPath": "import { For, SegmentGroup, Stack, Text, VStack } from \"@iodis-ui/react\""
     }
   ]
 }

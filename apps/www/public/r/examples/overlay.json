@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Button, Dialog, Portal, createOverlay } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Dialog, Portal, createOverlay } from \"@iodis-ui/react\""
     },
     {
       "name": "overlay-with-alert",
@@ -20,7 +20,7 @@
         "import { createOverlay } from \"@iodis-ui/react\"",
         "import { useRef } from \"react\""
       ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "overlay-with-drawer",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Button, Drawer, Portal, createOverlay } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Drawer, Portal, createOverlay } from \"@iodis-ui/react\""
     },
     {
       "name": "overlay-with-form",
@@ -38,8 +38,7 @@
       "importPaths": [
         "import {\n  Button,\n  Dialog,\n  Input,\n  Portal,\n  Stack,\n  createOverlay,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "overlay-with-menu-item",
@@ -48,7 +47,7 @@
       "importPaths": [
         "import { Button, Dialog, Menu, Portal, createOverlay } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Dialog, Menu, Portal, createOverlay } from \"@iodis-ui/react\""
     },
     {
       "name": "overlay-with-return-value",
@@ -58,7 +57,7 @@
         "import { Button, Dialog, Portal } from \"@iodis-ui/react\"",
         "import { createOverlay } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "overlay-with-update",
@@ -68,7 +67,7 @@
         "import { Box, Button, Dialog, Portal } from \"@iodis-ui/react\"",
         "import { createOverlay } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Overlay } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Button, Dialog, Portal } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Presence } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
     },
     {
       "name": "presence-lazy-mount",
@@ -17,8 +17,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Alert,\n  Button,\n  Center,\n  Presence,\n  Stack,\n  useDisclosure,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Presence } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "presence-scale-fade",
@@ -27,7 +26,7 @@
       "importPaths": [
         "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Presence } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
     },
     {
       "name": "presence-slide-fade",
@@ -36,7 +35,7 @@
       "importPaths": [
         "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Presence } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
     },
     {
       "name": "presence-slide",
@@ -45,7 +44,7 @@
       "importPaths": [
         "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Presence } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Center, Presence, Stack, useDisclosure } from \"@iodis-ui/react\""
     },
     {
       "name": "presence-unmount-on-exit",
@@ -53,8 +52,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Alert,\n  Button,\n  Center,\n  Presence,\n  Stack,\n  useDisclosure,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Presence } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

@@ -20,7 +20,7 @@
         "import { NumberInput as IodisNumberInput } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\""
+      "importPath": "import { NumberInput as IodisNumberInput } from \"@iodis-ui/react\""
     },
     {
       "name": "number-input-controlled",
@@ -49,7 +49,7 @@
         "import { InputGroup, NumberInput } from \"@iodis-ui/react\"",
         "import { LuDollarSign } from \"react-icons/lu\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\"",
+      "importPath": "import { InputGroup, NumberInput } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -61,7 +61,7 @@
       "importPaths": [
         "import { Field, NumberInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\""
+      "importPath": "import { Field, NumberInput } from \"@iodis-ui/react\""
     },
     {
       "name": "number-input-with-format-options",
@@ -70,7 +70,7 @@
       "importPaths": [
         "import { NumberInput, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\""
+      "importPath": "import { NumberInput, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "number-input-with-hook-form",
@@ -82,7 +82,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, NumberInput } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -96,7 +96,7 @@
       "importPaths": [
         "import { Field, NumberInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\""
+      "importPath": "import { Field, NumberInput } from \"@iodis-ui/react\""
     },
     {
       "name": "number-input-with-label",
@@ -133,7 +133,7 @@
         "import { InputGroup, NumberInput } from \"@iodis-ui/react\"",
         "import { LuArrowRightLeft } from \"react-icons/lu\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\"",
+      "importPath": "import { InputGroup, NumberInput } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -145,7 +145,7 @@
       "importPaths": [
         "import { For, NumberInput, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\""
+      "importPath": "import { For, NumberInput, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "number-input-with-step",
@@ -164,7 +164,7 @@
         "import { HStack, IconButton, NumberInput } from \"@iodis-ui/react\"",
         "import { LuMinus, LuPlus } from \"react-icons/lu\""
       ],
-      "importPath": "import { NumberInput } from \"@iodis-ui/react\"",
+      "importPath": "import { HStack, IconButton, NumberInput } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

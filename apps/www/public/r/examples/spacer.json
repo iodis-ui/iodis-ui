@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Box, Flex, Spacer } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Flex } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Flex, Spacer } from \"@iodis-ui/react\""
     }
   ]
 }

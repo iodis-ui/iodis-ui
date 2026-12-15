@@ -21,7 +21,7 @@
         "import { InfoTip } from \"@/components/ui/toggle-tip\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { DataList } from \"@iodis-ui/react\"",
+      "importPath": "import { DataList as IodisDataList } from \"@iodis-ui/react\"",
       "fileDependencies": [
         "compositions/ui/toggle-tip"
       ]
@@ -46,7 +46,7 @@
       "importPaths": [
         "import { DataList, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { DataList } from \"@iodis-ui/react\""
+      "importPath": "import { DataList, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "data-list-with-separator",
@@ -64,7 +64,7 @@
       "importPaths": [
         "import { DataList, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { DataList } from \"@iodis-ui/react\""
+      "importPath": "import { DataList, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "data-list-with-variants",
@@ -73,7 +73,7 @@
       "importPaths": [
         "import { DataList, For, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { DataList } from \"@iodis-ui/react\""
+      "importPath": "import { DataList, For, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

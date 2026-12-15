@@ -36,7 +36,7 @@
         "import { Flex, ScrollArea } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\""
+      "importPath": "import { Flex, ScrollArea } from \"@iodis-ui/react\""
     },
     {
       "name": "scroll-area-scroll-to-position",
@@ -46,7 +46,7 @@
         "import { Button, ScrollArea, Stack, useScrollArea } from \"@iodis-ui/react\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, ScrollArea, Stack, useScrollArea } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -59,7 +59,6 @@
         "import {\n  Button,\n  ButtonGroup,\n  ScrollArea,\n  Stack,\n  useScrollArea,\n} from \"@iodis-ui/react\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -75,7 +74,7 @@
         "import { LuArrowDown } from \"react-icons/lu\"",
         "import { useStickToBottom } from \"use-stick-to-bottom\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
+      "importPath": "import { Box } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "use-stick-to-bottom"
@@ -91,7 +90,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import React, { useCallback, useMemo, useRef } from \"react\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, ScrollArea } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@tanstack/react-virtual"
       ]
@@ -104,7 +103,7 @@
         "import { Button, Menu, Portal, ScrollArea } from \"@iodis-ui/react\"",
         "import { useId } from \"react\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Menu, Portal, ScrollArea } from \"@iodis-ui/react\""
     },
     {
       "name": "scroll-area-with-rtl",
@@ -113,7 +112,7 @@
       "importPaths": [
         "import { LocaleProvider, ScrollArea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\""
+      "importPath": "import { LocaleProvider, ScrollArea } from \"@iodis-ui/react\""
     },
     {
       "name": "scroll-area-with-scroll-shadow",
@@ -133,7 +132,7 @@
         "import { For, ScrollArea, Stack, Text } from \"@iodis-ui/react\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
+      "importPath": "import { For, ScrollArea, Stack, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -146,7 +145,7 @@
         "import { ScrollArea, useScrollArea } from \"@iodis-ui/react\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
+      "importPath": "import { ScrollArea, useScrollArea } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -172,7 +171,7 @@
         "import { For, ScrollArea, Stack, Text } from \"@iodis-ui/react\"",
         "import Lorem from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { ScrollArea } from \"@iodis-ui/react\"",
+      "importPath": "import { For, ScrollArea, Stack, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]

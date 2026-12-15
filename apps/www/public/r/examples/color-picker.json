@@ -10,7 +10,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-change-end",
@@ -19,8 +19,7 @@
       "importPaths": [
         "import {\n  Code,\n  ColorPicker,\n  HStack,\n  Portal,\n  Stack,\n  parseColor,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "color-picker-channel-slider-only",
@@ -28,8 +27,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  ColorPicker,\n  For,\n  Portal,\n  Stack,\n  getColorChannels,\n  parseColor,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "color-picker-close-on-swatch-click",
@@ -38,7 +36,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-controlled",
@@ -48,7 +46,7 @@
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-inline",
@@ -57,7 +55,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-input-only",
@@ -66,7 +64,7 @@
       "importPaths": [
         "import { ColorPicker, InputGroup, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, InputGroup, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-open-from-dialog",
@@ -74,8 +72,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  ColorPicker,\n  Dialog,\n  HStack,\n  Portal,\n  parseColor,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "color-picker-swatch-only",
@@ -93,7 +90,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-with-channel-input",
@@ -101,8 +98,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  ColorPicker,\n  For,\n  HStack,\n  Portal,\n  VStack,\n  getColorChannels,\n  parseColor,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "color-picker-with-disabled",
@@ -111,7 +107,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-with-fit-content",
@@ -120,7 +116,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-with-format",
@@ -129,7 +125,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-with-hook-form",
@@ -139,7 +135,6 @@
         "import {\n  Button,\n  ColorPicker,\n  HStack,\n  Portal,\n  Stack,\n  parseColor,\n} from \"@iodis-ui/react\"",
         "import { Controller, useForm } from \"react-hook-form\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-hook-form"
       ]
@@ -151,7 +146,7 @@
       "importPaths": [
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-with-save-swatch",
@@ -162,7 +157,6 @@
         "import { useState } from \"react\"",
         "import { LuCheck, LuPlus, LuType } from \"react-icons/lu\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -175,7 +169,6 @@
         "import {\n  ColorPicker,\n  For,\n  HStack,\n  Portal,\n  Stack,\n  parseColor,\n} from \"@iodis-ui/react\"",
         "import { LuCheck } from \"react-icons/lu\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -186,8 +179,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  ColorPicker,\n  HStack,\n  Portal,\n  parseColor,\n  useColorPicker,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "color-picker-with-swatch-and-input",
@@ -197,7 +189,7 @@
         "import { ColorPicker, Portal, parseColor } from \"@iodis-ui/react\"",
         "import { LuCheck } from \"react-icons/lu\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\"",
+      "importPath": "import { ColorPicker, Portal, parseColor } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -210,7 +202,6 @@
         "import {\n  ColorPicker,\n  HStack,\n  Portal,\n  Square,\n  parseColor,\n} from \"@iodis-ui/react\"",
         "import { LuCheck, LuPlus } from \"react-icons/lu\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -223,7 +214,7 @@
         "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\"",
         "import { LuCheck } from \"react-icons/lu\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\"",
+      "importPath": "import { ColorPicker, HStack, Portal, parseColor } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -235,7 +226,7 @@
       "importPaths": [
         "import { ColorPicker, InputGroup, Portal, parseColor } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      "importPath": "import { ColorPicker, InputGroup, Portal, parseColor } from \"@iodis-ui/react\""
     },
     {
       "name": "color-picker-with-variants",
@@ -243,8 +234,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  ColorPicker,\n  For,\n  HStack,\n  Portal,\n  Stack,\n  parseColor,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { ColorPicker } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

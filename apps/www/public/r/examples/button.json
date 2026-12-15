@@ -28,7 +28,7 @@
         "import { IconButton, Stack } from \"@iodis-ui/react\"",
         "import { RiPhoneLine, RiSearchLine } from \"react-icons/ri\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\"",
+      "importPath": "import { IconButton, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -41,7 +41,7 @@
         "import { Button, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "button-with-custom-spinner",
@@ -82,7 +82,7 @@
         "import { Button, ButtonGroup, IconButton } from \"@iodis-ui/react\"",
         "import { LuChevronDown } from \"react-icons/lu\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, ButtonGroup, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -94,7 +94,7 @@
       "importPaths": [
         "import { Button, ButtonGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "button-with-icon-composition",
@@ -104,7 +104,7 @@
         "import { Button, Icon } from \"@iodis-ui/react\"",
         "import { LuPlus } from \"react-icons/lu\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Icon } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -117,7 +117,7 @@
         "import { Button, HStack } from \"@iodis-ui/react\"",
         "import { RiArrowRightLine, RiMailLine } from \"react-icons/ri\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, HStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -131,7 +131,7 @@
         "import { useState } from \"react\"",
         "import { MdAdsClick } from \"react-icons/md\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Checkbox, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -143,7 +143,7 @@
       "importPaths": [
         "import { Button, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "button-with-radius",
@@ -152,7 +152,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "button-with-responsive-size",
@@ -170,7 +170,7 @@
       "importPaths": [
         "import { Button, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "button-with-spinner-placement",
@@ -179,7 +179,7 @@
       "importPaths": [
         "import { Button, ButtonGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "button-with-split-menu",
@@ -189,7 +189,7 @@
         "import { Button, Group, IconButton, Menu, Portal } from \"@iodis-ui/react\"",
         "import { LuChevronDown } from \"react-icons/lu\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Group, IconButton, Menu, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -210,7 +210,7 @@
       "importPaths": [
         "import { Button, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Button } from \"@iodis-ui/react\""
+      "importPath": "import { Button, HStack } from \"@iodis-ui/react\""
     }
   ]
 }

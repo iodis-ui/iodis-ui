@@ -227,7 +227,7 @@
       "importPaths": [
         "import { Button, HStack, Tooltip, useTooltip } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tooltip } from \"@iodis-ui/react\""
+      "importPath": "import { Button, HStack, Tooltip, useTooltip } from \"@iodis-ui/react\""
     },
     {
       "name": "tooltip-with-switch",

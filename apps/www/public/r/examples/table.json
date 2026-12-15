@@ -82,7 +82,6 @@
         "import {\n  ButtonGroup,\n  Heading,\n  IconButton,\n  Pagination,\n  Stack,\n  Table,\n} from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Table } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -94,8 +93,7 @@
       "importPaths": [
         "import {\n  ActionBar,\n  Button,\n  Checkbox,\n  Kbd,\n  Portal,\n  Table,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Table } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "table-with-selection",
@@ -105,7 +103,7 @@
         "import { Checkbox, Table } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Table } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, Table } from \"@iodis-ui/react\""
     },
     {
       "name": "table-with-sizes",
@@ -114,7 +112,7 @@
       "importPaths": [
         "import { For, Stack, Table } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Table } from \"@iodis-ui/react\""
+      "importPath": "import { For, Stack, Table } from \"@iodis-ui/react\""
     },
     {
       "name": "table-with-sticky-column",
@@ -172,7 +170,7 @@
       "importPaths": [
         "import { For, Stack, Table } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Table } from \"@iodis-ui/react\""
+      "importPath": "import { For, Stack, Table } from \"@iodis-ui/react\""
     }
   ]
 }

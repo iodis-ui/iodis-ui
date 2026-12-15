@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Button, DownloadTrigger } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { DownloadTrigger } from \"@iodis-ui/react\""
+      "importPath": "import { Button, DownloadTrigger } from \"@iodis-ui/react\""
     },
     {
       "name": "download-trigger-svg",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Button, DownloadTrigger } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { DownloadTrigger } from \"@iodis-ui/react\""
+      "importPath": "import { Button, DownloadTrigger } from \"@iodis-ui/react\""
     },
     {
       "name": "download-trigger-with-file-size",
@@ -28,7 +28,7 @@
         "import { Button, DownloadTrigger, FormatByte } from \"@iodis-ui/react\"",
         "import { LuDownload } from \"react-icons/lu\""
       ],
-      "importPath": "import { DownloadTrigger } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, DownloadTrigger, FormatByte } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -41,7 +41,7 @@
         "import { Button, DownloadTrigger } from \"@iodis-ui/react\"",
         "import { LuImageDown } from \"react-icons/lu\""
       ],
-      "importPath": "import { DownloadTrigger } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, DownloadTrigger } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

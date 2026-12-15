@@ -11,16 +11,23 @@ props, examples, snippets, theme, search index) is built into the package
 ## Available Tools
 
 - `list_components` - List all IodisUI components
-- `get_component_props` - Get component properties and configuration
-- `get_component_example` - Retrieve usage examples and code patterns
+- `get_component_props` - Get component properties and configuration (types and
+  descriptions)
+- `get_component_example` - Retrieve usage examples and code patterns, with the
+  props of every part (names, and the values of props such as `variant` and
+  `size`) so that one call shows what a component accepts
 - `get_theme` - Get theme tokens, semantic tokens, text styles and layer styles
 - `customize_theme` - Show how to customize the theme
 - `installation` - Installation steps for supported frameworks
 - `search_docs` - Search the documentation
-- `get_snippet` - The code of a snippet (`provider`, `color-mode`, `toaster`,
-  `tooltip`, ...) with the snippets it imports, the npm packages to install and
-  how to use it. The Provider, the color mode and the Toaster come from here (or
-  from `npx @iodis-ui/cli snippet add`), never written by hand
+- `get_snippet` - A snippet (`provider`, `color-mode`, `toaster`, `tooltip`,
+  ...). The answer starts with the CLI command (`cli`,
+  `npx @iodis-ui/cli snippet add <name>`, which works offline and writes the
+  files exactly) and `instructions`: only without a shell, write every file of
+  `files` without any change (each file has its line count in `lines`). Then the
+  npm packages to install and how to use the snippet. The Provider, the color
+  mode and the Toaster are never written by hand; `toaster` only when the app
+  shows toasts
 
 ## Where the data comes from
 

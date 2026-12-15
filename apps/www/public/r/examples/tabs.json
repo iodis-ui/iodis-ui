@@ -42,7 +42,7 @@
       "importPaths": [
         "import { Field, Heading, Input, Tabs, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Heading, Input, Tabs, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "tabs-with-animation",
@@ -51,7 +51,7 @@
       "importPaths": [
         "import { Box, Tabs } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Tabs } from \"@iodis-ui/react\""
     },
     {
       "name": "tabs-with-custom-indicator",
@@ -84,7 +84,7 @@
         "import { useState } from \"react\"",
         "import { LuPlus } from \"react-icons/lu\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, CloseButton, Heading, Tabs, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -118,7 +118,7 @@
       "importPaths": [
         "import { Link, Tabs } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\""
+      "importPath": "import { Link, Tabs } from \"@iodis-ui/react\""
     },
     {
       "name": "tabs-with-manual-activation",
@@ -140,7 +140,7 @@
       "importPaths": [
         "import { Tabs, useBreakpointValue } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\""
+      "importPath": "import { Tabs, useBreakpointValue } from \"@iodis-ui/react\""
     },
     {
       "name": "tabs-with-store",
@@ -150,7 +150,7 @@
         "import { Code, Stack, Tabs, useTabs } from \"@iodis-ui/react\"",
         "import { LuFolder, LuSquareCheck, LuUser } from \"react-icons/lu\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\"",
+      "importPath": "import { Code, Stack, Tabs, useTabs } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -163,7 +163,7 @@
         "import { For, SimpleGrid, Tabs } from \"@iodis-ui/react\"",
         "import { LuFolder, LuSquareCheck, LuUser } from \"react-icons/lu\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\"",
+      "importPath": "import { For, SimpleGrid, Tabs } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -176,7 +176,7 @@
         "import { For, SimpleGrid, Tabs } from \"@iodis-ui/react\"",
         "import { LuFolder, LuSquareCheck, LuUser } from \"react-icons/lu\""
       ],
-      "importPath": "import { Tabs } from \"@iodis-ui/react\"",
+      "importPath": "import { For, SimpleGrid, Tabs } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

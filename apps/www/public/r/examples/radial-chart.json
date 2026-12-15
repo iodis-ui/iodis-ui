@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { RadialBar, RadialBarChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { RadialChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { RadialBar, RadialBarChart, Sector } from \"recharts\""
       ],
-      "importPath": "import { RadialChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -38,7 +38,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Legend, RadialBar, RadialBarChart, Sector, Tooltip } from \"recharts\""
       ],
-      "importPath": "import { RadialChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"

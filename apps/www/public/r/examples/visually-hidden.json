@@ -10,7 +10,7 @@
         "import { Button, VisuallyHidden } from \"@iodis-ui/react\"",
         "import { LuBell } from \"react-icons/lu\""
       ],
-      "importPath": "import { VisuallyHidden } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, VisuallyHidden } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -22,7 +22,7 @@
       "importPaths": [
         "import { HStack, VisuallyHidden } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { VisuallyHidden } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, VisuallyHidden } from \"@iodis-ui/react\""
     }
   ]
 }

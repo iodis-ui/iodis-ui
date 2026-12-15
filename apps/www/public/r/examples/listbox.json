@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Listbox, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Listbox, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-controlled",
@@ -19,7 +19,7 @@
         "import { Code, Listbox, Stack, createListCollection } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Listbox, Stack, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-disabled-item",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { Listbox, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Listbox, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-extended-select",
@@ -37,7 +37,7 @@
       "importPaths": [
         "import { Kbd, Listbox, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Kbd, Listbox, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-grouped",
@@ -46,7 +46,7 @@
       "importPaths": [
         "import { Listbox, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Listbox, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-horizontal",
@@ -54,8 +54,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Image,\n  Listbox,\n  Stack,\n  Text,\n  createListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "listbox-image-explorer",
@@ -64,8 +63,7 @@
       "importPaths": [
         "import {\n  Box,\n  Flex,\n  Image,\n  Listbox,\n  Text,\n  createListCollection,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "listbox-multiselect",
@@ -74,7 +72,7 @@
       "importPaths": [
         "import { Listbox, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Listbox, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-select-all",
@@ -83,8 +81,7 @@
       "importPaths": [
         "import type { CheckmarkProps, FlexProps } from \"@iodis-ui/react\"",
         "import {\n  Box,\n  Checkmark,\n  Flex,\n  Listbox,\n  createListCollection,\n  useListboxContext,\n  useListboxItemContext,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "listbox-transfer-list",
@@ -95,7 +92,6 @@
         "import { useRef, useState } from \"react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -109,7 +105,7 @@
         "import { type VirtualItem, useVirtualizer } from \"@tanstack/react-virtual\"",
         "import React, { useEffect, useMemo, useRef } from \"react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\"",
+      "importPath": "import { Listbox, createListCollection, useLiveRef } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@tanstack/react-virtual"
       ]
@@ -120,8 +116,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Checkmark,\n  Listbox,\n  createListCollection,\n  useListboxItemContext,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "listbox-with-description",
@@ -130,7 +125,7 @@
       "importPaths": [
         "import { Box, Listbox, Text, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Listbox, Text, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-with-dialog",
@@ -139,8 +134,7 @@
       "importPaths": [
         "import {\n  Button,\n  Dialog,\n  HStack,\n  Kbd,\n  Listbox,\n  Portal,\n  Span,\n  Text,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "listbox-with-emoji-grid",
@@ -152,7 +146,6 @@
         "import { useCallback, useMemo, useState } from \"react\"",
         "import { LuSmile } from \"react-icons/lu\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "emojibase-data",
         "react-icons"
@@ -166,7 +159,7 @@
         "import { Box, Listbox, createListCollection } from \"@iodis-ui/react\"",
         "import { LuAtom, LuGlobe, LuPalette, LuZap } from \"react-icons/lu\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Listbox, createListCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -178,7 +171,7 @@
       "importPaths": [
         "import { Input, Listbox, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Input, Listbox, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-with-keyboard-priority",
@@ -187,7 +180,7 @@
       "importPaths": [
         "import { Input, Listbox, Text, createListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      "importPath": "import { Input, Listbox, Text, createListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "listbox-with-popover",
@@ -198,7 +191,6 @@
         "import { useRef, useState } from \"react\"",
         "import { LuChevronDown } from \"react-icons/lu\""
       ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -209,8 +201,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Code,\n  Listbox,\n  Stack,\n  createListCollection,\n  useListbox,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Listbox } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

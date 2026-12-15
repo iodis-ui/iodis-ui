@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Mark, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Mark } from \"@iodis-ui/react\""
+      "importPath": "import { Mark, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "mark-with-variants",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { For, Mark, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Mark } from \"@iodis-ui/react\""
+      "importPath": "import { For, Mark, Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

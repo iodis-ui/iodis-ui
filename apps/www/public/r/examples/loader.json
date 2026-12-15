@@ -9,7 +9,7 @@
       "importPaths": [
         "import { HStack, Loader } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Loader } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Loader } from \"@iodis-ui/react\""
     },
     {
       "name": "loader-with-badge",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Badge, Loader } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Loader } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Loader } from \"@iodis-ui/react\""
     },
     {
       "name": "loader-with-overlay",
@@ -27,8 +27,7 @@
       "importPaths": [
         "import {\n  Box,\n  Button,\n  Field,\n  Input,\n  Loader,\n  LoaderOverlay,\n  Stack,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Loader } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

@@ -20,7 +20,7 @@
         "import { Grid, GridItem } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Grid } from \"@iodis-ui/react\""
+      "importPath": "import { Grid, GridItem } from \"@iodis-ui/react\""
     },
     {
       "name": "grid-with-col-span",
@@ -30,7 +30,7 @@
         "import { Grid, GridItem } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Grid } from \"@iodis-ui/react\""
+      "importPath": "import { Grid, GridItem } from \"@iodis-ui/react\""
     },
     {
       "name": "grid-with-template-areas",
@@ -40,7 +40,7 @@
         "import { Grid, GridItem } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Grid } from \"@iodis-ui/react\""
+      "importPath": "import { Grid, GridItem } from \"@iodis-ui/react\""
     }
   ]
 }

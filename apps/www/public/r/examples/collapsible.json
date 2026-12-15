@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Box, Collapsible } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Collapsible } from \"@iodis-ui/react\""
     },
     {
       "name": "collapsible-controlled",
@@ -19,7 +19,7 @@
         "import { Box, Collapsible, Stack } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Collapsible, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "collapsible-initial-open",
@@ -30,7 +30,7 @@
         "import { LuChevronRight } from \"react-icons/lu\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\"",
+      "importPath": "import { Collapsible, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-lorem-ipsum"
@@ -43,7 +43,7 @@
       "importPaths": [
         "import { Box, Collapsible } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Collapsible } from \"@iodis-ui/react\""
     },
     {
       "name": "collapsible-partial-height",
@@ -54,7 +54,7 @@
         "import { LuChevronDown } from \"react-icons/lu\"",
         "import { LoremIpsum } from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Collapsible, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-lorem-ipsum"
@@ -67,7 +67,7 @@
       "importPaths": [
         "import { Box, Collapsible } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Collapsible } from \"@iodis-ui/react\""
     },
     {
       "name": "collapsible-with-hide-mode",
@@ -77,7 +77,7 @@
         "import { Box, Button, Collapsible, Stack, Text } from \"@iodis-ui/react\"",
         "import { useEffect, useState } from \"react\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Button, Collapsible, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "collapsible-with-store",
@@ -87,7 +87,6 @@
         "import {\n  Box,\n  Button,\n  Collapsible,\n  Icon,\n  Stack,\n  useCollapsible,\n} from \"@iodis-ui/react\"",
         "import { LuChevronDown, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Collapsible } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

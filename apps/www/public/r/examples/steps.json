@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-controlled",
@@ -20,7 +20,7 @@
         "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-vertical",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, Stack, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, Stack, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-colors",
@@ -39,7 +39,7 @@
         "import { Button, ButtonGroup, For, Stack, Steps } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, For, Stack, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-description",
@@ -48,7 +48,7 @@
       "importPaths": [
         "import { Box, Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-icon",
@@ -58,7 +58,7 @@
         "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\"",
         "import { LuCalendar, LuCheck, LuUser, LuWallet } from \"react-icons/lu\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -70,7 +70,7 @@
       "importPaths": [
         "import { Button, Center, HStack, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Center, HStack, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-number-only",
@@ -79,7 +79,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-sizes",
@@ -88,7 +88,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, For, Stack, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, For, Stack, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-store",
@@ -96,8 +96,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  ButtonGroup,\n  Code,\n  Stack,\n  Steps,\n  useSteps,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "steps-with-trigger",
@@ -106,7 +105,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, Steps } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-validation",
@@ -116,7 +115,7 @@
         "import { Box, Button, ButtonGroup, Input, Steps, Text } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Button, ButtonGroup, Input, Steps, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "steps-with-variants",
@@ -125,7 +124,7 @@
       "importPaths": [
         "import { Button, ButtonGroup, For, Stack, Steps } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Steps } from \"@iodis-ui/react\""
+      "importPath": "import { Button, ButtonGroup, For, Stack, Steps } from \"@iodis-ui/react\""
     }
   ]
 }

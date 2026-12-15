@@ -12,7 +12,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -26,7 +26,6 @@
         "import { FaStar } from \"react-icons/fa\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -41,7 +40,7 @@
         "import { useState } from \"react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -55,7 +54,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, HStack, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -69,7 +68,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, HStack, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -83,7 +82,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, HStack, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -96,7 +95,7 @@
         "import { Carousel, Center, IconButton } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, Center, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -110,7 +109,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuChevronDown, LuChevronUp } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -124,7 +123,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import {\n  LuChevronLeft,\n  LuChevronRight,\n  LuClock,\n  LuPause,\n  LuPlay,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, HStack, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -138,7 +137,7 @@
         "import { useCarouselContext } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { useCarouselContext } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -152,7 +151,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuArrowLeft, LuArrowRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -167,7 +166,7 @@
         "import { forwardRef } from \"react\"",
         "import { LuArrowLeft, LuArrowRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { AspectRatio, Box, Carousel, IconButton, Image } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -191,7 +190,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import {\n  LuChevronLeft,\n  LuChevronRight,\n  LuMouse,\n  LuMoveHorizontal,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, HStack, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -205,7 +204,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuArrowLeft, LuArrowRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -219,7 +218,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Carousel, IconButton, useCarousel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -232,7 +231,7 @@
         "import { Carousel, IconButton, Image } from \"@iodis-ui/react\"",
         "import { LuChevronLeft, LuChevronRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Carousel } from \"@iodis-ui/react\"",
+      "importPath": "import { Carousel, IconButton, Image } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

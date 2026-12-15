@@ -12,7 +12,6 @@
         "import { useCallback, useRef } from \"react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -25,7 +24,7 @@
         "import { Button, FloatingPanel, IconButton, Portal } from \"@iodis-ui/react\"",
         "import {\n  LuGripHorizontal,\n  LuMaximize2,\n  LuMinus,\n  LuSquare,\n  LuX,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, FloatingPanel, IconButton, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -39,7 +38,6 @@
         "import { useRef } from \"react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -52,7 +50,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  HStack,\n  IconButton,\n  Portal,\n  Text,\n  useFloatingPanelContext,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -66,7 +63,6 @@
         "import { useState } from \"react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -80,7 +76,6 @@
         "import { useState } from \"react\"",
         "import {\n  LuArrowDown,\n  LuArrowLeft,\n  LuArrowRight,\n  LuArrowUp,\n  LuGripHorizontal,\n  LuX,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -94,7 +89,6 @@
         "import { useState } from \"react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -107,7 +101,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -120,7 +113,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -133,7 +125,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  HStack,\n  IconButton,\n  Portal,\n  Span,\n  Stack,\n  Text,\n} from \"@iodis-ui/react\"",
         "import {\n  LuGripHorizontal,\n  LuMouse,\n  LuMoveHorizontal,\n  LuX,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -146,7 +137,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  HStack,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -159,7 +149,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -172,7 +161,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -185,7 +173,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -198,7 +185,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\"",
         "import {\n  LuGripHorizontal,\n  LuMaximize2,\n  LuMinus,\n  LuSquare,\n  LuX,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -212,7 +198,6 @@
         "import { useState } from \"react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -225,7 +210,6 @@
         "import {\n  Button,\n  FloatingPanel,\n  IconButton,\n  Portal,\n  useFloatingPanel,\n} from \"@iodis-ui/react\"",
         "import { LuGripHorizontal, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FloatingPanel } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

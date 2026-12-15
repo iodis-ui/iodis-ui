@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Strong, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Strong } from \"@iodis-ui/react\""
+      "importPath": "import { Strong, Text } from \"@iodis-ui/react\""
     }
   ]
 }

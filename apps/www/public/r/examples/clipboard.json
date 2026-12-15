@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Clipboard, IconButton } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Clipboard } from \"@iodis-ui/react\""
+      "importPath": "import { Clipboard, IconButton } from \"@iodis-ui/react\""
     },
     {
       "name": "clipboard-with-button",
@@ -19,7 +19,7 @@
       "importPaths": [
         "import { Button, Clipboard } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Clipboard } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Clipboard } from \"@iodis-ui/react\""
     },
     {
       "name": "clipboard-with-input",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { Clipboard, IconButton, Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Clipboard } from \"@iodis-ui/react\""
+      "importPath": "import { Clipboard, IconButton, Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "clipboard-with-link",
@@ -37,7 +37,7 @@
       "importPaths": [
         "import { Clipboard, Link } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Clipboard } from \"@iodis-ui/react\""
+      "importPath": "import { Clipboard, Link } from \"@iodis-ui/react\""
     },
     {
       "name": "clipboard-with-store",
@@ -46,7 +46,7 @@
       "importPaths": [
         "import { Button, useClipboard } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Clipboard } from \"@iodis-ui/react\""
+      "importPath": "import { Button, useClipboard } from \"@iodis-ui/react\""
     },
     {
       "name": "clipboard-with-timeout",
@@ -55,7 +55,7 @@
       "importPaths": [
         "import { Button, Clipboard } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Clipboard } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Clipboard } from \"@iodis-ui/react\""
     }
   ]
 }

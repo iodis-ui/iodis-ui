@@ -20,7 +20,7 @@
         "import { Box, Code, Slider, Stack } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Code, Slider, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-closed-component",
@@ -30,7 +30,7 @@
         "import { HStack, Slider as IodisSlider } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Slider as IodisSlider } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-controlled",
@@ -50,7 +50,7 @@
         "import { Box, Slider } from \"@iodis-ui/react\"",
         "import { MdGraphicEq } from \"react-icons/md\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Slider } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -89,7 +89,7 @@
       "importPaths": [
         "import { Slider, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { Slider, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-colors",
@@ -98,7 +98,7 @@
       "importPaths": [
         "import { For, Slider, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { For, Slider, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-custom-marker-labels",
@@ -128,7 +128,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, Slider, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -169,7 +169,7 @@
       "importPaths": [
         "import { For, Slider, Stack, Text, VStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { For, Slider, Stack, Text, VStack } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-multiple-thumbs",
@@ -187,7 +187,7 @@
       "importPaths": [
         "import { For, Slider, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { For, Slider, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-step",
@@ -205,7 +205,7 @@
       "importPaths": [
         "import { Code, Slider, Stack, useSlider } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Slider, Stack, useSlider } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-thumb-alignment",
@@ -214,7 +214,7 @@
       "importPaths": [
         "import { Slider, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { Slider, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-value-text",
@@ -223,7 +223,7 @@
       "importPaths": [
         "import { HStack, Slider } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Slider } from \"@iodis-ui/react\""
     },
     {
       "name": "slider-with-variants",
@@ -232,7 +232,7 @@
       "importPaths": [
         "import { For, Slider, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Slider } from \"@iodis-ui/react\""
+      "importPath": "import { For, Slider, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

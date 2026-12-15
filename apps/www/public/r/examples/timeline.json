@@ -20,7 +20,7 @@
         "import { Text, Timeline } from \"@iodis-ui/react\"",
         "import { LuCheck, LuPackage, LuShip } from \"react-icons/lu\""
       ],
-      "importPath": "import { Timeline } from \"@iodis-ui/react\"",
+      "importPath": "import { Text, Timeline } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -34,7 +34,6 @@
         "import { LuPen, LuX } from \"react-icons/lu\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Timeline } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-lorem-ipsum"
@@ -47,7 +46,7 @@
       "importPaths": [
         "import { For, Stack, Timeline } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Timeline } from \"@iodis-ui/react\""
+      "importPath": "import { For, Stack, Timeline } from \"@iodis-ui/react\""
     },
     {
       "name": "timeline-with-sizes",
@@ -57,7 +56,7 @@
         "import { Avatar, Badge, For, Span, Stack, Timeline } from \"@iodis-ui/react\"",
         "import { LuCheck } from \"react-icons/lu\""
       ],
-      "importPath": "import { Timeline } from \"@iodis-ui/react\"",
+      "importPath": "import { Avatar, Badge, For, Span, Stack, Timeline } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -70,7 +69,7 @@
         "import { Avatar, Badge, For, Span, Stack, Timeline } from \"@iodis-ui/react\"",
         "import { LuCheck } from \"react-icons/lu\""
       ],
-      "importPath": "import { Timeline } from \"@iodis-ui/react\"",
+      "importPath": "import { Avatar, Badge, For, Span, Stack, Timeline } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

@@ -60,6 +60,27 @@ function countProps(json: unknown): number {
   )
 }
 
+const RECHARTS_CHART =
+  /<(?:Line|Bar|Area|Pie|Radar|RadialBar|Composed|Scatter|Funnel)Chart\b/g
+
+/** The opening tags of the Recharts charts in some code, attributes included. */
+function chartTags(code: string): string[] {
+  const tags: string[] = []
+  for (const match of code.matchAll(RECHARTS_CHART)) {
+    let depth = 0
+    for (let i = match.index; i < code.length; i++) {
+      const char = code[i]
+      if (char === "{") depth++
+      else if (char === "}") depth--
+      else if (char === ">" && depth === 0) {
+        tags.push(code.slice(match.index, i + 1))
+        break
+      }
+    }
+  }
+  return tags
+}
+
 const list = await data.componentList()
 
 describe("generated docs data (apps/www/public/r)", () => {
@@ -117,6 +138,52 @@ describe("generated docs data (apps/www/public/r)", () => {
         expect(example.name.startsWith(`${link.from}-`)).toBe(true)
       }
     }
+  })
+
+  const allExamples = () =>
+    readdirSync(join(generatedDir, "examples"))
+      .filter((file) => file.endsWith(".json") && file !== "index.json")
+      .flatMap((file) => {
+        const json = JSON.parse(
+          readFileSync(join(generatedDir, "examples", file), "utf-8"),
+        ) as {
+          examples: {
+            name: string
+            content: string
+            importPath?: string
+            importPaths: string[]
+          }[]
+        }
+        return json.examples
+      })
+
+  test("every Recharts chart of the examples has a size", () => {
+    // Without `responsive` (or width and height, or a ResponsiveContainer)
+    // Recharts draws nothing and reports no error. The skills copy these
+    // examples (skills/scripts/examples.ts), so this covers them too.
+    const unsized: string[] = []
+    for (const example of allExamples()) {
+      for (const tag of chartTags(example.content)) {
+        const sized =
+          /\bresponsive\b/.test(tag) ||
+          (/\bwidth=/.test(tag) && /\bheight=/.test(tag)) ||
+          example.content.includes("<ResponsiveContainer")
+        if (!sized) unsized.push(`${example.name}: ${tag.split("\n")[0]}`)
+      }
+    }
+    expect(
+      unsized,
+      "Charts without a size: add `responsive` in apps/compositions/src/examples and regenerate with `pnpm www generate:examples`.",
+    ).toEqual([])
+  })
+
+  test("the main import of an example is one of its imports", () => {
+    // `importPath` used to be made up from the name (`import { BarChart }
+    // from "@iodis-ui/react"`, which does not exist)
+    const wrong = allExamples()
+      .filter((e) => e.importPath && !e.importPaths.includes(e.importPath))
+      .map((e) => `${e.name}: ${e.importPath}`)
+    expect(wrong).toEqual([])
   })
 
   test("every props table of the docs finds its props", () => {

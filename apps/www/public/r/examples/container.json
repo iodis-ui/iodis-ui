@@ -30,7 +30,7 @@
         "import { Container, For, Stack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Container } from \"@iodis-ui/react\""
+      "importPath": "import { Container, For, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

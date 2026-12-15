@@ -10,7 +10,7 @@
       "importPaths": [
         "import { HStack, RadioGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, RadioGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "radio-closed-component",
@@ -20,7 +20,7 @@
         "import { RadioGroup as IodisRadioGroup } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { RadioGroup as IodisRadioGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "radio-controlled",
@@ -30,7 +30,7 @@
         "import { HStack, RadioGroup } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, RadioGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "radio-disabled",
@@ -39,7 +39,7 @@
       "importPaths": [
         "import { HStack, RadioGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, RadioGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "radio-with-colors",
@@ -49,7 +49,7 @@
         "import { HStack, RadioGroup, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, RadioGroup, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "radio-with-hook-form",
@@ -61,7 +61,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Fieldset, HStack, RadioGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -75,7 +75,7 @@
       "importPaths": [
         "import { For, HStack, RadioGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, RadioGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "radio-with-variants",
@@ -84,7 +84,7 @@
       "importPaths": [
         "import { For, HStack, RadioGroup, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Radio } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, RadioGroup, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

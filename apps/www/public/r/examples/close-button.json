@@ -32,7 +32,7 @@
       "importPaths": [
         "import { CloseButton, For, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CloseButton } from \"@iodis-ui/react\""
+      "importPath": "import { CloseButton, For, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "close-button-with-variants",
@@ -41,7 +41,7 @@
       "importPaths": [
         "import { CloseButton, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { CloseButton } from \"@iodis-ui/react\""
+      "importPath": "import { CloseButton, HStack } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -15,6 +15,7 @@
     "dev": "pnpm --recursive --parallel --filter=./packages/* dev",
     "postbuild": "pnpm build:tokens",
     "typedocs": "pnpm www generate:types",
+    "skills:generate": "tsx skills/scripts/generate.ts",
     "typecheck": "tsgo --noEmit && pnpm --filter @iodis-ui/react-mcp typecheck",
     "test": "vitest",
     "bench": "vitest bench --run",

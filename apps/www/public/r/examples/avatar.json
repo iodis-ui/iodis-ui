@@ -19,8 +19,7 @@
       "importPaths": [
         "import {\n  Avatar as IodisAvatar,\n  AvatarGroup as IodisAvatarGroup,\n} from \"@iodis-ui/react\"",
         "import * as React from \"react\""
-      ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "avatar-group-with-stacking",
@@ -29,7 +28,7 @@
       "importPaths": [
         "import { Avatar, AvatarGroup, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, AvatarGroup, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-persona",
@@ -38,7 +37,7 @@
       "importPaths": [
         "import { Avatar, HStack, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, HStack, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-badge",
@@ -47,7 +46,7 @@
       "importPaths": [
         "import { Avatar, Circle, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Circle, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-colors",
@@ -57,7 +56,7 @@
         "import { Avatar, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-fallback",
@@ -66,7 +65,7 @@
       "importPaths": [
         "import { Avatar, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-group",
@@ -75,7 +74,7 @@
       "importPaths": [
         "import { Avatar, AvatarGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, AvatarGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-overflow",
@@ -84,7 +83,7 @@
       "importPaths": [
         "import { Avatar, Group, Menu, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Group, Menu, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-random-color",
@@ -93,7 +92,7 @@
       "importPaths": [
         "import { Avatar, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-ring",
@@ -102,7 +101,7 @@
       "importPaths": [
         "import { Avatar, HStack, defineStyle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, HStack, defineStyle } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-shape",
@@ -111,7 +110,7 @@
       "importPaths": [
         "import { Avatar, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-sizes",
@@ -120,7 +119,7 @@
       "importPaths": [
         "import { Avatar, For, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, For, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-store",
@@ -129,7 +128,7 @@
       "importPaths": [
         "import { Avatar, Code, Stack, useAvatar } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Code, Stack, useAvatar } from \"@iodis-ui/react\""
     },
     {
       "name": "avatar-with-variants",
@@ -138,7 +137,7 @@
       "importPaths": [
         "import { Avatar, For, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Avatar } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, For, HStack } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -20,7 +20,7 @@
         "import { Alert as IodisAlert } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\""
+      "importPath": "import { Alert as IodisAlert } from \"@iodis-ui/react\""
     },
     {
       "name": "alert-with-buttons",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Alert, Button } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\""
+      "importPath": "import { Alert, Button } from \"@iodis-ui/react\""
     },
     {
       "name": "alert-with-close-button",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { Alert, CloseButton } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\""
+      "importPath": "import { Alert, CloseButton } from \"@iodis-ui/react\""
     },
     {
       "name": "alert-with-color-palette-override",
@@ -70,7 +70,7 @@
         "import { Alert, Link, Stack } from \"@iodis-ui/react\"",
         "import { LuPercent } from \"react-icons/lu\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\"",
+      "importPath": "import { Alert, Link, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -91,7 +91,7 @@
       "importPaths": [
         "import { Alert, Spinner } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\""
+      "importPath": "import { Alert, Spinner } from \"@iodis-ui/react\""
     },
     {
       "name": "alert-with-status",
@@ -100,7 +100,7 @@
       "importPaths": [
         "import { Alert, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\""
+      "importPath": "import { Alert, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "alert-with-variants",
@@ -109,7 +109,7 @@
       "importPaths": [
         "import { Alert, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Alert } from \"@iodis-ui/react\""
+      "importPath": "import { Alert, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Button, Stack, Theme } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Theme } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Stack, Theme } from \"@iodis-ui/react\""
     },
     {
       "name": "theme-nested",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Box, Button, Theme } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Theme } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Button, Theme } from \"@iodis-ui/react\""
     },
     {
       "name": "theme-with-portalled",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { Button, Input, Popover, Portal, Text, Theme } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Theme } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Input, Popover, Portal, Text, Theme } from \"@iodis-ui/react\""
     }
   ]
 }

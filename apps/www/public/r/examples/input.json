@@ -21,7 +21,7 @@
         "import { usePaymentInputs } from \"react-payment-inputs\"",
         "import cardImages, { type CardImages } from \"react-payment-inputs/images\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, Group, Input, InputGroup, Show } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-payment-inputs"
@@ -36,7 +36,7 @@
         "import { LuCreditCard } from \"react-icons/lu\"",
         "import { usePaymentInputs } from \"react-payment-inputs\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-payment-inputs"
@@ -50,7 +50,7 @@
         "import { Input, InputGroup, Span } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-clear-button",
@@ -60,7 +60,7 @@
         "import { CloseButton, Input, InputGroup } from \"@iodis-ui/react\"",
         "import { useRef, useState } from \"react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { CloseButton, Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-disabled",
@@ -78,7 +78,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-end-button",
@@ -87,7 +87,7 @@
       "importPaths": [
         "import { Button, Group, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Group, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-end-icon",
@@ -97,7 +97,7 @@
         "import { Input, InputGroup } from \"@iodis-ui/react\"",
         "import { LuMail } from \"react-icons/lu\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -109,7 +109,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-error-text",
@@ -118,7 +118,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-field",
@@ -127,7 +127,7 @@
       "importPaths": [
         "import { Field, HStack, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Field, HStack, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-floating-label",
@@ -137,8 +137,7 @@
         "import type { InputProps } from \"@iodis-ui/react\"",
         "import {\n  Box,\n  Field,\n  Input,\n  defineStyle,\n  useControllableState,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "input-with-focus-error-color",
@@ -147,7 +146,7 @@
       "importPaths": [
         "import { Field, Input, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-helper-text",
@@ -156,7 +155,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-hook-form",
@@ -166,7 +165,7 @@
         "import { Button, Field, Input, Stack } from \"@iodis-ui/react\"",
         "import { useForm } from \"react-hook-form\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, Input, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-hook-form"
       ]
@@ -178,7 +177,7 @@
       "importPaths": [
         "import { Field, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Field, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-kbd",
@@ -188,7 +187,7 @@
         "import { Input, InputGroup, Kbd } from \"@iodis-ui/react\"",
         "import { LuSearch } from \"react-icons/lu\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "importPath": "import { Input, InputGroup, Kbd } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -222,7 +221,7 @@
       "importPaths": [
         "import { Input, InputGroup, NativeSelect } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup, NativeSelect } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-sizes",
@@ -231,7 +230,7 @@
       "importPaths": [
         "import { Input, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-addon",
@@ -240,7 +239,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-and-end-addon",
@@ -249,7 +248,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-and-end-text",
@@ -258,7 +257,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-element-end-addon",
@@ -267,7 +266,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-start-icon",
@@ -277,7 +276,7 @@
         "import { Input, InputGroup } from \"@iodis-ui/react\"",
         "import { LuUser } from \"react-icons/lu\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\"",
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -289,7 +288,7 @@
       "importPaths": [
         "import { Input, InputGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, InputGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "input-with-variants",
@@ -298,7 +297,7 @@
       "importPaths": [
         "import { Input, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Input } from \"@iodis-ui/react\""
+      "importPath": "import { Input, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

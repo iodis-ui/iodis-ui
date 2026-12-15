@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-controlled",
@@ -21,7 +21,7 @@
         "import { useState } from \"react\"",
         "import Lorem from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -34,7 +34,7 @@
         "import { Button, Dialog, Portal } from \"@iodis-ui/react\"",
         "import Lorem from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Dialog, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -46,7 +46,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-open-from-menu",
@@ -57,7 +57,6 @@
         "import { useState } from \"react\"",
         "import { LuChevronDown } from \"react-icons/lu\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -68,8 +67,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Dialog,\n  Popover,\n  Portal,\n  Text,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "dialog-with-backdrop-blur",
@@ -78,7 +76,7 @@
       "importPaths": [
         "import { Button, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-close-outside",
@@ -86,8 +84,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  AspectRatio,\n  Button,\n  CloseButton,\n  Dialog,\n  Portal,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "dialog-with-context",
@@ -96,7 +93,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-cover",
@@ -105,7 +102,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-datalist",
@@ -113,8 +110,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Avatar,\n  Badge,\n  Button,\n  CloseButton,\n  DataList,\n  Dialog,\n  HStack,\n  Portal,\n  Textarea,\n  VStack,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "dialog-with-final-focus",
@@ -125,7 +121,6 @@
         "import { useRef } from \"react\"",
         "import Lorem from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -137,7 +132,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-initial-focus",
@@ -147,7 +142,7 @@
         "import { Button, Dialog, Field, Input, Portal, Stack } from \"@iodis-ui/react\"",
         "import { useRef } from \"react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Dialog, Field, Input, Portal, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-inside-scroll",
@@ -157,7 +152,7 @@
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\"",
         "import Lorem from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -169,7 +164,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-multiple-triggers",
@@ -178,7 +173,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, HStack, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, HStack, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-outside-scroll",
@@ -188,7 +183,7 @@
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\"",
         "import Lorem from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -199,8 +194,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Dialog,\n  For,\n  HStack,\n  Portal,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "dialog-with-responsive-size",
@@ -209,7 +203,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-role",
@@ -218,7 +212,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "dialog-with-sizes",
@@ -226,8 +220,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Dialog,\n  For,\n  HStack,\n  Portal,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "dialog-with-store",
@@ -236,7 +229,7 @@
       "importPaths": [
         "import { Button, CloseButton, Dialog, Portal, useDialog } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Dialog } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Dialog, Portal, useDialog } from \"@iodis-ui/react\""
     }
   ]
 }

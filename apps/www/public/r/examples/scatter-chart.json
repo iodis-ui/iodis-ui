@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Scatter, ScatterChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { ScatterChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Scatter, ScatterChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { ScatterChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -38,7 +38,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Legend, Scatter, ScatterChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { ScatterChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -52,7 +52,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Scatter, ScatterChart, Tooltip, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { ScatterChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -67,7 +67,7 @@
         "import { Fragment, useMemo } from \"react\"",
         "import { Scatter, ScatterChart, XAxis, YAxis } from \"recharts\""
       ],
-      "importPath": "import { ScatterChart } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"

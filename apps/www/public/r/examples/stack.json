@@ -30,7 +30,7 @@
         "import { Separator, Stack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stack } from \"@iodis-ui/react\""
+      "importPath": "import { Separator, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "stack-with-hstack",
@@ -40,7 +40,7 @@
         "import { HStack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stack } from \"@iodis-ui/react\""
+      "importPath": "import { HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "stack-with-responsive-direction",
@@ -60,7 +60,7 @@
         "import { Stack, StackSeparator } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stack } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, StackSeparator } from \"@iodis-ui/react\""
     },
     {
       "name": "stack-with-separator",
@@ -70,7 +70,7 @@
         "import { Stack, StackSeparator } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stack } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, StackSeparator } from \"@iodis-ui/react\""
     },
     {
       "name": "stack-with-vstack",
@@ -80,7 +80,7 @@
         "import { VStack } from \"@iodis-ui/react\"",
         "import { Box } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Stack } from \"@iodis-ui/react\""
+      "importPath": "import { VStack } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Avatar, Button, Card } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Button, Card } from \"@iodis-ui/react\""
     },
     {
       "name": "card-horizontal",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Badge, Box, Button, Card, HStack, Image } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Box, Button, Card, HStack, Image } from \"@iodis-ui/react\""
     },
     {
       "name": "card-with-avatar",
@@ -28,7 +28,6 @@
         "import {\n  Avatar,\n  Button,\n  Card,\n  HStack,\n  Stack,\n  Strong,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { LuCheck, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -40,7 +39,7 @@
       "importPaths": [
         "import { Button, Card, Field, Input, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Card, Field, Input, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "card-with-image",
@@ -49,7 +48,7 @@
       "importPaths": [
         "import { Button, Card, Image, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Card, Image, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "card-with-sizes",
@@ -58,7 +57,7 @@
       "importPaths": [
         "import { Card, Heading, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\""
+      "importPath": "import { Card, Heading, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "card-with-variants",
@@ -67,7 +66,7 @@
       "importPaths": [
         "import { Avatar, Button, Card, For, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Card } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Button, Card, For, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

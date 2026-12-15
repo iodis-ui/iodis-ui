@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Quote, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Quote } from \"@iodis-ui/react\""
+      "importPath": "import { Quote, Text } from \"@iodis-ui/react\""
     }
   ]
 }

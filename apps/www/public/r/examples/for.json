@@ -20,7 +20,7 @@
         "import { Box } from \"@iodis-ui/react\"",
         "import { LuBox } from \"react-icons/lu\""
       ],
-      "importPath": "import { For } from \"@iodis-ui/react\"",
+      "importPath": "import { For, Stack, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -32,7 +32,7 @@
       "importPaths": [
         "import { Box, For, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { For } from \"@iodis-ui/react\""
+      "importPath": "import { Box, For, Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

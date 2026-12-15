@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Box, Circle, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Float } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "float-with-avatar",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Avatar, Badge, Box, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Float } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, Badge, Box, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "float-with-offset-x",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { Box, Circle, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Float } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "float-with-offset-y",
@@ -36,7 +36,7 @@
       "importPaths": [
         "import { Box, Circle, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Float } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "float-with-offset",
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { Box, Circle, Float } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Float } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, Float } from \"@iodis-ui/react\""
     },
     {
       "name": "float-with-placements",
@@ -54,7 +54,7 @@
       "importPaths": [
         "import { Box, Circle, Float, HStack, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Float } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Circle, Float, HStack, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

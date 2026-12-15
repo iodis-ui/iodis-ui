@@ -9,7 +9,7 @@
       "importPaths": [
         "import { ClientOnly, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ClientOnly } from \"@iodis-ui/react\""
+      "importPath": "import { ClientOnly, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "client-only-render-prop",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { ClientOnly, Code, Skeleton, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { ClientOnly } from \"@iodis-ui/react\""
+      "importPath": "import { ClientOnly, Code, Skeleton, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "client-only-with-fallback",
@@ -28,7 +28,7 @@
         "import { ClientOnly, Skeleton, Stack, Text } from \"@iodis-ui/react\"",
         "import { useEffect, useState } from \"react\""
       ],
-      "importPath": "import { ClientOnly } from \"@iodis-ui/react\""
+      "importPath": "import { ClientOnly, Skeleton, Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

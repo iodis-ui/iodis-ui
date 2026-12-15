@@ -11,7 +11,7 @@
         "import { Button, FileUpload } from \"@iodis-ui/react\"",
         "import { HiUpload } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -24,7 +24,7 @@
         "import { Button, FileUpload } from \"@iodis-ui/react\"",
         "import { HiUpload } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -37,7 +37,6 @@
         "import {\n  Button,\n  FileUpload,\n  Float,\n  useFileUploadContext,\n} from \"@iodis-ui/react\"",
         "import { LuFileImage, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -50,7 +49,7 @@
         "import { Button, FileUpload } from \"@iodis-ui/react\"",
         "import { HiUpload } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -63,7 +62,7 @@
         "import { Button, FileUpload } from \"@iodis-ui/react\"",
         "import { HiCamera } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -76,7 +75,7 @@
         "import { Button, FileUpload } from \"@iodis-ui/react\"",
         "import { HiUpload } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -89,7 +88,7 @@
         "import { Button, Dialog, FileUpload, Icon, Portal } from \"@iodis-ui/react\"",
         "import { LuUpload } from \"react-icons/lu\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Dialog, FileUpload, Icon, Portal } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -102,7 +101,7 @@
         "import { Box, FileUpload, Icon, useFileUploadContext } from \"@iodis-ui/react\"",
         "import { LuUpload } from \"react-icons/lu\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, FileUpload, Icon, useFileUploadContext } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -115,7 +114,7 @@
         "import { Box, FileUpload, Icon } from \"@iodis-ui/react\"",
         "import { LuUpload } from \"react-icons/lu\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Box, FileUpload, Icon } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -131,7 +130,7 @@
         "import { HiUpload } from \"react-icons/hi\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -147,7 +146,7 @@
         "import { CloseButton, FileUpload, Input, InputGroup } from \"@iodis-ui/react\"",
         "import { LuFileUp } from \"react-icons/lu\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { CloseButton, FileUpload, Input, InputGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -159,7 +158,7 @@
       "importPaths": [
         "import { FileUpload, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\""
+      "importPath": "import { FileUpload, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "file-upload-with-paste-event",
@@ -169,7 +168,6 @@
         "import {\n  FileUpload,\n  Float,\n  Input,\n  type InputProps,\n  useFileUploadContext,\n} from \"@iodis-ui/react\"",
         "import { HiX } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -182,7 +180,7 @@
         "import { Button, Code, FileUpload, Stack, useFileUpload } from \"@iodis-ui/react\"",
         "import { HiUpload } from \"react-icons/hi\""
       ],
-      "importPath": "import { FileUpload } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Code, FileUpload, Stack, useFileUpload } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

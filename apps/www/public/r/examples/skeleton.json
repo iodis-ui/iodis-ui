@@ -10,7 +10,7 @@
       "importPaths": [
         "import { HStack, Skeleton, SkeletonCircle, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Skeleton, SkeletonCircle, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "skeleton-for-feed",
@@ -18,8 +18,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  HStack,\n  Skeleton,\n  SkeletonCircle,\n  SkeletonText,\n  Stack,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "skeleton-for-text",
@@ -28,7 +27,7 @@
       "importPaths": [
         "import { SkeletonText } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      "importPath": "import { SkeletonText } from \"@iodis-ui/react\""
     },
     {
       "name": "skeleton-text-with-children",
@@ -37,7 +36,7 @@
       "importPaths": [
         "import { SkeletonText, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      "importPath": "import { SkeletonText, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "skeleton-with-children",
@@ -46,7 +45,7 @@
       "importPaths": [
         "import { Badge, HStack, Skeleton } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, HStack, Skeleton } from \"@iodis-ui/react\""
     },
     {
       "name": "skeleton-with-loaded",
@@ -56,7 +55,7 @@
         "import { Button, Skeleton, Stack, Text } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Skeleton, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "skeleton-with-start-end-color",
@@ -74,7 +73,7 @@
       "importPaths": [
         "import { HStack, Skeleton, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Skeleton } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Skeleton, Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

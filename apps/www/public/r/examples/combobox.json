@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-basic",
@@ -19,7 +19,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-color-picker",
@@ -28,8 +28,7 @@
       "importPaths": [
         "import {\n  ColorSwatch,\n  Combobox,\n  HStack,\n  Stack,\n  Text,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-controlled",
@@ -38,8 +37,7 @@
       "importPaths": [
         "import {\n  Badge,\n  Combobox,\n  For,\n  HStack,\n  Portal,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-min-character",
@@ -48,7 +46,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-open-controlled",
@@ -58,7 +56,7 @@
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-open-from-popover",
@@ -66,8 +64,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  Combobox,\n  Popover,\n  Portal,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-open-on-click",
@@ -76,7 +73,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-rehydrate-value",
@@ -87,7 +84,6 @@
         "import { useRef, useState } from \"react\"",
         "import { useAsync } from \"react-use\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-use"
       ]
@@ -115,7 +111,7 @@
         "import { useRef } from \"react\"",
         "import { flushSync } from \"react-dom\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@tanstack/react-virtual"
       ]
@@ -129,7 +125,6 @@
         "import { useState } from \"react\"",
         "import { useAsync } from \"react-use\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-use"
       ]
@@ -142,8 +137,7 @@
         "import {\n  Combobox,\n  HStack,\n  Portal,\n  Span,\n  createListCollection,\n  useCombobox,\n  useFilter,\n} from \"@iodis-ui/react\"",
         "import { useMemo, useRef, useState } from \"react\"",
         "import { flushSync } from \"react-dom\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-custom-animation",
@@ -152,7 +146,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-custom-filter",
@@ -160,8 +154,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  Portal,\n  Span,\n  Stack,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-custom-item",
@@ -169,8 +162,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  HStack,\n  Image,\n  Portal,\n  Span,\n  Stack,\n  useComboboxContext,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-custom-object",
@@ -179,7 +171,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-disabled-item",
@@ -187,8 +179,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  HStack,\n  Icon,\n  Portal,\n  Span,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-disabled",
@@ -197,7 +188,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-field",
@@ -205,8 +196,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  Field,\n  Portal,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-form-submit",
@@ -214,8 +204,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  Combobox,\n  Field,\n  Portal,\n  Stack,\n  useComboboxContext,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-highlight",
@@ -223,8 +212,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  Highlight,\n  Portal,\n  useComboboxContext,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-hook-form",
@@ -236,7 +224,6 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -251,7 +238,6 @@
         "import {\n  Combobox,\n  InputGroup,\n  Portal,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\"",
         "import { LuCode } from \"react-icons/lu\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -265,7 +251,6 @@
         "import { useState } from \"react\"",
         "import { LuChevronsUpDown } from \"react-icons/lu\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -277,7 +262,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-limit",
@@ -287,7 +272,7 @@
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\"",
         "import { useRef } from \"react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-links",
@@ -297,7 +282,7 @@
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\"",
         "import { LuExternalLink } from \"react-icons/lu\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\"",
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -309,8 +294,7 @@
       "importPaths": [
         "import {\n  Badge,\n  Combobox,\n  Portal,\n  Wrap,\n  createListCollection,\n} from \"@iodis-ui/react\"",
         "import { useMemo, useState } from \"react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-option-group",
@@ -319,7 +303,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-positioning",
@@ -328,7 +312,7 @@
       "importPaths": [
         "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      "importPath": "import { Combobox, Portal, useFilter, useListCollection } from \"@iodis-ui/react\""
     },
     {
       "name": "combobox-with-selection-behavior",
@@ -336,8 +320,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Box,\n  Combobox,\n  Heading,\n  Stack,\n  Text,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-sizes",
@@ -345,8 +328,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  Portal,\n  Stack,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-store",
@@ -354,8 +336,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  Portal,\n  useCombobox,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "combobox-with-variants",
@@ -363,8 +344,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Combobox,\n  Portal,\n  Stack,\n  useFilter,\n  useListCollection,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Combobox } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

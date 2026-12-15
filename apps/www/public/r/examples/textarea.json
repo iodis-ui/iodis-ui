@@ -36,7 +36,7 @@
       "importPaths": [
         "import { Field, HStack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Field, HStack, Textarea } from \"@iodis-ui/react\""
     },
     {
       "name": "textarea-with-field",
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { Field, HStack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Field, HStack, Textarea } from \"@iodis-ui/react\""
     },
     {
       "name": "textarea-with-form",
@@ -54,7 +54,7 @@
       "importPaths": [
         "import { Button, Field, Stack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Field, Stack, Textarea } from \"@iodis-ui/react\""
     },
     {
       "name": "textarea-with-helper-text",
@@ -63,7 +63,7 @@
       "importPaths": [
         "import { Field, HStack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Field, HStack, Textarea } from \"@iodis-ui/react\""
     },
     {
       "name": "textarea-with-hook-form",
@@ -73,7 +73,7 @@
         "import { Button, Field, Input, Stack, Textarea } from \"@iodis-ui/react\"",
         "import { useForm } from \"react-hook-form\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, Input, Stack, Textarea } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-hook-form"
       ]
@@ -85,7 +85,7 @@
       "importPaths": [
         "import { Stack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, Textarea } from \"@iodis-ui/react\""
     },
     {
       "name": "textarea-with-sizes",
@@ -94,7 +94,7 @@
       "importPaths": [
         "import { Stack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, Textarea } from \"@iodis-ui/react\""
     },
     {
       "name": "textarea-with-variants",
@@ -103,7 +103,7 @@
       "importPaths": [
         "import { Stack, Textarea } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Textarea } from \"@iodis-ui/react\""
+      "importPath": "import { Stack, Textarea } from \"@iodis-ui/react\""
     }
   ]
 }

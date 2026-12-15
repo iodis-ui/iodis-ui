@@ -60,7 +60,15 @@ const CALLS = [
   [
     "get_component_example",
     { component: "button" },
-    (t) => JSON.parse(t).examples.length > 0,
+    (t) => {
+      // The examples, and the props of every part (with variant values)
+      const json = JSON.parse(t)
+      return (
+        json.examples.length > 0 &&
+        json.props?.Button?.some((p) => p.startsWith("variant: ")) &&
+        typeof json.propsNote === "string"
+      )
+    },
   ],
   // Linked names (apps/www/utils/component-data-links.ts)
   [
@@ -80,6 +88,10 @@ const CALLS = [
     (t) => {
       const json = JSON.parse(t)
       return (
+        Object.keys(json)[0] === "cli" &&
+        json.cli === "npx @iodis-ui/cli snippet add provider" &&
+        /without any change/.test(json.instructions) &&
+        json.files.every((f) => f.lines === f.content.split("\n").length - 1) &&
         json.files.some((f) => f.path.endsWith("color-mode.tsx")) &&
         json.npmDependencies.includes("next-themes") &&
         json.files.every((f) => !f.content.includes("compositions/ui"))

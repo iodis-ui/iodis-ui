@@ -27,15 +27,16 @@ Read the code and project context fully before producing any output.
 
 ## Rules
 
-1. **Setup comes from snippets.** A Provider, color mode setup or Toaster
-   written by hand is a finding: replace it with the snippets (MCP tool
-   `get_snippet` with `provider`, `color-mode`, `toaster`, or
-   `npx @iodis-ui/cli snippet add`, which works offline). Never write them by
-   hand in a refactor either.
-2. **Check the props before you rely on them.** Before you keep, add or rename a
-   prop or part of a component you have not checked in this task, call the MCP
-   tool `get_component_props` for it. Do not "fix" code from memory of other
-   libraries.
+1. **Setup comes from the CLI.** A Provider, color mode setup or Toaster written
+   by hand (or a shortened copy of a snippet) is a finding: replace it with
+   `npx @iodis-ui/cli snippet add provider` (and `toaster` only when the app
+   shows toasts). The CLI works offline and writes the files exactly. Only
+   without a shell: MCP `get_snippet`, files written without any change. Never
+   write them by hand in a refactor either.
+2. **Never guess an API.** Before you keep, add or rename a prop or part you
+   have not checked in this task, look it up: `get_component_example` lists the
+   props of every part with the examples, `get_component_props` has the types.
+   Do not "fix" code from memory of other libraries.
 3. **Theme changes:** read `references/theming.md` of the `iodis-ui-builder`
    skill before you write theme code (tokens, semantic tokens, recipes).
 4. **Color a part of a component with `colorPalette` or a slot recipe**, never
@@ -282,7 +283,7 @@ export const Card = (props: BoxProps) => (
 - Replace ~~`IconButton icon={<X />}`~~ with the icon as the child, and
   ~~`Field.HelpText`~~ (or ~~`FormHelperText`~~) with `Field.HelperText`
 - Replace a hand-written Provider, `ColorModeProvider` or Toaster with the
-  snippets (`get_snippet` / `snippet add`)
+  snippets (`npx @iodis-ui/cli snippet add provider`)
 - Replace `bg="gray.50"` → `bg="bg.subtle"` and other semantic token equivalents
 - Update outdated prop names: `isDisabled→disabled`, `colorScheme→colorPalette`,
   `spacing→gap`

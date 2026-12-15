@@ -141,7 +141,10 @@ check the docs site with `npx tsc --noEmit -p apps/www`.
   not committed), so `snippet add` works offline; `REGISTRY_URL` is optional.
 - **Skills** (`skills/`): plain Markdown, copied into `.claude/skills/`.
   `skills/__tests__/skill-code.test.ts` type-checks every code block and checks
-  tokens and component names; run it after editing a skill.
+  tokens and component names; run it after editing a skill. Examples in the
+  skills (charts) are generated from the MCP examples with
+  `pnpm skills:generate` (also run by `pnpm www build`), never written by hand;
+  `skills/__tests__/skill-examples.test.ts` fails when they drift.
 
 IodisUI APIs are imported only from `@iodis-ui/react` (charts from
 `@iodis-ui/charts`).

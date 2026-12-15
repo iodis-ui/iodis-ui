@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Box, Sticky, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Sticky } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Sticky, Text } from \"@iodis-ui/react\""
     }
   ]
 }

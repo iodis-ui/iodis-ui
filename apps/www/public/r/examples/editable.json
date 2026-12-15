@@ -38,7 +38,7 @@
         "import { Editable, IconButton } from \"@iodis-ui/react\"",
         "import { LuCheck, LuPencilLine, LuX } from \"react-icons/lu\""
       ],
-      "importPath": "import { Editable } from \"@iodis-ui/react\"",
+      "importPath": "import { Editable, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -50,7 +50,7 @@
       "importPaths": [
         "import { Editable, Input } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Editable } from \"@iodis-ui/react\""
+      "importPath": "import { Editable, Input } from \"@iodis-ui/react\""
     },
     {
       "name": "editable-with-double-click",
@@ -69,7 +69,7 @@
         "import { Editable, Input, Stack } from \"@iodis-ui/react\"",
         "import { useRef } from \"react\""
       ],
-      "importPath": "import { Editable } from \"@iodis-ui/react\""
+      "importPath": "import { Editable, Input, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "editable-with-store",
@@ -78,7 +78,7 @@
       "importPaths": [
         "import { Code, Editable, Stack, useEditable } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Editable } from \"@iodis-ui/react\""
+      "importPath": "import { Code, Editable, Stack, useEditable } from \"@iodis-ui/react\""
     },
     {
       "name": "editable-with-textarea",

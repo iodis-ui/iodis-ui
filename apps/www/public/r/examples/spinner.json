@@ -28,7 +28,7 @@
         "import { Spinner, Stack } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Spinner } from \"@iodis-ui/react\""
+      "importPath": "import { Spinner, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "spinner-with-custom-indicator",
@@ -68,7 +68,7 @@
       "importPaths": [
         "import { Spinner, Text, VStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Spinner } from \"@iodis-ui/react\""
+      "importPath": "import { Spinner, Text, VStack } from \"@iodis-ui/react\""
     },
     {
       "name": "spinner-with-overlay",
@@ -77,7 +77,7 @@
       "importPaths": [
         "import { Box, Center, Heading, Spinner, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Spinner } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Center, Heading, Spinner, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "spinner-with-sizes",
@@ -86,7 +86,7 @@
       "importPaths": [
         "import { HStack, Spinner } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Spinner } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Spinner } from \"@iodis-ui/react\""
     },
     {
       "name": "spinner-with-track-color",

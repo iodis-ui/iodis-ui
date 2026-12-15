@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "drawer-controlled",
@@ -20,7 +20,7 @@
         "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "drawer-non-modal",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "drawer-with-conditional-variants",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { Button, CloseButton, Drawer, Kbd, Portal, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Drawer, Kbd, Portal, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "drawer-with-context",
@@ -47,7 +47,7 @@
       "importPaths": [
         "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "drawer-with-custom-container",
@@ -56,8 +56,7 @@
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Drawer,\n  Portal,\n  Stack,\n  type StackProps,\n  Text,\n} from \"@iodis-ui/react\"",
         "import { forwardRef, useRef } from \"react\""
-      ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "drawer-with-header-actions",
@@ -65,8 +64,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  ButtonGroup,\n  CloseButton,\n  Drawer,\n  Portal,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "drawer-with-initial-focus",
@@ -75,8 +73,7 @@
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Drawer,\n  Input,\n  Portal,\n  Stack,\n} from \"@iodis-ui/react\"",
         "import { useRef } from \"react\""
-      ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "drawer-with-offset",
@@ -85,7 +82,7 @@
       "importPaths": [
         "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      "importPath": "import { Button, CloseButton, Drawer, Portal } from \"@iodis-ui/react\""
     },
     {
       "name": "drawer-with-placement",
@@ -93,8 +90,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Drawer,\n  For,\n  HStack,\n  Portal,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "drawer-with-sizes",
@@ -102,8 +98,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  CloseButton,\n  Drawer,\n  For,\n  HStack,\n  Kbd,\n  Portal,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Drawer } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Heading, LocaleProvider, Slider, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Locale } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, LocaleProvider, Slider, Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

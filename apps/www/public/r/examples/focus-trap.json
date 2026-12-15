@@ -10,7 +10,7 @@
         "import { Button, FocusTrap, HStack, Input, Stack } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { FocusTrap } from \"@iodis-ui/react\""
+      "importPath": "import { Button, FocusTrap, HStack, Input, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

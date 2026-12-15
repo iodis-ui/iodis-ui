@@ -19,7 +19,7 @@
         "import { Badge, Box, HStack, Icon, Image, Text } from \"@iodis-ui/react\"",
         "import { HiStar } from \"react-icons/hi\""
       ],
-      "importPath": "import { Box } from \"@iodis-ui/react\"",
+      "importPath": "import { Badge, Box, HStack, Icon, Image, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

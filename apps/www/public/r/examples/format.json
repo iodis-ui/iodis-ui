@@ -9,7 +9,7 @@
       "importPaths": [
         "import { FormatByte, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatByte, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-byte-sizes",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { FormatByte, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatByte, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-byte-with-locale",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { FormatByte, HStack, LocaleProvider, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatByte, HStack, LocaleProvider, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-byte-with-unit-display",
@@ -36,7 +36,7 @@
       "importPaths": [
         "import { FormatByte, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatByte, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-byte-with-unit",
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { FormatByte, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatByte, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-number-basic",
@@ -54,7 +54,7 @@
       "importPaths": [
         "import { FormatNumber, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-number-with-compact",
@@ -63,7 +63,7 @@
       "importPaths": [
         "import { FormatNumber, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-number-with-currency",
@@ -72,7 +72,7 @@
       "importPaths": [
         "import { FormatNumber, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-number-with-locale",
@@ -81,7 +81,7 @@
       "importPaths": [
         "import { FormatNumber, HStack, LocaleProvider, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, HStack, LocaleProvider, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-number-with-percentage",
@@ -90,7 +90,7 @@
       "importPaths": [
         "import { FormatNumber, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "format-number-with-unit",
@@ -99,7 +99,7 @@
       "importPaths": [
         "import { FormatNumber, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Format } from \"@iodis-ui/react\""
+      "importPath": "import { FormatNumber, Text } from \"@iodis-ui/react\""
     }
   ]
 }

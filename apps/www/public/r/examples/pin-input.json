@@ -38,7 +38,7 @@
         "import { Group, PinInput as IodisPinInput } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      "importPath": "import { Group, PinInput as IodisPinInput } from \"@iodis-ui/react\""
     },
     {
       "name": "pin-input-controlled",
@@ -67,7 +67,7 @@
         "import { PinInput, Stack, Text } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      "importPath": "import { PinInput, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "pin-input-with-field",
@@ -76,7 +76,7 @@
       "importPaths": [
         "import { Field, PinInput } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      "importPath": "import { Field, PinInput } from \"@iodis-ui/react\""
     },
     {
       "name": "pin-input-with-hook-form",
@@ -88,7 +88,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, PinInput, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -129,7 +129,7 @@
       "importPaths": [
         "import { Clipboard, Field, IconButton, PinInput, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      "importPath": "import { Clipboard, Field, IconButton, PinInput, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "pin-input-with-separator",
@@ -138,7 +138,7 @@
       "importPaths": [
         "import { Group, PinInput, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      "importPath": "import { Group, PinInput, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "pin-input-with-sizes",
@@ -147,7 +147,7 @@
       "importPaths": [
         "import { For, PinInput, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      "importPath": "import { For, PinInput, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "pin-input-with-store",
@@ -155,8 +155,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Button,\n  ButtonGroup,\n  PinInput,\n  Stack,\n  usePinInput,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { PinInput } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

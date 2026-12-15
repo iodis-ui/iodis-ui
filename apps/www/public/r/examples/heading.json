@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Heading, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Heading } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "heading-with-composition",
@@ -28,7 +28,7 @@
         "import { Button, Heading, Stack, Text } from \"@iodis-ui/react\"",
         "import { LuArrowRight } from \"react-icons/lu\""
       ],
-      "importPath": "import { Heading } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Heading, Stack, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -49,7 +49,7 @@
       "importPaths": [
         "import { Heading, Highlight, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Heading } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Highlight, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "heading-with-sizes",
@@ -58,7 +58,7 @@
       "importPaths": [
         "import { Heading, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Heading } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "heading-with-weights",
@@ -67,7 +67,7 @@
       "importPaths": [
         "import { Heading, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Heading } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

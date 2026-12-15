@@ -9,8 +9,7 @@
       "importPaths": [
         "import {\n  Button,\n  Code,\n  EnvironmentProvider,\n  Stack,\n  Text,\n  useEnvironmentContext,\n} from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
-      ],
-      "importPath": "import { Environment } from \"@iodis-ui/react\""
+      ]
     }
   ]
 }

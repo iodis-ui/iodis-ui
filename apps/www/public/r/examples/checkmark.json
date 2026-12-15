@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Checkmark, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkmark } from \"@iodis-ui/react\""
+      "importPath": "import { Checkmark, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkmark-indeterminate",
@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Checkmark, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkmark } from \"@iodis-ui/react\""
+      "importPath": "import { Checkmark, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkmark-states",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { Checkmark, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkmark } from \"@iodis-ui/react\""
+      "importPath": "import { Checkmark, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkmark-with-colors",
@@ -37,7 +37,7 @@
         "import { Checkmark, For, HStack } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Checkmark } from \"@iodis-ui/react\""
+      "importPath": "import { Checkmark, For, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkmark-with-filled",
@@ -55,7 +55,7 @@
       "importPaths": [
         "import { Checkmark, For, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkmark } from \"@iodis-ui/react\""
+      "importPath": "import { Checkmark, For, HStack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkmark-with-variants",
@@ -64,7 +64,7 @@
       "importPaths": [
         "import { Checkmark, For, HStack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkmark } from \"@iodis-ui/react\""
+      "importPath": "import { Checkmark, For, HStack } from \"@iodis-ui/react\""
     }
   ]
 }

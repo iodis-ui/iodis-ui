@@ -19,7 +19,7 @@
       "importPaths": [
         "import { ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-closed-component",
@@ -29,8 +29,7 @@
         "import type { SystemStyleObject } from \"@iodis-ui/react\"",
         "import {\n  AbsoluteCenter,\n  ProgressCircle as IodisProgressCircle,\n} from \"@iodis-ui/react\"",
         "import * as React from \"react\""
-      ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "progress-circle-indeterminate",
@@ -39,7 +38,7 @@
       "importPaths": [
         "import { ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-colors",
@@ -49,7 +48,7 @@
         "import { HStack, ProgressCircle, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, ProgressCircle, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-range-color",
@@ -58,7 +57,7 @@
       "importPaths": [
         "import { ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-round-cap",
@@ -67,7 +66,7 @@
       "importPaths": [
         "import { ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-sizes",
@@ -76,7 +75,7 @@
       "importPaths": [
         "import { For, HStack, ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { For, HStack, ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-thickness",
@@ -85,7 +84,7 @@
       "importPaths": [
         "import { ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-circle-with-value-text",
@@ -94,7 +93,7 @@
       "importPaths": [
         "import { AbsoluteCenter, For, HStack, ProgressCircle } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { AbsoluteCenter, For, HStack, ProgressCircle } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-closed-component",
@@ -105,7 +104,7 @@
         "import { InfoTip } from \"@/components/ui/toggle-tip\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\"",
+      "importPath": "import { Progress as IodisProgress } from \"@iodis-ui/react\"",
       "fileDependencies": [
         "compositions/ui/toggle-tip"
       ]
@@ -118,7 +117,7 @@
         "import { HStack, Heading, Progress, Span, Square, Stack } from \"@iodis-ui/react\"",
         "import { HiFolder, HiLockClosed, HiPencil } from \"react-icons/hi\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\"",
+      "importPath": "import { HStack, Heading, Progress, Span, Square, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -149,7 +148,7 @@
         "import { Progress, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { Progress, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-with-inline-label",
@@ -158,7 +157,7 @@
       "importPaths": [
         "import { HStack, Progress } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Progress } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-with-label-info",
@@ -180,7 +179,7 @@
       "importPaths": [
         "import { HStack, Progress } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Progress } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-with-sizes",
@@ -189,7 +188,7 @@
       "importPaths": [
         "import { For, Progress, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { For, Progress, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "progress-with-stripes",
@@ -207,7 +206,7 @@
       "importPaths": [
         "import { Progress, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Progress } from \"@iodis-ui/react\""
+      "importPath": "import { Progress, Stack } from \"@iodis-ui/react\""
     }
   ]
 }

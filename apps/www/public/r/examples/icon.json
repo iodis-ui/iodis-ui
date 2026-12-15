@@ -23,7 +23,7 @@
         "import { IconButton } from \"@iodis-ui/react\"",
         "import { LuSearch } from \"react-icons/lu\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\"",
+      "importPath": "import { IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -36,7 +36,7 @@
         "import { IconButton } from \"@iodis-ui/react\"",
         "import { LuVoicemail } from \"react-icons/lu\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\"",
+      "importPath": "import { IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -50,7 +50,7 @@
         "import { colorPalettes } from \"compositions/lib/color-palettes\"",
         "import { LuSearch } from \"react-icons/lu\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\"",
+      "importPath": "import { For, HStack, IconButton } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -63,7 +63,7 @@
         "import { For, HStack, IconButton, Text, VStack } from \"@iodis-ui/react\"",
         "import { LuPhone } from \"react-icons/lu\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\"",
+      "importPath": "import { For, HStack, IconButton, Text, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -76,7 +76,7 @@
         "import { For, HStack, IconButton, Text, VStack } from \"@iodis-ui/react\"",
         "import { LuVoicemail } from \"react-icons/lu\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\"",
+      "importPath": "import { For, HStack, IconButton, Text, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -101,7 +101,7 @@
       "importPaths": [
         "import { createIcon } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\""
+      "importPath": "import { createIcon } from \"@iodis-ui/react\""
     },
     {
       "name": "icon-with-custom-svg",
@@ -133,7 +133,7 @@
         "import { For, HStack, Icon, Text, VStack } from \"@iodis-ui/react\"",
         "import { LuPackage } from \"react-icons/lu\""
       ],
-      "importPath": "import { Icon } from \"@iodis-ui/react\"",
+      "importPath": "import { For, HStack, Icon, Text, VStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

@@ -17,8 +17,7 @@
       "hasSnippet": false,
       "importPaths": [
         "import {\n  Heading,\n  Link,\n  LinkBox,\n  LinkOverlay,\n  Span,\n  Text,\n} from \"@iodis-ui/react\""
-      ],
-      "importPath": "import { Link } from \"@iodis-ui/react\""
+      ]
     },
     {
       "name": "link-overlay-basic",
@@ -27,7 +26,7 @@
       "importPaths": [
         "import { Heading, Link, LinkOverlay, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Link } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Link, LinkOverlay, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "link-with-external",
@@ -49,7 +48,7 @@
       "importPaths": [
         "import { Link, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Link } from \"@iodis-ui/react\""
+      "importPath": "import { Link, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "link-within-text",
@@ -58,7 +57,7 @@
       "importPaths": [
         "import { Link, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Link } from \"@iodis-ui/react\""
+      "importPath": "import { Link, Text } from \"@iodis-ui/react\""
     }
   ]
 }

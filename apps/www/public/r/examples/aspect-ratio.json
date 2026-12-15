@@ -9,7 +9,7 @@
       "importPaths": [
         "import { AspectRatio, Center } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { AspectRatio } from \"@iodis-ui/react\""
+      "importPath": "import { AspectRatio, Center } from \"@iodis-ui/react\""
     },
     {
       "name": "aspect-ratio-responsive",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { AspectRatio, Image } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { AspectRatio } from \"@iodis-ui/react\""
+      "importPath": "import { AspectRatio, Image } from \"@iodis-ui/react\""
     },
     {
       "name": "aspect-ratio-with-map",

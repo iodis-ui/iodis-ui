@@ -19,7 +19,7 @@
       "importPaths": [
         "import { Badge, Button, Group, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Group } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Button, Group, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "group-with-button",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { Button, Group } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Group } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Group } from \"@iodis-ui/react\""
     },
     {
       "name": "group-with-grow",
@@ -37,7 +37,7 @@
       "importPaths": [
         "import { Button, Group } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Group } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Group } from \"@iodis-ui/react\""
     }
   ]
 }

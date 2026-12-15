@@ -9,7 +9,7 @@
       "importPaths": [
         "import { Badge, Wrap } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Wrap } from \"@iodis-ui/react\""
+      "importPath": "import { Badge, Wrap } from \"@iodis-ui/react\""
     },
     {
       "name": "wrap-responsive",
@@ -28,7 +28,7 @@
       "importPaths": [
         "import { Center, Wrap, WrapItem } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Wrap } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Wrap, WrapItem } from \"@iodis-ui/react\""
     },
     {
       "name": "wrap-with-gap",
@@ -47,7 +47,7 @@
       "importPaths": [
         "import { Center, Wrap, WrapItem } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Wrap } from \"@iodis-ui/react\""
+      "importPath": "import { Center, Wrap, WrapItem } from \"@iodis-ui/react\""
     },
     {
       "name": "wrap-with-row-column-gap",

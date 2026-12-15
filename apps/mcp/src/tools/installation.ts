@@ -23,8 +23,8 @@ const baseSteps: InstallationStep[] = [
   {
     title: "Add the setup snippets",
     description:
-      "The Provider, the color mode and the Toaster always come from snippets, never written by hand. The CLI writes provider, color-mode, toaster and tooltip to components/ui and installs their packages. It works offline from the snippets built into the CLI; REGISTRY_URL is optional. Without a shell, call the get_snippet tool for each of them and write the files it returns.",
-    command: "npx @iodis-ui/cli snippet add provider toaster tooltip",
+      "The Provider and the color mode always come from snippets, never written by hand. The CLI writes provider.tsx and color-mode.tsx to components/ui exactly and installs their packages; it works offline (REGISTRY_URL is optional). Add more snippets by name only when the app needs them: `snippet add toaster` when it shows toasts, `snippet add tooltip` for tooltips. Without names, `snippet add` also writes toaster and tooltip. Only if you cannot run shell commands: call get_snippet and write the files it returns without any change.",
+    command: "npx @iodis-ui/cli snippet add provider",
   },
 ]
 

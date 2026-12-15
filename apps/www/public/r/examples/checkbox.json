@@ -20,7 +20,7 @@
         "import { Checkbox as IodisCheckbox } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox as IodisCheckbox } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-controlled",
@@ -40,7 +40,7 @@
         "import { Checkbox, Stack } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-colors",
@@ -50,7 +50,7 @@
         "import { Checkbox, For, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, For, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-custom-icon",
@@ -72,7 +72,7 @@
       "importPaths": [
         "import { Box, Checkbox, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Box, Checkbox, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-form",
@@ -81,7 +81,7 @@
       "importPaths": [
         "import { Button, Checkbox, Field, Input, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Button, Checkbox, Field, Input, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-group-hook-form",
@@ -93,7 +93,6 @@
         "import { useController, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -107,7 +106,7 @@
       "importPaths": [
         "import { Checkbox, CheckboxGroup, Fieldset, For } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, CheckboxGroup, Fieldset, For } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-hook-form",
@@ -119,7 +118,7 @@
         "import { Controller, useController, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Checkbox, Code, Field, HStack, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -133,7 +132,7 @@
       "importPaths": [
         "import { Checkbox, For, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, For, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-label-position",
@@ -151,7 +150,7 @@
       "importPaths": [
         "import { Checkbox, Link } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, Link } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-sizes",
@@ -160,7 +159,7 @@
       "importPaths": [
         "import { Checkbox, For, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, For, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-states",
@@ -169,7 +168,7 @@
       "importPaths": [
         "import { Checkbox, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-store",
@@ -178,7 +177,7 @@
       "importPaths": [
         "import { Checkbox, useCheckbox } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, useCheckbox } from \"@iodis-ui/react\""
     },
     {
       "name": "checkbox-with-variants",
@@ -187,7 +186,7 @@
       "importPaths": [
         "import { Checkbox, For, HStack, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Checkbox } from \"@iodis-ui/react\""
+      "importPath": "import { Checkbox, For, HStack, Stack, Text } from \"@iodis-ui/react\""
     }
   ]
 }

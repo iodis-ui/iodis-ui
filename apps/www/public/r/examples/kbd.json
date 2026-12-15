@@ -18,7 +18,7 @@
       "importPaths": [
         "import { HStack, Kbd } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Kbd } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Kbd } from \"@iodis-ui/react\""
     },
     {
       "name": "kbd-with-combinations",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { HStack, Kbd } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Kbd } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Kbd } from \"@iodis-ui/react\""
     },
     {
       "name": "kbd-with-group",
@@ -36,7 +36,7 @@
       "importPaths": [
         "import { Kbd, KbdGroup, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Kbd } from \"@iodis-ui/react\""
+      "importPath": "import { Kbd, KbdGroup, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "kbd-with-sizes",
@@ -45,7 +45,7 @@
       "importPaths": [
         "import { HStack, Kbd } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Kbd } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Kbd } from \"@iodis-ui/react\""
     },
     {
       "name": "kbd-with-variants",
@@ -54,7 +54,7 @@
       "importPaths": [
         "import { HStack, Kbd } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Kbd } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Kbd } from \"@iodis-ui/react\""
     },
     {
       "name": "kbd-within-text",
@@ -63,7 +63,7 @@
       "importPaths": [
         "import { Kbd, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Kbd } from \"@iodis-ui/react\""
+      "importPath": "import { Kbd, Text } from \"@iodis-ui/react\""
     }
   ]
 }

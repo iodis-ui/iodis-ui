@@ -11,7 +11,6 @@
         "import { useState } from \"react\"",
         "import {\n  LuCopy,\n  LuFilePlus,\n  LuFolderOpen,\n  LuSave,\n  LuSearch,\n  LuSettings,\n  LuTerminal,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -25,7 +24,6 @@
         "import { useState } from \"react\"",
         "import {\n  LuFolderPlus,\n  LuRefreshCw,\n  LuSearch,\n  LuSettings,\n  LuSunMoon,\n  LuTrash2,\n  LuUserPlus,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -38,7 +36,7 @@
         "import { Command, useCommandCollection } from \"@iodis-ui/react\"",
         "import {\n  LuCalculator,\n  LuCalendar,\n  LuCreditCard,\n  LuSettings,\n  LuSmile,\n  LuUser,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
+      "importPath": "import { Command, useCommandCollection } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -52,7 +50,6 @@
         "import { useState } from \"react\"",
         "import {\n  LuAccessibility,\n  LuBookOpen,\n  LuBug,\n  LuCheck,\n  LuGauge,\n  LuPalette,\n  LuSparkles,\n  LuSprout,\n  LuTag,\n  LuTriangleAlert,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -66,7 +63,6 @@
         "import { Fragment, useState } from \"react\"",
         "import {\n  LuCheck,\n  LuChevronRight,\n  LuCircleDashed,\n  LuCopy,\n  LuFolder,\n  LuFolderInput,\n  LuLink,\n  LuSearch,\n  LuSignal,\n  LuSignalHigh,\n  LuSignalLow,\n  LuSignalMedium,\n  LuTag,\n  LuTrash2,\n  LuTriangleAlert,\n  LuUserRound,\n  LuUsers,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -81,7 +77,6 @@
         "import { useDeferredValue, useState } from \"react\"",
         "import {\n  LuCopy,\n  LuFileText,\n  LuPencil,\n  LuSearch,\n  LuShare2,\n  LuTrash2,\n  LuX,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@tanstack/react-virtual",
         "react-icons"
@@ -95,7 +90,6 @@
         "import {\n  Avatar,\n  Button,\n  Command,\n  HStack,\n  Kbd,\n  KbdGroup,\n  Portal,\n  Spinner,\n  Text,\n  useCommandCollection,\n} from \"@iodis-ui/react\"",
         "import { LuUsers } from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -108,7 +102,6 @@
         "import {\n  Avatar,\n  Badge,\n  Button,\n  Command,\n  HStack,\n  Image,\n  Kbd,\n  Portal,\n  Spinner,\n  Text,\n  useCommandCollection,\n} from \"@iodis-ui/react\"",
         "import {\n  LuChevronRight,\n  LuPackage,\n  LuPlus,\n  LuSearch,\n  LuSettings,\n  LuUsers,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -122,7 +115,6 @@
         "import { useState } from \"react\"",
         "import { LuPlus, LuSearch, LuTag } from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -136,7 +128,6 @@
         "import { useState } from \"react\"",
         "import {\n  LuCalculator,\n  LuClipboardList,\n  LuCommand,\n  LuFigma,\n  LuMessageSquare,\n  LuSearch,\n  LuSquareCheck,\n  LuTextQuote,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -149,7 +140,6 @@
         "import {\n  Button,\n  Command,\n  HStack,\n  Kbd,\n  KbdGroup,\n  Portal,\n  useCommandCollection,\n} from \"@iodis-ui/react\"",
         "import {\n  LuArchive,\n  LuCircleDot,\n  LuCopy,\n  LuFilePlus,\n  LuFolderKanban,\n  LuInbox,\n  LuLayoutList,\n  LuLink,\n  LuMoon,\n  LuPanelLeft,\n  LuSearch,\n  LuUserPlus,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -163,7 +153,6 @@
         "import { useEffect, useMemo, useState } from \"react\"",
         "import {\n  LuArchive,\n  LuCircleDashed,\n  LuClock,\n  LuCopy,\n  LuInbox,\n  LuListTodo,\n  LuSearch,\n  LuSquarePen,\n  LuUserRoundPlus,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -177,7 +166,6 @@
         "import { useMemo, useState } from \"react\"",
         "import {\n  LuCopy,\n  LuMail,\n  LuPencil,\n  LuSearch,\n  LuSend,\n  LuTrash2,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -190,7 +178,6 @@
         "import {\n  Button,\n  Command,\n  HStack,\n  Kbd,\n  KbdGroup,\n  Portal,\n  Stack,\n  Text,\n  useCommandCollection,\n} from \"@iodis-ui/react\"",
         "import {\n  LuGitPullRequest,\n  LuRocket,\n  LuSearch,\n  LuSettings,\n  LuTerminal,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -203,7 +190,6 @@
         "import {\n  Button,\n  Command,\n  HStack,\n  Icon,\n  Kbd,\n  KbdGroup,\n  Portal,\n  useCommandCollection,\n} from \"@iodis-ui/react\"",
         "import {\n  LuArrowUpRight,\n  LuBlocks,\n  LuBookOpen,\n  LuExternalLink,\n  LuLayoutTemplate,\n  LuPalette,\n  LuSearch,\n  LuSparkles,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -217,7 +203,6 @@
         "import { useEffect, useRef } from \"react\"",
         "import { LuUsers } from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -231,7 +216,6 @@
         "import { useState } from \"react\"",
         "import {\n  LuBookOpen,\n  LuFolder,\n  LuMoon,\n  LuPlus,\n  LuSearch,\n  LuUserRound,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -245,7 +229,6 @@
         "import { useEffect, useMemo, useState } from \"react\"",
         "import {\n  LuClipboard,\n  LuFilePlus,\n  LuFolderOpen,\n  LuSave,\n  LuSearch,\n  LuSettings,\n  LuTerminal,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -259,7 +242,6 @@
         "import { useEffect, useState } from \"react\"",
         "import {\n  LuFilePlus,\n  LuFolderOpen,\n  LuSave,\n  LuSearch,\n  LuSettings,\n  LuTerminal,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -272,7 +254,6 @@
         "import {\n  Button,\n  Command,\n  HStack,\n  Kbd,\n  KbdGroup,\n  Portal,\n  Stack,\n  useCommandCollection,\n} from \"@iodis-ui/react\"",
         "import {\n  LuFilePlus,\n  LuFolderOpen,\n  LuSave,\n  LuSearch,\n  LuSettings,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -286,7 +267,6 @@
         "import { useMemo, useState } from \"react\"",
         "import {\n  LuCalendar,\n  LuFigma,\n  LuGitPullRequest,\n  LuMessageSquare,\n  LuRocket,\n  LuSearch,\n  LuUserPlus,\n  LuUserRound,\n} from \"react-icons/lu\""
       ],
-      "importPath": "import { Command } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

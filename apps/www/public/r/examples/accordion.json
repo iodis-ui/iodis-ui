@@ -10,7 +10,7 @@
       "importPaths": [
         "import { Accordion, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-controlled",
@@ -20,7 +20,7 @@
         "import { Accordion, Span, Stack, Text } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, Span, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-sizes",
@@ -29,7 +29,7 @@
       "importPaths": [
         "import { Accordion, For, Span, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, For, Span, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-variants",
@@ -38,7 +38,7 @@
       "importPaths": [
         "import { Accordion, For, Span, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, For, Span, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-with-actions",
@@ -48,7 +48,7 @@
         "import { AbsoluteCenter, Accordion, Box, Button, Span } from \"@iodis-ui/react\"",
         "import LoremIpsum from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\"",
+      "importPath": "import { AbsoluteCenter, Accordion, Box, Button, Span } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]
@@ -62,7 +62,7 @@
         "import { LuTrophy } from \"react-icons/lu\"",
         "import { LoremIpsum } from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\"",
+      "importPath": "import { Accordion, Avatar, Badge, HStack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons",
         "react-lorem-ipsum"
@@ -76,7 +76,7 @@
         "import { Accordion, Box, useAccordionItemContext } from \"@iodis-ui/react\"",
         "import { LuMinus, LuPlus } from \"react-icons/lu\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\"",
+      "importPath": "import { Accordion, Box, useAccordionItemContext } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -88,7 +88,7 @@
       "importPaths": [
         "import { Accordion, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-with-expanded-style",
@@ -97,7 +97,7 @@
       "importPaths": [
         "import { Accordion, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-with-icon",
@@ -107,7 +107,7 @@
         "import { Accordion, Heading, Icon, Stack } from \"@iodis-ui/react\"",
         "import { LuChartBarStacked, LuTags } from \"react-icons/lu\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\"",
+      "importPath": "import { Accordion, Heading, Icon, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -119,7 +119,7 @@
       "importPaths": [
         "import { Accordion, Span } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\""
+      "importPath": "import { Accordion, Span } from \"@iodis-ui/react\""
     },
     {
       "name": "accordion-with-subtext",
@@ -129,7 +129,7 @@
         "import { Accordion, Stack, Text } from \"@iodis-ui/react\"",
         "import { LoremIpsum } from \"react-lorem-ipsum\""
       ],
-      "importPath": "import { Accordion } from \"@iodis-ui/react\"",
+      "importPath": "import { Accordion, Stack, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-lorem-ipsum"
       ]

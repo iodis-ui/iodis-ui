@@ -18,7 +18,7 @@
       "importPaths": [
         "import { Heading, Highlight } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Highlight } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Highlight } from \"@iodis-ui/react\""
     },
     {
       "name": "highlight-search-query",
@@ -27,7 +27,7 @@
       "importPaths": [
         "import { Highlight, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Highlight } from \"@iodis-ui/react\""
+      "importPath": "import { Highlight, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "highlight-with-custom-style",
@@ -46,7 +46,7 @@
         "import { Heading, Mark, useHighlight } from \"@iodis-ui/react\"",
         "import { Fragment } from \"react\""
       ],
-      "importPath": "import { Highlight } from \"@iodis-ui/react\""
+      "importPath": "import { Heading, Mark, useHighlight } from \"@iodis-ui/react\""
     }
   ]
 }

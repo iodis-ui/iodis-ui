@@ -16,14 +16,40 @@ const SOURCE_DIR = "compositions/ui/"
 export const SETUP_SNIPPETS = ["provider", "color-mode", "toaster", "tooltip"]
 
 export interface SnippetResult {
+  /** The way to add the snippet: first, so it is read first. */
+  cli: string
+  instructions: string
   snippet: string
   /** Where the files go, relative to the project root. */
   directory: string
-  files: { path: string; content: string }[]
+  /** `lines`: to check that a file was written whole. */
+  files: { path: string; lines: number; content: string }[]
   npmDependencies: string[]
   install: string | null
-  cli: string
   usage: string
+}
+
+/** Lines of a file (a final newline does not start a line). */
+export function lineCount(content: string): number {
+  if (content === "") return 0
+  const lines = content.split("\n").length
+  return content.endsWith("\n") ? lines - 1 : lines
+}
+
+export function cliCommand(id: string): string {
+  return `npx @iodis-ui/cli snippet add ${id}`
+}
+
+/**
+ * Snippets written by hand from this tool's answer came out shortened
+ * (exports and lines dropped, ai-eval EVAL-2). The CLI writes them exactly.
+ */
+function instructions(id: string): string {
+  return [
+    `Run \`${cliCommand(id)}\` in the project root: it works offline, writes these files unchanged to the right folder and installs their packages.`,
+    "Only if you cannot run shell commands: write every file of `files` with exactly its `content`, without any change: do not shorten, reformat, reorder or merge it, and keep every export, even the ones the app does not use yet.",
+    "Each written file must have the number of lines given in `lines`. Then install `npmDependencies` (`install`).",
+  ].join(" ")
 }
 
 const USAGE: Record<string, string> = {
@@ -32,7 +58,7 @@ const USAGE: Record<string, string> = {
   "color-mode":
     'Color mode: useColorMode() (colorMode, setColorMode, toggleColorMode), useColorModeValue(light, dark), <ColorModeButton />, <LightMode>, <DarkMode>, all from "@/components/ui/color-mode". The provider snippet already includes it.',
   toaster:
-    'Render <Toaster /> once, next to the app inside <Provider>, and show toasts with toaster.create({ title, description, type }) (import { Toaster, toaster } from "@/components/ui/toaster").',
+    'Add it only when the app shows toasts. Render <Toaster /> once, next to the app inside <Provider>, and show toasts with toaster.create({ title, description, type }) (import { Toaster, toaster } from "@/components/ui/toaster"). The position is `placement` in createToaster in toaster.tsx (default "bottom-end"); change nothing else in the file.',
   tooltip:
     'import { Tooltip } from "@/components/ui/tooltip"; <Tooltip content="Text"><Button>Hover</Button></Tooltip>.',
 }
@@ -73,18 +99,23 @@ export async function resolveSnippet(
   ]
 
   return {
+    cli: cliCommand(id),
+    instructions: instructions(id),
     snippet: id,
     directory:
       "src/components/ui (Vite and Next.js with src/), components/ui (Next.js without src/), app/components/ui (Remix). Import them as @/components/ui/<name>.",
-    files: snippets.map((snippet) => ({
-      path: `components/ui/${snippet.file.name}`,
-      content: snippet.file.content.replaceAll(SOURCE_DIR, "./"),
-    })),
+    files: snippets.map((snippet) => {
+      const content = snippet.file.content.replaceAll(SOURCE_DIR, "./")
+      return {
+        path: `components/ui/${snippet.file.name}`,
+        lines: lineCount(content),
+        content,
+      }
+    }),
     npmDependencies,
     install: npmDependencies.length
       ? `npm i ${npmDependencies.join(" ")}`
       : null,
-    cli: `npx @iodis-ui/cli snippet add ${id}`,
     usage:
       USAGE[id] ??
       `import { ${snippets[0].component} } from "@/components/ui/${id}"`,
@@ -94,10 +125,8 @@ export async function resolveSnippet(
 export const getSnippetTool: Tool<{ snippetList: string[] }> = {
   name: "get_snippet",
   description: [
-    "Get the code of an IodisUI snippet: ready-made files for components/ui that the app imports from @/components/ui/<name>.",
-    `Always use it for the setup snippets (${SETUP_SNIPPETS.join(", ")}): never write the Provider, the color mode or the Toaster by hand.`,
-    "Returns every file to write (the snippet and the snippets it imports), the npm packages to install and how to use it.",
-    "The same files come from `npx @iodis-ui/cli snippet add <name>`, which works offline.",
+    "Add IodisUI snippets with `npx @iodis-ui/cli snippet add <name>` (e.g. `snippet add provider`): it works offline and writes the files exactly. Never write the Provider, the color mode or the Toaster by hand.",
+    `This tool is for when you cannot run shell commands: it returns the same files (the snippet and the snippets it imports), which must be written without any change, the npm packages to install and how to use the snippet. Setup snippets: ${SETUP_SNIPPETS.join(", ")}; add toaster only when the app shows toasts.`,
   ].join(" "),
   async ctx(data) {
     try {

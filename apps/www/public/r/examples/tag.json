@@ -23,7 +23,7 @@
       "importPaths": [
         "import { HStack, Tag } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\""
+      "importPath": "import { HStack, Tag } from \"@iodis-ui/react\""
     },
     {
       "name": "tag-closed-component",
@@ -33,7 +33,7 @@
         "import { Tag as IodisTag } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\""
+      "importPath": "import { Tag as IodisTag } from \"@iodis-ui/react\""
     },
     {
       "name": "tag-with-avatar",
@@ -42,7 +42,7 @@
       "importPaths": [
         "import { Avatar, For, HStack, Tag } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, For, HStack, Tag } from \"@iodis-ui/react\""
     },
     {
       "name": "tag-with-close",
@@ -52,7 +52,7 @@
         "import { HStack, Tag } from \"@iodis-ui/react\"",
         "import { LuActivity } from \"react-icons/lu\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\"",
+      "importPath": "import { HStack, Tag } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -66,7 +66,7 @@
         "import { colorPalettes } from \"compositions/lib/color-palettes\"",
         "import { HiPlus } from \"react-icons/hi\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\"",
+      "importPath": "import { Stack, Tag, Text } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -79,7 +79,7 @@
         "import { HStack, Tag } from \"@iodis-ui/react\"",
         "import { LuCircleUser, LuFileBadge } from \"react-icons/lu\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\"",
+      "importPath": "import { HStack, Tag } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -101,7 +101,7 @@
         "import { For, HStack, Stack, Tag } from \"@iodis-ui/react\"",
         "import { HiCheck } from \"react-icons/hi\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\"",
+      "importPath": "import { For, HStack, Stack, Tag } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -114,7 +114,7 @@
         "import { For, HStack, Stack, Tag } from \"@iodis-ui/react\"",
         "import { HiCheck } from \"react-icons/hi\""
       ],
-      "importPath": "import { Tag } from \"@iodis-ui/react\"",
+      "importPath": "import { For, HStack, Stack, Tag } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]

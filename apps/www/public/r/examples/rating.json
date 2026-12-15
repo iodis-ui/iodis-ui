@@ -10,7 +10,7 @@
       "importPaths": [
         "import { RatingGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-closed-component",
@@ -20,7 +20,7 @@
         "import { RatingGroup } from \"@iodis-ui/react\"",
         "import * as React from \"react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-controlled",
@@ -30,7 +30,7 @@
         "import { RatingGroup } from \"@iodis-ui/react\"",
         "import { useState } from \"react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-emoji",
@@ -39,7 +39,7 @@
       "importPaths": [
         "import { RatingGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-in-testimonial",
@@ -48,7 +48,7 @@
       "importPaths": [
         "import { Avatar, HStack, RatingGroup, Stack, Text } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { Avatar, HStack, RatingGroup, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-with-colors",
@@ -58,7 +58,7 @@
         "import { RatingGroup, Stack, Text } from \"@iodis-ui/react\"",
         "import { colorPalettes } from \"compositions/lib/color-palettes\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup, Stack, Text } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-with-custom-icon",
@@ -68,7 +68,7 @@
         "import { RatingGroup } from \"@iodis-ui/react\"",
         "import { IoHeart } from \"react-icons/io5\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\"",
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "react-icons"
       ]
@@ -80,7 +80,7 @@
       "importPaths": [
         "import { RatingGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-with-hook-form",
@@ -92,7 +92,7 @@
         "import { Controller, useForm } from \"react-hook-form\"",
         "import { z } from \"zod\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\"",
+      "importPath": "import { Button, Field, RatingGroup, Stack } from \"@iodis-ui/react\"",
       "npmDependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -106,7 +106,7 @@
       "importPaths": [
         "import { RatingGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-with-readonly",
@@ -115,7 +115,7 @@
       "importPaths": [
         "import { RatingGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-with-sizes",
@@ -124,7 +124,7 @@
       "importPaths": [
         "import { For, RatingGroup, Stack } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { For, RatingGroup, Stack } from \"@iodis-ui/react\""
     },
     {
       "name": "rating-with-store",
@@ -133,7 +133,7 @@
       "importPaths": [
         "import { RatingGroup, useRatingGroup } from \"@iodis-ui/react\""
       ],
-      "importPath": "import { Rating } from \"@iodis-ui/react\""
+      "importPath": "import { RatingGroup, useRatingGroup } from \"@iodis-ui/react\""
     }
   ]
 }

@@ -10,7 +10,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Bar, BarChart, Rectangle } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -24,7 +24,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Area, AreaChart } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -40,7 +40,7 @@
         "import { LuGlobe } from \"react-icons/lu\"",
         "import { Area, AreaChart } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "react-icons",
@@ -56,7 +56,7 @@
         "import {\n  Badge,\n  Box,\n  Card,\n  FormatNumber,\n  Span,\n  Stack,\n  Stat,\n} from \"@iodis-ui/react\"",
         "import { Area, AreaChart } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -70,7 +70,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Line, LineChart } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -84,7 +84,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Area, AreaChart } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
@@ -102,7 +102,7 @@
         "import { Area, AreaChart, Tooltip } from \"recharts\"",
         "import type { CategoricalChartFunc } from \"recharts/types/chart/types\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "react-icons",
@@ -117,7 +117,7 @@
         "import { Chart, useChart } from \"@iodis-ui/charts\"",
         "import { Line, LineChart, ReferenceLine } from \"recharts\""
       ],
-      "importPath": "import { Sparkline } from \"@iodis-ui/react\"",
+      "importPath": "import { Chart, useChart } from \"@iodis-ui/charts\"",
       "npmDependencies": [
         "@iodis-ui/charts",
         "recharts"
