@@ -109,3 +109,11 @@ report.*
 
 .vscode/mcp.json
 .playwright-mcp
+
+# Copied from the root by scripts/conditions.ts while a package is packed
+packages/*/LICENSE
+apps/mcp/LICENSE
+.license-copied
+
+# Tarballs and manifest of a release (scripts/release)
+/release/

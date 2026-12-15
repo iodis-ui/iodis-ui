@@ -1,6 +1,6 @@
 {
   "name": "@iodis-ui/react",
-  "version": "3.38.0",
+  "version": "1.0.0",
   "description": "Responsive and accessible React UI components built with React and Emotion",
   "type": "module",
   "main": "dist/cjs/index.cjs",
@@ -11,10 +11,15 @@
   ],
   "sideEffects": false,
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   },
   "author": "IodisUI",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iodis-ui/iodis-ui.git",
+    "directory": "packages/react"
+  },
   "keywords": [
     "react",
     "ui",

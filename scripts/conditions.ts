@@ -1,41 +1,63 @@
-import { existsSync, renameSync, writeFileSync } from "fs"
-import { resolve } from "path/posix"
+/**
+ * prepack / postpack of the published packages (run from the package folder).
+ *
+ * - prepack: removes the "dev" export condition (it points to `src`, which is
+ *   not in the tarball) and copies the LICENSE of the repository into the
+ *   package. The original package.json is kept as package.backup.json.
+ * - postpack (`--restore`): puts package.json back and removes the copied
+ *   LICENSE.
+ *
+ * The MIT license asks every copy to carry the copyright notice, so every
+ * tarball has the LICENSE of the repository. The copy is in .gitignore.
+ */
+import {
+  copyFileSync,
+  existsSync,
+  readFileSync,
+  renameSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs"
+import { dirname, resolve } from "node:path"
+import { fileURLToPath } from "node:url"
 
 const backupFilename = "package.backup.json"
+const copiedLicenseMarker = ".license-copied"
+const rootLicense = resolve(
+  dirname(fileURLToPath(import.meta.url)),
+  "..",
+  "LICENSE",
+)
 
-async function main() {
+function main() {
   const cwd = process.cwd()
-
   const sourcePath = resolve(cwd, "package.json")
   const backupPath = resolve(cwd, backupFilename)
 
   if (process.argv.includes("--restore")) {
-    return restore({
-      sourcePath,
-      backupPath,
-    })
+    removeLicense(cwd)
+    restore({ sourcePath, backupPath })
+    return
   }
 
-  await clean({
-    sourcePath,
-    backupPath,
-  })
+  copyLicense(cwd)
+  clean({ sourcePath, backupPath })
 }
 
-async function clean(options: { sourcePath: string; backupPath: string }) {
-  const packageJson = (await import(options.sourcePath)).default
+function clean(options: { sourcePath: string; backupPath: string }) {
+  const packageJson = JSON.parse(readFileSync(options.sourcePath, "utf8"))
 
   let changed = false
 
   for (const key in packageJson.exports) {
-    if (packageJson.exports[key]["dev"]) {
+    if (packageJson.exports[key]?.["dev"]) {
       delete packageJson.exports[key]["dev"]
       changed = true
     }
   }
 
   if (changed) {
-    await backup(options)
+    renameSync(options.sourcePath, options.backupPath)
     writeFileSync(
       options.sourcePath,
       `${JSON.stringify(packageJson, null, 2)}\n`,
@@ -43,31 +65,24 @@ async function clean(options: { sourcePath: string; backupPath: string }) {
   }
 }
 
-async function backup({
-  sourcePath,
-  backupPath,
-}: {
-  sourcePath: string
-  backupPath: string
-}) {
-  renameSync(sourcePath, backupPath)
-}
-
-async function restore({
-  sourcePath,
-  backupPath,
-}: {
-  sourcePath: string
-  backupPath: string
-}) {
-  const exists = existsSync(backupPath)
-  console.log({ exists })
-  if (exists) {
-    renameSync(backupPath, sourcePath)
+function restore(options: { sourcePath: string; backupPath: string }) {
+  if (existsSync(options.backupPath)) {
+    renameSync(options.backupPath, options.sourcePath)
   }
 }
 
-main().catch((err) => {
-  console.error(err)
-  process.exit(1)
-})
+function copyLicense(cwd: string) {
+  const target = resolve(cwd, "LICENSE")
+  if (existsSync(target)) return
+  copyFileSync(rootLicense, target)
+  writeFileSync(resolve(cwd, copiedLicenseMarker), "")
+}
+
+function removeLicense(cwd: string) {
+  const marker = resolve(cwd, copiedLicenseMarker)
+  if (!existsSync(marker)) return
+  rmSync(resolve(cwd, "LICENSE"), { force: true })
+  rmSync(marker, { force: true })
+}
+
+main()

@@ -6,12 +6,14 @@
 web applications and design systems. It works with modern frameworks such as
 Next.js (including React Server Components), Vite and Remix.
 
-- **npm scope:** `@iodis-ui/*` (the packages are not published yet)
+- **npm scope:** `@iodis-ui/*`, published to GitHub Packages
+  (`https://npm.pkg.github.com`, organization `iodis-ui`, private)
 - **License:** MIT (see `LICENSE`)
 - **Package manager:** pnpm 12 (`packageManager` in the root `package.json`)
 - **Node:** `>=22.x`
-- **Package versions:** `@iodis-ui/react` is `3.38.0`; versions are kept from
-  the code base IodisUI started from
+- **Package versions:** every published package (`react`, `charts`, `cli`,
+  `react-mcp`) has the same version, set with `pnpm release:version`; see
+  `CHANGELOG.md` and `docs/RELEASING.md`. `panda-preset` is private
 
 Naming used everywhere in the code:
 
@@ -105,6 +107,10 @@ pnpm build:tokens       # Generate TypeScript types from the tokens
 pnpm react <script>     # Run a script in @iodis-ui/react
 pnpm www <script>       # Run a script in the docs site
 pnpm mcp <script>       # Run a script in the MCP server
+pnpm release:version <x.y.z>  # Set the version of every published package
+pnpm release:prepare    # Build, check and pack a release (docs/RELEASING.md)
+pnpm release:publish    # Publish it (after the regression set of ai-eval)
+pnpm release:verify     # Install a release in an empty project and check it
 ```
 
 Docs site (`apps/www`):

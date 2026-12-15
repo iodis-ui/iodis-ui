@@ -5,33 +5,46 @@
  *   pnpm mcp smoke                                # cases 1 and 2
  *   pnpm mcp smoke -- --site http://localhost:3000   # also case 3
  *   pnpm mcp smoke -- --out result.json           # also write the results
+ *   pnpm mcp smoke -- --server <path>/dist/stdio.js  # another build, e.g. an
+ *                                                   # installed tarball
+ *   pnpm mcp smoke -- --mcp-json <project>/.mcp.json # only case 4
  *
  * 1. offline:     no IODIS_DOCS_URL, network blocked in the server process
  * 2. unreachable: IODIS_DOCS_URL points at a closed local port
  * 3. site:        IODIS_DOCS_URL points at a running docs site, through a
  *                 counting proxy that shows the data came from the site
  *
+ * 4. configured: the "iodis-ui" server of a project's .mcp.json (as written by
+ *                `iodis ai add`), started with its own command in the project
+ *                folder; no other case runs
+ *
  * Each case: `tools/list` has the 8 tools and every tool returns data, with
  * no stack trace on stderr.
  */
 import { Client } from "@modelcontextprotocol/sdk/client/index.js"
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js"
-import { writeFileSync } from "node:fs"
+import { readFileSync, writeFileSync } from "node:fs"
 import http from "node:http"
-import { dirname, join } from "node:path"
+import { dirname, join, resolve } from "node:path"
 import { fileURLToPath, pathToFileURL } from "node:url"
 import { parseArgs } from "node:util"
 
 const here = dirname(fileURLToPath(import.meta.url))
-const serverPath = join(here, "..", "dist", "stdio.js")
 const noNetwork = pathToFileURL(join(here, "no-network.mjs")).href
 const OLD_BRAND = new RegExp(["cha", "kra"].join(""), "i")
 
 const { values: args } = parseArgs({
   // pnpm passes the "--" of `pnpm mcp smoke -- --site ...` through
   args: process.argv.slice(2).filter((arg) => arg !== "--"),
-  options: { site: { type: "string" }, out: { type: "string" } },
+  options: {
+    site: { type: "string" },
+    out: { type: "string" },
+    server: { type: "string" },
+    "mcp-json": { type: "string" },
+  },
 })
+
+const serverPath = resolve(args.server ?? join(here, "..", "dist", "stdio.js"))
 
 const TOOLS = [
   "customize_theme",
@@ -152,14 +165,27 @@ function startProxy(target) {
   })
 }
 
-async function runCase({ name, docsUrl, offline, expectStderr, rejectStderr }) {
+async function runCase({
+  name,
+  docsUrl,
+  offline,
+  expectStderr,
+  rejectStderr,
+  command,
+}) {
   const failures = []
-  const env = docsUrl ? { IODIS_DOCS_URL: docsUrl } : {}
+  const env = {
+    ...command?.env,
+    ...(docsUrl ? { IODIS_DOCS_URL: docsUrl } : {}),
+  }
   // The client passes only a safe default environment (PATH, HOME, ...) plus
   // `env`, so IODIS_DOCS_URL of the calling shell does not leak in
   const transport = new StdioClientTransport({
-    command: process.execPath,
-    args: offline ? ["--import", noNetwork, serverPath] : [serverPath],
+    command: command?.command ?? process.execPath,
+    args:
+      command?.args ??
+      (offline ? ["--import", noNetwork, serverPath] : [serverPath]),
+    cwd: command?.cwd,
     env,
     stderr: "pipe",
   })
@@ -232,55 +258,71 @@ async function runCase({ name, docsUrl, offline, expectStderr, rejectStderr }) {
 
 const results = []
 
-results.push(
-  await runCase({
-    name: "offline (no IODIS_DOCS_URL, no network)",
-    offline: true,
-    expectStderr: ["Using the data built into the package"],
-  }),
-)
-
-// A port that was free a moment ago: nothing listens there
-const closedUrl = `http://127.0.0.1:${await freePort()}`
-results.push(
-  await runCase({
-    name: "unreachable IODIS_DOCS_URL",
-    docsUrl: closedUrl,
-    expectStderr: [
-      `The docs site at ${closedUrl} (IODIS_DOCS_URL) does not respond: fetch failed (ECONNREFUSED). Using the built-in data.`,
-    ],
-  }),
-)
-
-if (args.site) {
-  const proxy = await startProxy(args.site)
-  const result = await runCase({
-    name: `docs site ${args.site}`,
-    docsUrl: proxy.url,
-    expectStderr: ["Reading data from the docs site"],
-    rejectStderr: ["(IODIS_DOCS_URL) does not respond", "returned HTTP"],
-  })
-  proxy.server.close()
-  const paths = proxy.requests.map((r) => r.path)
-  for (const path of [
-    "/api/types",
-    "/api/types/button",
-    "/api/types/hstack",
-    "/r/examples/button.json",
-    "/api/theme",
-    "/api/theme/tokens",
-    "/api/search?query=button",
-    "/compositions/index.json",
-    "/compositions/provider.json",
-  ]) {
-    if (!paths.includes(path))
-      result.failures.push(`the site was not asked for ${path}`)
+if (args["mcp-json"]) {
+  const file = resolve(args["mcp-json"])
+  const server = JSON.parse(readFileSync(file, "utf8")).mcpServers?.["iodis-ui"]
+  if (!server?.command) {
+    console.error(`${file} has no "iodis-ui" server with a command`)
+    process.exit(1)
   }
-  const bad = proxy.requests.filter((r) => r.status !== 200)
-  if (bad.length) result.failures.push(`site errors: ${JSON.stringify(bad)}`)
-  result.siteRequests = proxy.requests
-  result.ok = result.failures.length === 0
-  results.push(result)
+  results.push(
+    await runCase({
+      name: `configured in ${file}: ${[server.command, ...(server.args ?? [])].join(" ")}`,
+      command: { ...server, cwd: dirname(file) },
+      expectStderr: ["Using the data built into the package"],
+    }),
+  )
+} else {
+  results.push(
+    await runCase({
+      name: "offline (no IODIS_DOCS_URL, no network)",
+      offline: true,
+      expectStderr: ["Using the data built into the package"],
+    }),
+  )
+
+  // A port that was free a moment ago: nothing listens there
+  const closedUrl = `http://127.0.0.1:${await freePort()}`
+  results.push(
+    await runCase({
+      name: "unreachable IODIS_DOCS_URL",
+      docsUrl: closedUrl,
+      expectStderr: [
+        `The docs site at ${closedUrl} (IODIS_DOCS_URL) does not respond: fetch failed (ECONNREFUSED). Using the built-in data.`,
+      ],
+    }),
+  )
+
+  if (args.site) {
+    const proxy = await startProxy(args.site)
+    const result = await runCase({
+      name: `docs site ${args.site}`,
+      docsUrl: proxy.url,
+      expectStderr: ["Reading data from the docs site"],
+      rejectStderr: ["(IODIS_DOCS_URL) does not respond", "returned HTTP"],
+    })
+    proxy.server.close()
+    const paths = proxy.requests.map((r) => r.path)
+    for (const path of [
+      "/api/types",
+      "/api/types/button",
+      "/api/types/hstack",
+      "/r/examples/button.json",
+      "/api/theme",
+      "/api/theme/tokens",
+      "/api/search?query=button",
+      "/compositions/index.json",
+      "/compositions/provider.json",
+    ]) {
+      if (!paths.includes(path))
+        result.failures.push(`the site was not asked for ${path}`)
+    }
+    const bad = proxy.requests.filter((r) => r.status !== 200)
+    if (bad.length) result.failures.push(`site errors: ${JSON.stringify(bad)}`)
+    result.siteRequests = proxy.requests
+    result.ok = result.failures.length === 0
+    results.push(result)
+  }
 }
 
 for (const result of results) {

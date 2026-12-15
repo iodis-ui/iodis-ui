@@ -1,5 +1,9 @@
+import reactPackage from "@iodis-ui/react/package.json"
 import sdk from "@stackblitz/sdk"
 import { BASE_URL } from "./constants"
+
+/** The major version of the release, for the dependencies of the project. */
+const iodisRange = `^${reactPackage.version.split(".")[0]}`
 
 const tsconfigNode = {
   compilerOptions: {
@@ -79,7 +83,7 @@ const packageJson = {
     preview: "vite preview",
   },
   dependencies: {
-    "@iodis-ui/react": "^3",
+    "@iodis-ui/react": iodisRange,
     "@emotion/react": "^11.13.3",
     "next-themes": "^0.3.0",
     react: "^19",
@@ -87,7 +91,7 @@ const packageJson = {
     "react-icons": "^5.3.0",
   },
   devDependencies: {
-    "@iodis-ui/cli": "^3",
+    "@iodis-ui/cli": iodisRange,
     "@eslint/js": "^9.10.0",
     "@types/react": "^18.3.6",
     "@types/react-dom": "^18.3.0",

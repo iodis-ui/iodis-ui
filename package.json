@@ -16,6 +16,10 @@
     "postbuild": "pnpm build:tokens",
     "typedocs": "pnpm www generate:types",
     "skills:generate": "tsx skills/scripts/generate.ts",
+    "release:version": "tsx scripts/release/version.ts",
+    "release:prepare": "tsx scripts/release/prepare.ts",
+    "release:publish": "tsx scripts/release/publish.ts",
+    "release:verify": "tsx scripts/release/verify.ts",
     "typecheck": "tsgo --noEmit && pnpm --filter @iodis-ui/react-mcp typecheck",
     "test": "vitest",
     "bench": "vitest bench --run",
@@ -33,7 +37,7 @@
     "serve:storybook": "pnpx serve storybook-static",
     "clean": "pnpm -r --parallel exec rimraf dist *.log"
   },
-  "version": "2.0.0",
+  "version": "1.0.0",
   "dependencies": {
     "@iodis-ui/cli": "workspace:*",
     "@commitlint/cli": "20.5.3",

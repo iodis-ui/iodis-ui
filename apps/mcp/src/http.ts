@@ -4,6 +4,7 @@ import { isInitializeRequest } from "@modelcontextprotocol/sdk/types.js"
 import express from "express"
 import { randomUUID } from "node:crypto"
 import { createDataSource } from "./lib/data.js"
+import { version } from "./lib/version.js"
 import { server } from "./server.js"
 import { initializeTools } from "./tools/index.js"
 
@@ -124,7 +125,7 @@ app.post("/messages", async (req, res) => {
 app.get("/", (req, res) => {
   res.json({
     name: "IodisUI MCP Server",
-    version: "2.0.3",
+    version,
     description: "The official MCP server for IodisUI",
     endpoints: {
       "/mcp": "Modern Streamable HTTP endpoint",

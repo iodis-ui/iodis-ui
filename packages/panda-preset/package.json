@@ -1,6 +1,7 @@
 {
   "name": "@iodis-ui/panda-preset",
-  "version": "3.38.0",
+  "version": "1.0.0",
+  "private": true,
   "description": "Panda preset for IodisUI",
   "type": "module",
   "main": "dist/cjs/index.cjs",
@@ -10,9 +11,6 @@
     "dist"
   ],
   "sideEffects": false,
-  "publishConfig": {
-    "access": "public"
-  },
   "author": "IodisUI",
   "license": "MIT",
   "keywords": [

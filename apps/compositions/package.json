@@ -1,7 +1,7 @@
 {
   "name": "@iodis-ui/compositions",
   "version": "1.0.0",
-  "private": "true",
+  "private": true,
   "description": "Registry for component compositions",
   "scripts": {
     "typecheck": "tsc --noEmit",

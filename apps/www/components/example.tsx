@@ -1,4 +1,5 @@
 import { readExampleFile } from "@/lib/composition"
+import { STACKBLITZ_ENABLED } from "@/lib/constants"
 import { highlightCode } from "@/lib/highlight-code"
 import { Box, BoxProps, HStack, Tabs } from "@iodis-ui/react"
 import dynamic from "next/dynamic"
@@ -119,7 +120,7 @@ export const ExampleTabs = (props: Props) => {
       <Tabs.List mb="4" width="full">
         <Tabs.Trigger value="preview">Preview</Tabs.Trigger>
         <Tabs.Trigger value="code">Code</Tabs.Trigger>
-        {scope === "examples" && (
+        {STACKBLITZ_ENABLED && scope === "examples" && (
           <HStack flex="1" justifyContent="flex-end">
             <StackblitzButton exampleId={name} />
           </HStack>

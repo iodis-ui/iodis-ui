@@ -6,6 +6,8 @@
     "apps/compositions",
     "skills/__tests__",
     "skills/scripts",
+    "scripts/release",
+    "scripts/__tests__",
     "**/*.mjs"
   ],
   "compilerOptions": {

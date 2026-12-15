@@ -1,6 +1,6 @@
 {
   "name": "@iodis-ui/charts",
-  "version": "3.38.0",
+  "version": "1.0.0",
   "description": "Data visualization components for IodisUI",
   "type": "module",
   "main": "dist/cjs/index.cjs",
@@ -11,10 +11,15 @@
   ],
   "sideEffects": false,
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   },
   "author": "IodisUI",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iodis-ui/iodis-ui.git",
+    "directory": "packages/charts"
+  },
   "keywords": [
     "ui",
     "charts",
@@ -53,7 +58,7 @@
     "react-dom": "19.2.6"
   },
   "peerDependencies": {
-    "@iodis-ui/react": ">=3",
+    "@iodis-ui/react": "workspace:^",
     "recharts": ">=3",
     "react": ">=18",
     "react-dom": ">=18"
