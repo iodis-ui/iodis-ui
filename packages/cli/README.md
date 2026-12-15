@@ -13,6 +13,7 @@ After installation, the binary is **`iodis`** (also available via
 | ----------- | ------------------------------------------------------------------ |
 | `typegen`   | Generate theme and recipe TypeScript types from your theme file    |
 | `snippet`   | Add curated composition snippets to your project                   |
+| `ai`        | Add the IodisUI skills and MCP server of this version to a project |
 | `eject`     | Write default theme tokens and recipes into your project           |
 | `component` | List components, show props, or show examples (reads the docs API) |
 | `theme`     | Print theme categories or full theme JSON (reads the docs API)     |
@@ -60,6 +61,21 @@ npx @iodis-ui/cli typegen @your-org/io-theme
 ```
 
 ---
+
+### AI setup (`ai`)
+
+```bash
+npx @iodis-ui/cli@<version> ai add
+```
+
+Writes the IodisUI skills to `.claude/skills/iodis-ui-builder` and
+`.claude/skills/iodis-ui-refactor` (built into the CLI, the same version) and
+adds the MCP server `@iodis-ui/react-mcp@<version>` to `.mcp.json`, keeping the
+other servers. Running it again with a new version updates both; skills edited
+by hand and an `iodis-ui` server with another command are replaced only with
+`--force`. Options: `--dry-run`, `--no-skills`, `--no-mcp`, `--cwd <dir>`,
+`--platform windows|posix` (how `.mcp.json` starts `npx`: `cmd /c npx` on
+Windows; default: this machine).
 
 ### Snippets (`snippet`)
 

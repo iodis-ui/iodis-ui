@@ -2,6 +2,7 @@ import * as p from "@clack/prompts"
 import { Command } from "commander"
 import { config } from "dotenv"
 import { createRequire } from "node:module"
+import { AiCommand } from "./commands/ai.js"
 import { ComponentCommand } from "./commands/component.js"
 import { DocsCommand } from "./commands/docs.js"
 import { EjectCommand } from "./commands/eject.js"
@@ -31,6 +32,7 @@ export async function run() {
     .addCommand(ComponentCommand)
     .addCommand(ThemeCommand)
     .addCommand(DocsCommand)
+    .addCommand(AiCommand)
 
   await program.parseAsync().catch((error: unknown) => {
     if (error instanceof ConfigError) {
